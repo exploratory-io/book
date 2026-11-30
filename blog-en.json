@@ -7,6 +7,18 @@
       "moreButtonUrl": "https://exploratory.io/insight?type=note&sort=&language=en&q=tag%3Ablog&searchType=keyword",
       "insights": [
         {
+         "title": "What is Data Catalog? Better AI Analytics Starts with Better Data",
+         "desc": "This article introduces Exploratory Data Catalog, a tool designed to provide AI agents with clean, reproducible, and context-rich data via MCP. It highlights four core capabilities — Prepare, Understand, Access, and Control — to solve common challenges like data quality issues, ambiguous metrics, and inefficient access. It is useful for data analysts, business teams, and analytics professionals looking to build reliable AI-driven analytics workflows.",
+         "path": "what-is-data-catalog-en",
+         "url": "https://exploratory.io/note/kanaugust/uTX9WoA2tT"
+        },
+        {
+         "title": "Introducing Exploratory v17: Ready for the Era of Agentic Analytics",
+         "desc": "This article introduces Exploratory v17 new features including Data Catalog, Server MCP, Desktop MCP, CLI, Page, and Analytics related enhancements.",
+         "path": "exploratory-v17-announcement-en",
+         "url": "https://exploratory.io/note/kanaugust/lbJ1hHE4jW"
+        },
+        {
          "title": "K-Means Clustering, Visually Explained!",
          "desc": "This post shows how the method works step by step, when it works well, and how to use it in Exploratory.",
          "path": "what-is-k-means-clustering-en",
