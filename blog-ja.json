@@ -7,6 +7,18 @@
       "moreButtonUrl": "https://exploratory.io/insight?type=note&sort=&language=ja&q=tag%3Ablog&searchType=keyword",
       "insights": [
         {
+         "title": "Exploratory データカタログ - 人とAIエージェントのデータ分析基盤",
+         "desc": "Exploratory v17.0で追加された「データカタログ」機能の概要と4つの提供価値を解説した記事です。再現可能なデータ加工やAIによるセマンティクス情報の自動生成、MCP経由での連携によって、AIエージェントに信頼できるデータを効率よく渡す方法を紹介しています。AIを活用した分析の精度や業務効率を向上させたいデータ分析者やビジネスユーザーに役立ちます。",
+         "path": "what-is-data-catalog-ja",
+         "url": "https://exploratory.io/note/kanaugust/ofn4jEU4cO"
+        },
+        {
+         "title": "Exploratory v17 リリース！Agentic Analyticsの時代へ",
+         "desc": "このリリースでは、さらにサーバー MCP、デスクトップ MCP、CLI、ページといった新機能も追加し、Exploratoryは、AIエージェントによるデータ分析、つまり「Agentic Analytics」を支えるプラットフォームへと大きく進化しました。簡単に今回のリリースの主な新機能を紹介します。",
+         "path": "exploratory-v17-announcement-ja",
+         "url": "https://exploratory.io/note/kanaugust/Ijm9KfC8Dk"
+        },
+        {
          "title": "リッカート尺度（5段階・7段階評価）の分析方法：集計・可視化から統計分析まで",
          "desc": "この記事では、リッカート尺度の基本的な考え方から、回答分布の集計、平均値、Top 2 Box、クロス集計、統計検定、相関分析、因子分析まで、実際のアンケートデータを例に解説します。",
          "path": "how-to-analyze-likert-scale-data-ja",
