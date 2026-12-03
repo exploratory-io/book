@@ -1,7 +1,7 @@
 ---
-title: "Page の作成例"
+title: "ページの作成例"
 sidebarTitle: "作成例"
-description: "AI ツールで作った Exploratory Page のダッシュボード、分析ノート、スライドの例と、それぞれの依頼文です。"
+description: "AI ツールで作った Exploratory ページのダッシュボード、分析ノート、スライドの例と、それぞれの依頼文です。"
 ---
 
 注文状況を追うダッシュボードのほかに、分析の結果を文章で読むノートや、会議で説明するスライドも作れます。
@@ -11,7 +11,7 @@ description: "AI ツールで作った Exploratory Page のダッシュボード
 [はじめる](/ja/page/get-started)の手順とは、デザインの参考にしたページが違う依頼文で作りました。
 
 ```text
-Exploratoryサーバーにある「 販売注文データ」を対象にして、注文状況をモニタリングできるインタラクティブなダッシュボードを作ってPageとして公開してください。
+Exploratoryサーバーにある「 販売注文データ」を対象にして、注文状況をモニタリングできるインタラクティブなダッシュボードを作ってExploratory ページとして公開してください。
 デザインについては、以下を参考にしてください。
 https://v0.app/templates/optimus-the-ai-platform-to-build-and-ship-LHv4frpA7Us
 ```
@@ -23,7 +23,7 @@ https://v0.app/templates/optimus-the-ai-platform-to-build-and-ship-LHv4frpA7Us
 ## ノートでブランド A の満足度に関係する要因を読む
 
 ```text
-以下のデータを対象にブランドAの満足度に対して関係する要因をドライバー分析をして、分析レポートをPageで作成してください https://exploratory.io/data/exploratory/SKz6cZH7
+以下のデータを対象にブランドAの満足度に対して関係する要因をドライバー分析をして、分析レポートをExploratory ページで作成してください https://exploratory.io/data/exploratory/SKz6cZH7
 ```
 
 ![ブランド A の満足度を分析したノートの作成例](images/ja/sample-note-2.png)
@@ -33,7 +33,7 @@ https://v0.app/templates/optimus-the-ai-platform-to-build-and-ship-LHv4frpA7Us
 ## スライドで経営層に分析結果を伝える
 
 ```text
-ブランドサーベイのデータがサーバーにパブリッシュされているので、それを元にブランドAの満足度に関するドライバー分析を行って、エグゼクティブ向けのスライドを作ってpageに公開してください。デザインは以下を模倣してください。page作成時の決まりの色は使用しなくてよく、以下のデザインを最大限参考にして作ってください。https://v0.app/templates/ai-product-portfolio-LFFFrvSq9Bb
+ブランドサーベイのデータがサーバーにパブリッシュされているので、それを元にブランドAの満足度に関するドライバー分析を行って、エグゼクティブ向けのスライドを作ってExploratory ページに公開してください。デザインは以下を模倣してください。ページ作成時の決まりの色は使用しなくてよく、以下のデザインを最大限参考にして作ってください。https://v0.app/templates/ai-product-portfolio-LFFFrvSq9Bb
 ```
 
 ![経営層向けスライドの作成例](images/ja/sample-slide-2.png)

@@ -1,21 +1,21 @@
 ---
 sidebarTitle: "はじめる"
-title: "Page を作る"
-description: "Claude などの AI ツールに販売注文データを渡して、注文状況を確認できるダッシュボードを Exploratory Page として公開します。"
+title: "ページを作る"
+description: "Claude などの AI ツールに販売注文データを渡して、注文状況を確認できるダッシュボードを Exploratory ページとして公開します。"
 ---
 
-Exploratory Page を使うと、Claude などの AI ツールにデータと目的を伝えて、ブラウザで開けるダッシュボードや分析レポート、スライドを作れます。ここでは Claude のデスクトップアプリを例に、Exploratory に公開された「販売注文データ」から、注文状況を確認できるダッシュボードを作ります。
+Exploratory ページを使うと、Claude などの AI ツールにデータと目的を伝えて、ブラウザで開けるダッシュボードや分析レポート、スライドを作れます。ここでは Claude のデスクトップアプリを例に、Exploratory に公開された「販売注文データ」から、注文状況を確認できるダッシュボードを作ります。
 
 ## AI ツールを Exploratory につなぐ
 
-Exploratory Page は、Server MCP につないだ AI ツールから作れます。Claude のほか、ChatGPT や Cursor などでも使えます。つなぎ方は、[AI ツールから追加する](/ja/mcp/server/clients/apps)をご覧ください。この例では、Exploratory コネクタを接続済みの Claude のデスクトップアプリから始めます。
+Exploratory ページは、Server MCP につないだ AI ツールから作れます。Claude のほか、ChatGPT や Cursor などでも使えます。つなぎ方は、[AI ツールから追加する](/ja/mcp/server/clients/apps)をご覧ください。この例では、Exploratory コネクタを接続済みの Claude のデスクトップアプリから始めます。
 
 ## 注文状況のダッシュボードを作る
 
 依頼文には、使うデータの名前、ダッシュボードで見たいこと、デザインの参考にしたいページの URL を入れます。
 
 ```text
-Exploratoryサーバーにある「 販売注文データ」を対象にして、注文状況をモニタリングできるインタラクティブなダッシュボードを作ってPageとして公開してください。
+Exploratoryサーバーにある「 販売注文データ」を対象にして、注文状況をモニタリングできるインタラクティブなダッシュボードを作ってExploratory ページとして公開してください。
 デザインについては、以下を参考にしてください。
 https://v0.app/templates/campaignhub-marketing-campaign-management-platfo-wpeZSxe4nfK
 https://v0.app/templates/uxbooster-modern-ux-analytics-dashboard-pHUEegzaKXu
@@ -37,7 +37,7 @@ Exploratory のツール（Get Data Schema や Publish a Page など）を初め
 
 ## Claude にブラウザでの確認を許可する
 
-Chrome の拡張機能「Claude in Chrome」を入れていると、Claude ができた Page を Chrome で開いて確かめることがあります。
+Chrome の拡張機能「Claude in Chrome」を入れていると、Claude ができたページを Chrome で開いて確かめることがあります。
 
 ❶ Claude が Chrome で「ページを開く」許可を求めたら、開こうとしている URL を確認し、「このウェブサイトを常に許可する」を選びます。
 
@@ -51,11 +51,11 @@ Chrome の拡張機能「Claude in Chrome」を入れていると、Claude が�
 
 「新しいタブを開く（Tabs Create）」の確認では、許可する場合に選べるのは「1回だけ許可する」です。確認が出るたびに、このボタンを選びます。
 
-## 完成した Page を開く
+## 完成したページを開く
 
 ❶ ご自身で作ったダッシュボードを開くには、Claude の返事にあるリンクをクリックします。
 
-![Claude の返事にある Page のリンク](images/ja/page-05-done.png)
+![Claude の返事にあるページのリンク](images/ja/page-05-done.png)
 
 ❶ ダッシュボードの「注文件数」で、選んだ期間の注文が何件だったか、前の期間からどれだけ変わったかを確認できます。
 
