@@ -4,7 +4,7 @@ sidebarTitle: "AI Chat (Server)"
 description: "Ask questions in the AI tab on a published data page. Sort and filter the results, or request changes as the owner."
 ---
 
-Open a published data page on exploratory.io and select the **AI** tab (❶). On a sales orders page, for example, you can ask how much each store sold.
+Open a published data page on exploratory.io and select the **AI** tab (❶). To start with a suggested question, click a button in the middle of the chat, such as **Summarize the key metrics** (❷).
 
 ![The full published data page with the AI tab at the top and the Summarize the key metrics button in the middle of the chat](images/en/ai-chat-server-01.png)
 
@@ -18,6 +18,8 @@ You can ask questions when CSV downloads are disabled if you have access to the 
 
 ## Ask about sales by store
 
+To follow this example, open a published dataset with columns for store names and sales amounts. When you filter the table, choose a store from your data.
+
 1. In the chat box at the bottom (❶), type “What were the sales by store?”
 
    ![The AI tab with What were the sales by store? entered in the chat box](images/en/ai-chat-server-02.png)
@@ -26,7 +28,7 @@ You can ask questions when CSV downloads are disabled if you have access to the 
 
    ![The question in the chat box and the Send button at the bottom right](images/en/ai-chat-server-03.png)
 
-To send with the keyboard, press `⌘ Enter` on a Mac or `Ctrl Enter` on Windows. Before you start a conversation, you can also use a button in the middle of the chat, such as **Summarize the key metrics** (❷), marked in the first screenshot.
+To send with the keyboard, press `⌘ Enter` on a Mac or `Ctrl Enter` on Windows.
 
 ## Read the answer and its tables
 
@@ -68,7 +70,7 @@ Click the same heading again to sort from highest to lowest sales.
 
 If you own the published data, you can ask AI to wrangle it. Members of the team that owns the data can also request changes. Team members on the Viewer plan see the viewer interface.
 
-1. Before you start a conversation, click **Clean up this data** (❶) in the middle of the chat. AI checks the data and proposes changes.
+1. Before you start a conversation, click **Clean up this data** (❶) in the middle of the chat. AI checks the data and proposes changes. If you already have a conversation open, type the same request in the chat box.
 
    ![The owner's AI tab with the Clean up this data button in the middle of the chat](images/en/ai-chat-server-10.png)
 
@@ -76,17 +78,15 @@ If you own the published data, you can ask AI to wrangle it. Members of the team
 
    ![A wrangling proposal to clean up notes and move the raw columns to the end](images/en/ai-chat-server-11.png)
 
-3. To apply the proposal to the published data, click **Run** (❶) at the bottom of the card.
+3. To revise the proposal, describe the changes in the chat box (❷) and send your request. To apply the proposal as shown, click **Run** (❶) at the bottom of the card.
 
    ![The Run button at the bottom of the proposal card and the chat box below it](images/en/ai-chat-server-12.png)
 
-   If the run succeeds, the chat shows **Applied to the published data**.
+   If the run succeeds, the chat shows **Applied to the published data**. **Run** on the right of the collapsed proposal means it has already run. Click that row to see the proposal details. Select **View in Table** (❶) on the result card to see the updated data.
 
    ![The Applied to the published data card with the View in Table button](images/en/ai-chat-server-13.png)
 
-During a conversation, you can also send “Clean up this data” from the chat box (❷) below **Run** (❶). Use the same box to tell AI what to change in a proposal.
-
-Select **View in Table** (❶) on the result card to check the updated data. Pages with a **Wrangling Steps** tab also show **View in Wrangling Steps**. To go back to the data before the changes, see [Restore an older version](/en/share/restore).
+Pages with a **Wrangling Steps** tab also show **View in Wrangling Steps**. To go back to the data before the changes, see [Restore an older version](/en/share/restore).
 
 ## Ask questions as a viewer (Viewer)
 
