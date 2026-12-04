@@ -9,35 +9,35 @@ This guide will show you how to create a user account, download, and install Exp
 
 First, please create a user account on [this website](https://exploratory.io/).
 
-![The "Free Trial" button at the top right of the website](images/en/install-01.png)
+![The "Free Trial" button at the top right of the website](images/install-01.png)
 
 ### Select a Plan
 
 Click the “Try for Free” button on the plan that you want to try.
 
-![The list of plans on the pricing page](images/en/install-02.png)
+![The list of plans on the pricing page](images/install-02.png)
 
 ### Finish the Sign Up
 
 Enter the required information and click the “Sign Up” button to finish the sign-up process.
 
-![The account form and the "Sign Up" button](images/en/install-03.png)
+![The account form and the "Sign Up" button](images/install-03.png)
 
 ## 2. Activate Your Account
 
 You will receive an email to activate your account. Click the green “Activate Account” button to activate your account.
 
-![The activation email](images/en/install-04.png)
+![The activation email](images/install-04.png)
 
 ## 3. Download Exploratory Desktop
 
 Download the Exploratory Desktop from the [Download Page](https://exploratory.io/download).
 
-![The download button on the download page](images/en/install-05.png)
+![The download button on the download page](images/install-05.png)
 
 If you are using a Mac, select “Intel Chip” or “Apple Chip” according to your Mac.
 
-![The dialog to choose the Mac chip](images/en/install-06.png)
+![The dialog to choose the Mac chip](images/install-06.png)
 
 ## 4. Open Exploratory Desktop
 
@@ -47,51 +47,51 @@ After downloading the Exploratory Desktop, double-click the downloaded file and 
 
 Double click the downloaded Exploratory_x.x.x.x_MAC_INTEL.dmg file. (The file name will be `Exploratory <Version Number>_<Platform>_<Chip>.dmg`)
 
-![The dmg file in the Downloads folder](images/en/install-07.png)
+![The dmg file in the Downloads folder](images/install-07.png)
 
 Drag and drop the Exploratory.app icon into the Applications folder.
 
-![Dragging the Exploratory icon into the Applications folder](images/en/install-08.png)
+![Dragging the Exploratory icon into the Applications folder](images/install-08.png)
 
 ### For Windows
 
 Double click the downloaded Exploratory_64bit-x.x.x.x.exe file. (The file name will be `Exploratory_64bit-<Version Number>.exe`)
 
-![The installer in the Downloads folder](images/en/install-09.png)
+![The installer in the Downloads folder](images/install-09.png)
 
 Specify the folder where you want to install Exploratory Desktop and click the “Install” button.
 
-![The installation folder screen](images/en/install-10.png)
+![The installation folder screen](images/install-10.png)
 
 To open Exploratory Desktop, double-click the Exploratory shortcut.
 
-![The Exploratory shortcut on the desktop](images/en/install-11.png)
+![The Exploratory shortcut on the desktop](images/install-11.png)
 
 Or if you are using Windows 10, you can open Exploratory Desktop from the Start Menu.
 
-![The Windows 10 Start Menu](images/en/install-12.png)
+![The Windows 10 Start Menu](images/install-12.png)
 
 If you are using Windows 11, you can open Exploratory Desktop from the Search Menu.
 
-![The Windows 11 Search Menu](images/en/install-13.png)
+![The Windows 11 Search Menu](images/install-13.png)
 
 ## 5. Setup Exploratory Repository
 
 After opening Exploratory Desktop, you will see a dialog to select a location for the Exploratory Repository. You can keep the default setting and click the “Next” button to proceed to the next step.
 
-![The repository location dialog](images/en/install-14.png)
+![The repository location dialog](images/install-14.png)
 
 ## 6. Sign In
 
 In the Sign-in dialog, enter the user name and password you have created earlier and click the “Login” button, and proceed to the next step.
 
-![The sign-in screen](images/en/install-15.png)
+![The sign-in screen](images/install-15.png)
 
 ## 7. Install
 
 In the next installation screen, click the “Start Install” button.
 
-![The screen with the "Start Install" button](images/en/install-16.png)
+![The screen with the "Start Install" button](images/install-16.png)
 
 All the required software installation will begin automatically. Depending on network conditions, this may take from 5 to 15 minutes.
 
@@ -101,7 +101,7 @@ If the required software is not installed automatically during the installation 
 
 To install Git or R, click the green “Download” button in the dialog to download Git or R.
 
-![The manual installation dialog](images/en/install-17.png)
+![The manual installation dialog](images/install-17.png)
 
 Then run the downloaded Git or R installer to manually install Git/R. For more information, please see the following note
 
@@ -109,11 +109,11 @@ How to Install Git & R Manually - [link](https://exploratory.io/note/exploratory
 
 Finally, click the “Start Install” button to install the R package.
 
-![The R package installation screen](images/en/install-18.png)
+![The R package installation screen](images/install-18.png)
 
 Once installation is complete, the Project List page will automatically appear.
 
-![The Project List page](images/en/install-19.png)
+![The Project List page](images/install-19.png)
 
 ## Any Troubles with Installation
 
@@ -131,19 +131,19 @@ If needed, you can also disable all AI features at the system level by following
 
 To access the AI settings, click “System Settings” from the Project List page.
 
-!["System Settings" on the Project List page](images/en/install-20.png)
+!["System Settings" on the Project List page](images/install-20.png)
 
 In the dialog that appears, navigate to the “AI” tab.
 
-![The "AI" tab in System Settings](images/en/install-21.png)
+![The "AI" tab in System Settings](images/install-21.png)
 
 At the top of the AI tab, you will see the “Enable AI Features” checkbox. By default, it is checked, meaning AI features are enabled.
 
-!["Enable AI Features" checked](images/en/install-22.png)
+!["Enable AI Features" checked](images/install-22.png)
 
 To disable all AI features, uncheck “Enable AI Features” and click “OK”.
 
-!["Enable AI Features" unchecked, and the "OK" button](images/en/install-23.png)
+!["Enable AI Features" unchecked, and the "OK" button](images/install-23.png)
 
 This will hide all AI-related menus, buttons, and features throughout the application.
 
