@@ -86,9 +86,9 @@ This example adds a column for the order month.
 
    ![Run button for the wrangling proposal](images/en/ai-tab/12-run.png)
 
-To revise the proposal, describe the changes in the chat box. Click **Send** to get an updated proposal.
+AI can revise the proposal based on your feedback. Follow steps 1 and 2 (figures 09 and 10) to send a revised request.
 
-Check the results with **View in Table** and the new steps with **View in Wrangling Steps**. You can restore the previous version from **Version History**.
+You can check the results with **View in Table**. **View in Wrangling Steps** also appears on pages with a **Wrangling Steps** tab. You can restore the previous version from **Version History**.
 
 ## Ask questions as a viewer (Viewer)
 
@@ -100,7 +100,7 @@ Viewers do not receive wrangling proposals and cannot change the published data 
 
 The AI tab uses the credits of the person who uses it. The AI tab and AI Assistant in Exploratory Desktop use the same credit balance.
 
-If you run out of credits, the chat shows **You've used all your AI credits for this month**. **Current Plan** and **Reset Date** appear when their respective values are available. To continue before the reset, choose **Upgrade Plan** or **Buy AI Credits**. When you have credits again, click **Retry** to send the same request again.
+If you run out of credits, the chat shows **You've used all your AI credits for this month**. **Current Plan** and **Reset Date** appear when their respective values are available. The notice links to plan upgrades and additional credit purchases. Once credits are available again, you can retry the same request.
 
 ## Related pages
 
