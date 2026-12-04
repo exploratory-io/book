@@ -1,0 +1,104 @@
+---
+title: "Ask Questions About Published Data with AI Chat"
+sidebarTitle: "AI Chat (Server)"
+description: "Ask questions in the AI tab on a published data page. Sort and filter the results, or request changes as the owner."
+---
+
+Open a published data page on exploratory.io and select the **AI** tab (❶). On a sales orders page, for example, you can ask how much each store sold.
+
+![The full published data page with the AI tab marked in the row at the top](images/en/ai-chat-server-01.png)
+
+In the row at the top of the page, the **AI** tab (❶) is just to the right of **Table**.
+
+![A closer view of the AI tab next to Table](images/en/ai-chat-server-01-detail.png)
+
+To use the **AI** tab, sign in with an account that can view the data page and its rows and has permission to use SQL. You can ask questions when CSV downloads are disabled if you have access to the rows. The AI tab is unavailable for data that uses parameters.
+
+## Ask about sales by store
+
+1. In the chat box at the bottom (❶), type “What were the sales by store?”
+
+   ![The AI tab with What were the sales by store? entered in the chat box](images/en/ai-chat-server-02.png)
+
+2. Click the upward arrow, **Send** (❶), on the right of the chat box. The answer appears below your question.
+
+   ![The question in the chat box and the Send button at the bottom right](images/en/ai-chat-server-03.png)
+
+To send with the keyboard, press `⌘ Enter` on a Mac or `Ctrl Enter` on Windows. Before you start a conversation, you can also use a button in the middle of the chat, such as **Summarize the key metrics**.
+
+## Read the answer and its tables
+
+AI answers in text. If the result has several rows, such as sales by store, AI may include a table. An answer can include up to three tables.
+
+![A text answer about sales by store with a table below it](images/en/ai-chat-server-04.png)
+
+Scroll down in a table to load more rows. If the table has a display limit, the note above it shows how many rows you can view. Scroll up in the chat to read older messages.
+
+When a table opens, Exploratory runs the same query against the published data again. If the data changed after the answer, a note above the table shows when the data changed. The values in the table may differ from those in the answer text.
+
+### Sort the table by sales
+
+1. Click the **Total sales** column heading (❶). An arrow appears next to the heading, and the stores appear from lowest to highest sales.
+
+   ![The Total sales column heading and the table sorted in ascending order](images/en/ai-chat-server-05.png)
+
+Click the same heading again to sort from highest to lowest sales.
+
+### Filter the table to a single store
+
+1. Click the filter icon (❶) to the right of **Store**. The **Store** filter opens.
+
+   ![The filter icon in the Store column of the answer table](images/en/ai-chat-server-06.png)
+
+2. On **Values**, select the checkbox for **Hakata** (❶).
+
+   ![The Hakata checkbox in the Store filter](images/en/ai-chat-server-07.png)
+
+3. Click **Apply** (❶). The table shows only the row for Hakata.
+
+   ![The filter with Hakata selected and the Apply button at the bottom right](images/en/ai-chat-server-08.png)
+
+## Request changes as an owner (Author)
+
+If you own the published data, you can ask AI to wrangle it. Members of the team that owns the data can also request changes. Team members on the Viewer plan see the viewer interface.
+
+1. Before you start a conversation, click **Clean up this data** (❶) in the middle of the chat. AI checks the data and proposes changes.
+
+   ![The owner's AI tab with the Clean up this data button in the middle of the chat](images/en/ai-chat-server-09.png)
+
+2. Review **Wrangling proposal** (❶). In this example, AI proposes converting the text “None” in **Notes** to missing values and renaming the original date and amount columns. **Proposed, not applied** means the published data has yet to change.
+
+   ![A wrangling proposal to clean up notes and rename original columns](images/en/ai-chat-server-10.png)
+
+3. To apply the proposal to the published data, click **Run** (❶) at the bottom of the card. If the run succeeds, the chat shows **Applied to the published data**.
+
+   ![The Run button at the bottom of the proposal card and the chat box below it](images/en/ai-chat-server-11.png)
+
+If you already started a conversation, send “Clean up this data” from the chat box. You can use the same box to tell AI what to change in a proposal.
+
+Select **View in Table** to check the updated data. Pages with a **Wrangling Steps** tab also show **View in Wrangling Steps**. To restore the previous version, open **Version History**.
+
+## Ask questions as a viewer (Viewer)
+
+When you open the **AI** tab as a viewer, the heading reads **Ask AI questions about this data**. The buttons in the middle of the chat include **Summarize the key metrics**.
+
+![The viewer's AI tab before the conversation starts, with three question buttons](images/en/ai-chat-server-12.png)
+
+You can ask questions and read answers and tables for the data shared with you. Here is an answer to “What were the sales by country?”
+
+![The answer and table of sales by country in a viewer's chat](images/en/ai-chat-server-13.png)
+
+If the owner limits rows or columns in **Data Limit**, AI uses only the data within those limits.
+
+Viewers do not receive wrangling proposals and cannot change the published data from the AI tab. Each account has its own conversation for the data page.
+
+## AI credits
+
+The AI tab uses the credits of the person who uses it. The AI tab and AI Assistant in Exploratory Desktop use the same credit balance.
+
+If you run out of credits, the chat shows **You've used all your AI credits for this month**. **Current Plan** and **Reset Date** appear when their respective values are available. The notice links to plan upgrades and additional credit purchases. Once credits are available again, you can retry the same request.
+
+## Related pages
+
+- [Use the Data Catalog on the server](/en/data-catalog/server-ui)
+- [Publish data](/en/data-catalog/publish)
