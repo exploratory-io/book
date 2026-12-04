@@ -260,6 +260,7 @@
                     "pages": [
                       "en/data-catalog/import",
                       "en/data-catalog/server-ui",
+                      "en/data-catalog/ai-tab",
                       "en/data-catalog/ai"
                     ],
                     "root": "en/data-catalog/use"
@@ -849,6 +850,7 @@
                     "pages": [
                       "ja/data-catalog/import",
                       "ja/data-catalog/server-ui",
+                      "ja/data-catalog/ai-tab",
                       "ja/data-catalog/ai"
                     ],
                     "root": "ja/data-catalog/use"
