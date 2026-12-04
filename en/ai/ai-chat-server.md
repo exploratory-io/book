@@ -82,7 +82,7 @@ If you own the published data, you can ask AI to wrangle it. Members of the team
 
    ![The Run button at the bottom of the proposal card and the chat box below it](images/en/ai-chat-server-12.png)
 
-   If the run succeeds, the chat shows **Applied to the published data**. **Run** on the right of the collapsed proposal means it has already run. Click that row to see the proposal details. Select **View in Table** (❶) on the result card to see the updated data.
+   If the run succeeds, the chat shows **Applied to the published data**. **Run** on the right of the collapsed proposal means it has already run. You can expand the **Wrangling proposal** row to review its steps. Select **View in Table** (❶) on the result card to see the updated data.
 
    ![The Applied to the published data card with the View in Table button](images/en/ai-chat-server-13.png)
 
