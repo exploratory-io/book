@@ -6,13 +6,15 @@ description: "Ask questions in the AI tab on a published data page. Sort and fil
 
 Open a published data page on exploratory.io and select the **AI** tab (❶). On a sales orders page, for example, you can ask how much each store sold.
 
-![The full published data page with the AI tab marked in the row at the top](images/en/ai-chat-server-01.png)
+![The full published data page with the AI tab at the top and the Summarize the key metrics button in the middle of the chat](images/en/ai-chat-server-01.png)
 
 In the row at the top of the page, the **AI** tab (❶) is just to the right of **Table**.
 
 ![A closer view of the AI tab next to Table](images/en/ai-chat-server-01-detail.png)
 
-To use the **AI** tab, sign in with an account that can view the data page and its rows and has permission to use SQL. You can ask questions when CSV downloads are disabled if you have access to the rows. The AI tab is unavailable for data that uses parameters.
+The **AI** tab requires a published data page backed by the full dataset. Sign in with an account that can view the page and its rows and has permission to use SQL. Access through a shared link alone does not give you access to AI. The AI tab is unavailable for data that uses parameters.
+
+You can ask questions when CSV downloads are disabled if you have access to the rows. If CSV downloads are limited to the owner and the rows are withheld, viewers cannot use AI.
 
 ## Ask about sales by store
 
@@ -24,7 +26,7 @@ To use the **AI** tab, sign in with an account that can view the data page and i
 
    ![The question in the chat box and the Send button at the bottom right](images/en/ai-chat-server-03.png)
 
-To send with the keyboard, press `⌘ Enter` on a Mac or `Ctrl Enter` on Windows. Before you start a conversation, you can also use a button in the middle of the chat, such as **Summarize the key metrics**.
+To send with the keyboard, press `⌘ Enter` on a Mac or `Ctrl Enter` on Windows. Before you start a conversation, you can also use a button in the middle of the chat, such as **Summarize the key metrics** (❷), marked in the first screenshot.
 
 ## Read the answer and its tables
 
@@ -54,9 +56,13 @@ Click the same heading again to sort from highest to lowest sales.
 
    ![The Hakata checkbox in the Store filter](images/en/ai-chat-server-07.png)
 
-3. Click **Apply** (❶). The table shows only the row for Hakata.
+3. Click **Apply** (❶).
 
    ![The filter with Hakata selected and the Apply button at the bottom right](images/en/ai-chat-server-08.png)
+
+   The table shows only the row for Hakata. The active filter appears above the table.
+
+   ![The filtered answer table showing only the Hakata row](images/en/ai-chat-server-09.png)
 
 ## Request changes as an owner (Author)
 
@@ -64,29 +70,33 @@ If you own the published data, you can ask AI to wrangle it. Members of the team
 
 1. Before you start a conversation, click **Clean up this data** (❶) in the middle of the chat. AI checks the data and proposes changes.
 
-   ![The owner's AI tab with the Clean up this data button in the middle of the chat](images/en/ai-chat-server-09.png)
+   ![The owner's AI tab with the Clean up this data button in the middle of the chat](images/en/ai-chat-server-10.png)
 
-2. Review **Wrangling proposal** (❶). In this example, AI proposes converting the text “None” in **Notes** to missing values and renaming the original date and amount columns. **Proposed, not applied** means the published data has yet to change.
+2. Review **Wrangling proposal** (❶). In this example, AI proposes converting the text “None” in **Notes** to missing values and moving the raw date and amount columns to the end. **Proposed, not applied** means the published data has yet to change.
 
-   ![A wrangling proposal to clean up notes and rename original columns](images/en/ai-chat-server-10.png)
+   ![A wrangling proposal to clean up notes and move the raw columns to the end](images/en/ai-chat-server-11.png)
 
-3. To apply the proposal to the published data, click **Run** (❶) at the bottom of the card. If the run succeeds, the chat shows **Applied to the published data**.
+3. To apply the proposal to the published data, click **Run** (❶) at the bottom of the card.
 
-   ![The Run button at the bottom of the proposal card and the chat box below it](images/en/ai-chat-server-11.png)
+   ![The Run button at the bottom of the proposal card and the chat box below it](images/en/ai-chat-server-12.png)
 
-If you already started a conversation, send “Clean up this data” from the chat box. You can use the same box to tell AI what to change in a proposal.
+   If the run succeeds, the chat shows **Applied to the published data**.
 
-Select **View in Table** to check the updated data. Pages with a **Wrangling Steps** tab also show **View in Wrangling Steps**. To restore the previous version, open **Version History**.
+   ![The Applied to the published data card with the View in Table button](images/en/ai-chat-server-13.png)
+
+During a conversation, you can also send “Clean up this data” from the chat box (❷) below **Run** (❶). Use the same box to tell AI what to change in a proposal.
+
+Select **View in Table** (❶) on the result card to check the updated data. Pages with a **Wrangling Steps** tab also show **View in Wrangling Steps**. To go back to the data before the changes, see [Restore an older version](/en/share/restore).
 
 ## Ask questions as a viewer (Viewer)
 
 When you open the **AI** tab as a viewer, the heading reads **Ask AI questions about this data**. The buttons in the middle of the chat include **Summarize the key metrics**.
 
-![The viewer's AI tab before the conversation starts, with three question buttons](images/en/ai-chat-server-12.png)
+![The viewer's AI tab before the conversation starts, with three question buttons](images/en/ai-chat-server-14.png)
 
 You can ask questions and read answers and tables for the data shared with you. Here is an answer to “What were the sales by country?”
 
-![The answer and table of sales by country in a viewer's chat](images/en/ai-chat-server-13.png)
+![The answer and table of sales by country in a viewer's chat](images/en/ai-chat-server-15.png)
 
 If the owner limits rows or columns in **Data Limit**, AI uses only the data within those limits.
 
