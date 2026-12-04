@@ -14,7 +14,7 @@ In the row at the top of the page, the **AI** tab (❶) is just to the right of 
 
 The **AI** tab requires a published data page backed by the full dataset. Sign in with an account that can view the page and its rows and has permission to use SQL. Access through a shared link alone does not give you access to AI. The AI tab is unavailable for data that uses parameters.
 
-You can ask questions when CSV downloads are disabled if you have access to the rows. If CSV downloads are limited to the owner and the rows are withheld, viewers cannot use AI.
+You can ask questions when CSV downloads are disabled if you have access to the rows. If **CSV Download** is set to **Only Author** and the rows are withheld, viewers cannot use AI.
 
 ## Ask about sales by channel
 
