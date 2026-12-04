@@ -86,7 +86,7 @@ If you own the published data, you can ask AI to wrangle it. Members of the team
 
    ![The result card with buttons for the table and wrangling steps](images/en/ai-chat-server-13.png)
 
-After a successful run, **Run** on the right of the collapsed **Wrangling proposal** row indicates that the proposal has run. Expand the row to see its steps again.
+**Run** on the collapsed **Wrangling proposal** row means the proposal has already run.
 
 ### Check the updated table and steps
 
@@ -98,7 +98,7 @@ After a successful run, **Run** on the right of the collapsed **Wrangling propos
 
    ![The days_to_ship column and the number of days for each order](images/en/ai-chat-server-13a-detail.png)
 
-2. On the result card in the **AI** tab, click **View in Wrangling Steps**. The **Wrangling Steps** tab shows the steps AI added after the existing ones, including the calculation for the order month (❶).
+2. On the result card in the **AI** tab, click **View in Wrangling Steps**. The **Wrangling Steps** tab shows the steps AI added after the existing ones, including the calculation that creates the **order_month** column (❶).
 
    ![The new calculation for order month in the wrangling diagram](images/en/ai-chat-server-13b.png)
 
@@ -121,6 +121,10 @@ Steps marked **Proposed** already affect the published data. You can review and 
    The step leaves the list on the right. It stays in the diagram (❶) and its **Proposed** label disappears.
 
    ![The accepted calculation in the diagram without the Proposed label](images/en/ai-chat-server-13f.png)
+
+   The list on the right has gone from 2 proposed steps to **1 remaining** (❶), step 16 for days to ship.
+
+   ![One proposed step remaining after accepting step 17](images/en/ai-chat-server-13f-detail.png)
 
 ### Restore the version before the changes
 
