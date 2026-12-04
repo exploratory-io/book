@@ -8,7 +8,7 @@ AI アプリから MCP で使うことも、ターミナルや自動処理から
 
 | やりたいこと | 読むところ |
 | --- | --- |
-| Exploratory Desktop をインストールする | [インストールガイド](/ja/howto/install) |
+| Exploratory Desktop をインストールする | [インストールガイド](/ja/install) |
 | AI アプリを Exploratory につなぐ | [Exploratory MCP](/ja/mcp) |
 | ターミナルや自動処理から Exploratory を使う | [Exploratory CLI](/ja/cli) |
 | Exploratory Desktop の機能を調べる | [製品の機能](/ja/product-features)とそれ以降の章 |

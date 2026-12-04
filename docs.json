@@ -23,7 +23,7 @@
                 "group": "Getting Started",
                 "root": "en/index",
                 "pages": [
-                  "en/howto/install"
+                  "en/install"
                 ]
               },
               {
@@ -639,7 +639,7 @@
                 "group": "はじめに",
                 "root": "ja/index",
                 "pages": [
-                  "ja/howto/install"
+                  "ja/install"
                 ]
               },
               {
@@ -1025,6 +1025,14 @@
     {
       "source": "/en/data-catalog/ai-tab",
       "destination": "/en/ai/ai-chat-server"
+    },
+    {
+      "source": "/ja/howto/install",
+      "destination": "/ja/install"
+    },
+    {
+      "source": "/en/howto/install",
+      "destination": "/en/install"
     },
     {
       "source": "/ja/data-catalog/local",
