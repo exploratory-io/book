@@ -244,7 +244,8 @@
                   "en/ai/ai-data-wrangling",
                   "en/ai/ai-data",
                   "en/ai/ai-summary",
-                  "en/ai/ai-note-editor"
+                  "en/ai/ai-note-editor",
+                  "en/ai/ai-chat-server"
                 ],
                 "root": "en/ai"
               },
@@ -266,7 +267,6 @@
                     "pages": [
                       "en/data-catalog/import",
                       "en/data-catalog/server-ui",
-                      "en/data-catalog/ai-tab",
                       "en/data-catalog/ai"
                     ],
                     "root": "en/data-catalog/use"
@@ -841,7 +841,8 @@
                   "ja/ai/ai-data-wrangling",
                   "ja/ai/ai-data",
                   "ja/ai/ai-summary",
-                  "ja/ai/ai-note-editor"
+                  "ja/ai/ai-note-editor",
+                  "ja/ai/ai-chat-server"
                 ]
               },
               {
@@ -862,7 +863,6 @@
                     "pages": [
                       "ja/data-catalog/import",
                       "ja/data-catalog/server-ui",
-                      "ja/data-catalog/ai-tab",
                       "ja/data-catalog/ai"
                     ],
                     "root": "ja/data-catalog/use"
@@ -1018,6 +1018,14 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/ja/data-catalog/ai-tab",
+      "destination": "/ja/ai/ai-chat-server"
+    },
+    {
+      "source": "/en/data-catalog/ai-tab",
+      "destination": "/en/ai/ai-chat-server"
+    },
     {
       "source": "/ja/howto/install",
       "destination": "/ja/install"
