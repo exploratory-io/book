@@ -19,9 +19,9 @@
           {
             "group": "Exploratory",
             "pages": [
-              "en/index",
               {
                 "group": "Getting Started",
+                "root": "en/index",
                 "pages": [
                   "en/howto/install"
                 ]
@@ -634,9 +634,9 @@
           {
             "group": "Exploratory",
             "pages": [
-              "ja/index",
               {
                 "group": "はじめに",
+                "root": "ja/index",
                 "pages": [
                   "ja/howto/install"
                 ]
