@@ -599,6 +599,7 @@
               {
                 "group": "Setup",
                 "pages": [
+                  "en/howto/install",
                   "en/howto/stopmcafee",
                   "en/howto/set_exploratory_home",
                   "en/howto/holiday",
@@ -983,6 +984,7 @@
               {
                 "group": "セットアップ",
                 "pages": [
+                  "ja/howto/install",
                   "ja/howto/set_exploratory_home"
                 ],
                 "root": "ja/setup"
