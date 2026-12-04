@@ -284,6 +284,7 @@
                       "en/import/s3",
                       "en/import/google-drive",
                       "en/import/google-cloud-storage",
+                      "en/import/sftp",
                       "en/import/excel",
                       "en/import/json",
                       "en/import/log",
@@ -883,6 +884,13 @@
                       "ja/import/postgresql"
                     ],
                     "root": "ja/database-data"
+                  },
+                  {
+                    "group": "ファイルのデータ",
+                    "pages": [
+                      "ja/import/sftp"
+                    ],
+                    "root": "ja/file-data"
                   },
                   {
                     "group": "クラウドアプリのデータ",
