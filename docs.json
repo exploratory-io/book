@@ -21,6 +21,12 @@
             "pages": [
               "en/index",
               {
+                "group": "Getting Started",
+                "pages": [
+                  "en/howto/install"
+                ]
+              },
+              {
                 "group": "Exploratory MCP",
                 "pages": [
                   {
@@ -599,7 +605,6 @@
               {
                 "group": "Setup",
                 "pages": [
-                  "en/howto/install",
                   "en/howto/stopmcafee",
                   "en/howto/set_exploratory_home",
                   "en/howto/holiday",
@@ -630,6 +635,12 @@
             "group": "Exploratory",
             "pages": [
               "ja/index",
+              {
+                "group": "はじめに",
+                "pages": [
+                  "ja/howto/install"
+                ]
+              },
               {
                 "group": "Exploratory MCP",
                 "pages": [
@@ -984,7 +995,6 @@
               {
                 "group": "セットアップ",
                 "pages": [
-                  "ja/howto/install",
                   "ja/howto/set_exploratory_home"
                 ],
                 "root": "ja/setup"
