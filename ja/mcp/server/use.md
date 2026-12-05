@@ -12,7 +12,7 @@ title: "使い方"
 | チャートの数値を取得する | [チャートの数値を取得する](#chart) | fetch、chart_get_data、chart_query |
 | アナリティクスの結果を取得する | [アナリティクスの結果を取得する](#analytics) | fetch、analytics_get_result |
 | 結果をファイルに保存する | [結果をファイルに保存する](#export) | query_dataset、dataframe_export |
-| ダッシュボードやレポートを Page として公開する | [Page を作る](#page) | get_page_guide、page_publish、page_update |
+| ダッシュボードやレポートをページとして公開する | [ページを作る](#page) | get_page_guide、page_publish、page_update |
 
 ターミナルから同じことをするときは、CLI Server の[使い方](/ja/cli/server/use)を参照してください。
 
@@ -89,18 +89,18 @@ AI は、query_dataset と同じ指定で絞り込みや集計をして、datafr
 
 <a id="page"></a>
 
-## Page を作る
+## ページを作る
 
 ```text
-Exploratory サーバーにある「Sales Orders (Line Items)」のデータを対象にして、注文状況をモニタリングできるインタラクティブなダッシュボードを作ってPageとして公開してください。
+Exploratory サーバーにある「Sales Orders (Line Items)」のデータを対象にして、注文状況をモニタリングできるインタラクティブなダッシュボードを作ってExploratory ページとして公開してください。
 デザインについては、以下を参考にしてください。
 https://v0.app/templates/optimus-the-ai-platform-to-build-and-ship-LHv4frpA7Us
 ```
 
-AI は、get_page_guide で Page の書き方を確かめ、データの列を調べてから、page_publish で Page を公開し、URL を返します。Page は、ブラウザで開けるダッシュボードや分析レポート、スライドです。公開されたデータを、開くたびに読み込みます。公開した直後の Page は非公開で、共有できるのは作った本人だけです。使うデータの名前と、見たいことを伝えてください。デザインの参考にしたいページがあれば、その URL も添えます。
+AI は、get_page_guide でページの書き方を確かめ、データの列を調べてから、page_publish でページを公開し、URL を返します。ページは、ブラウザで開けるダッシュボードや分析レポート、スライドです。公開されたデータを、開くたびに読み込みます。公開した直後のページは非公開で、共有できるのは作った本人だけです。使うデータの名前と、見たいことを伝えてください。デザインの参考にしたいページがあれば、その URL も添えます。
 
 次の画像は、上の依頼文で作ったダッシュボードです。
 
 ![注文状況のダッシュボードの作成例](images/ja/sample-dashboard.png)
 
-手順の詳細と、ノートやスライドの例は、[Page を作る](/ja/page/get-started)をご覧ください。
+手順の詳細と、ノートやスライドの例は、[ページを作る](/ja/page/get-started)をご覧ください。

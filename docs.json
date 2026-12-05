@@ -19,7 +19,13 @@
           {
             "group": "Exploratory",
             "pages": [
-              "en/index",
+              {
+                "group": "Getting Started",
+                "root": "en/index",
+                "pages": [
+                  "en/install"
+                ]
+              },
               {
                 "group": "Exploratory MCP",
                 "pages": [
@@ -238,7 +244,8 @@
                   "en/ai/ai-data-wrangling",
                   "en/ai/ai-data",
                   "en/ai/ai-summary",
-                  "en/ai/ai-note-editor"
+                  "en/ai/ai-note-editor",
+                  "en/ai/ai-chat-server"
                 ],
                 "root": "en/ai"
               },
@@ -277,6 +284,7 @@
                       "en/import/s3",
                       "en/import/google-drive",
                       "en/import/google-cloud-storage",
+                      "en/import/sftp",
                       "en/import/excel",
                       "en/import/json",
                       "en/import/log",
@@ -628,7 +636,13 @@
           {
             "group": "Exploratory",
             "pages": [
-              "ja/index",
+              {
+                "group": "はじめに",
+                "root": "ja/index",
+                "pages": [
+                  "ja/install"
+                ]
+              },
               {
                 "group": "Exploratory MCP",
                 "pages": [
@@ -828,11 +842,12 @@
                   "ja/ai/ai-data-wrangling",
                   "ja/ai/ai-data",
                   "ja/ai/ai-summary",
-                  "ja/ai/ai-note-editor"
+                  "ja/ai/ai-note-editor",
+                  "ja/ai/ai-chat-server"
                 ]
               },
               {
-                "group": "Page",
+                "group": "ページ",
                 "pages": [
                   "ja/page/get-started",
                   "ja/page/examples"
@@ -869,6 +884,13 @@
                       "ja/import/postgresql"
                     ],
                     "root": "ja/database-data"
+                  },
+                  {
+                    "group": "ファイルのデータ",
+                    "pages": [
+                      "ja/import/sftp"
+                    ],
+                    "root": "ja/file-data"
                   },
                   {
                     "group": "クラウドアプリのデータ",
@@ -1004,6 +1026,22 @@
     ]
   },
   "redirects": [
+    {
+      "source": "/ja/data-catalog/ai-tab",
+      "destination": "/ja/ai/ai-chat-server"
+    },
+    {
+      "source": "/en/data-catalog/ai-tab",
+      "destination": "/en/ai/ai-chat-server"
+    },
+    {
+      "source": "/ja/howto/install",
+      "destination": "/ja/install"
+    },
+    {
+      "source": "/en/howto/install",
+      "destination": "/en/install"
+    },
     {
       "source": "/ja/data-catalog/local",
       "destination": "/ja/data-catalog/publish"

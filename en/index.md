@@ -9,6 +9,7 @@ You can also use Exploratory from an AI app through MCP, or from a terminal or a
 
 | What you want to do | Where to read |
 | --- | --- |
+| Install Exploratory Desktop | [How to Install Exploratory Desktop](/en/install) |
 | Connect an AI app to Exploratory | [Exploratory MCP](/en/mcp) |
 | Use Exploratory from a terminal or an automated process | [Exploratory CLI](/en/cli) |
 | Look up a feature of Exploratory Desktop | [Product Features](/en/product-features) and the chapters after it |
