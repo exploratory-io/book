@@ -7,6 +7,18 @@
       "moreButtonUrl": "https://exploratory.io/insight?type=note&sort=&language=en&q=tag%3Ablog&searchType=keyword",
       "insights": [
         {
+         "title": "Analyze Sensitive Data Locally with AI Agents Using Exploratory’s Local Data Catalog",
+         "desc": "This guide introduces Exploratory v17's Local Data Catalog, a tool designed to store, document, and reuse prepared datasets directly on your computer. It explains how to filter and query data locally using DuckDB, schedule automated updates, and safely connect sensitive datasets to AI agents without uploading raw data to external servers. It is useful for data analysts and teams handling sensitive records who need reusable, secure data workflows.",
+         "path": "local-data-catalog-analyze-sensitive-data-with-ai-agent-en",
+         "url": "https://exploratory.io/note/kanaugust/IyL0eAC7bd"
+        },
+        {
+         "title": "What If Data Analysts Didn't Have to Answer Every Data Question?",
+         "desc": "This article explores how publishing curated datasets to a Data Catalog enables teammates and AI agents to query data directly using natural language. It outlines how analysts can provide trusted, context-rich data to reduce ad-hoc reporting requests. This guide is useful for data analysts and team leads looking to streamline data access across their organization.",
+         "path": "what-if-data-analyst-didnt-have-to-answer-every-data-question-en",
+         "url": "https://exploratory.io/note/kanaugust/Buo6sLI4mV"
+        },
+        {
          "title": "What is Data Catalog? Better AI Analytics Starts with Better Data",
          "desc": "This article introduces Exploratory Data Catalog, a tool designed to provide AI agents with clean, reproducible, and context-rich data via MCP. It highlights four core capabilities — Prepare, Understand, Access, and Control — to solve common challenges like data quality issues, ambiguous metrics, and inefficient access. It is useful for data analysts, business teams, and analytics professionals looking to build reliable AI-driven analytics workflows.",
          "path": "what-is-data-catalog-en",
