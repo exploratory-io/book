@@ -1,5 +1,5 @@
 ---
-title: "Project Collaboration"
+title: "Collaboration"
 ---
 
 This page explains how to work on one project together with your team members. You will learn how to bring in other members' changes, how to choose when you each changed the same thing, and how to switch a project that is already published.
