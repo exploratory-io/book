@@ -7693,6 +7693,14 @@
       "destination": "/en/r_script"
     },
     {
+      "source": "/en/share/project-collaboration",
+      "destination": "/en/collaboration"
+    },
+    {
+      "source": "/ja/share/project-collaboration",
+      "destination": "/ja/collaboration"
+    },
+    {
       "source": "/release-note",
       "destination": "/en/release-note"
     },
