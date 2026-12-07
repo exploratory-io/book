@@ -274,6 +274,7 @@
                 ],
                 "root": "en/data-catalog"
               },
+              "en/collaboration",
               {
                 "group": "Data Import",
                 "pages": [
@@ -872,6 +873,7 @@
                 ],
                 "root": "ja/data-catalog"
               },
+              "ja/collaboration",
               {
                 "group": "データのインポート",
                 "pages": [
@@ -7691,6 +7693,14 @@
     {
       "source": "/en/r_script.html",
       "destination": "/en/r_script"
+    },
+    {
+      "source": "/en/share/project-collaboration",
+      "destination": "/en/collaboration"
+    },
+    {
+      "source": "/ja/share/project-collaboration",
+      "destination": "/ja/collaboration"
     },
     {
       "source": "/release-note",
