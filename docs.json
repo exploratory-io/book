@@ -404,6 +404,7 @@
                   "en/wrangling/recode",
                   "en/wrangling/case_when",
                   "en/wrangling/categories",
+                  "en/wrangling/convert-data-type",
                   "en/wrangling/type-convert",
                   "en/wrangling/row_as_header",
                   "en/wrangling/ungroup",
@@ -924,6 +925,7 @@
                   "ja/wrangling/recode",
                   "ja/wrangling/case_when",
                   "ja/wrangling/categories",
+                  "ja/wrangling/convert-data-type",
                   "ja/wrangling/window-calculation",
                   "ja/wrangling/text_wrangling",
                   "ja/wrangling/regular_expression"
