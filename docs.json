@@ -203,6 +203,7 @@
                       "en/share/data",
                       "en/share/note",
                       "en/share/notification",
+                      "en/share/project-collaboration",
                       "en/share/version-history",
                       "en/share/restore",
                       "en/share/csvapi"
@@ -810,6 +811,7 @@
                     "pages": [
                       "ja/share/share_type",
                       "ja/share/notification",
+                      "ja/share/project-collaboration",
                       "ja/share/version-history",
                       "ja/share/restore",
                       "ja/share/csvapi"
