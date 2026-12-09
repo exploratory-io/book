@@ -1,5 +1,112 @@
 # Release Note
 
+# v17.2
+
+## Release Date
+
+12/10/2026
+
+## Product Enhancement
+
+### Data Source
+
+*   We added direct integration with Dropbox to allow seamless file browsing and importing into data frames.
+*   We introduced support for connecting to SFTP servers using SSH key authentication to enable scheduled data imports on shared servers. Users can now automate data ingestion from secure SFTP repositories without relying on custom R scripts.
+
+### Data Wrangling
+
+*   We created a dedicated "Convert Data Type" UI that supports batch conversion across multiple columns with clear token labels and tooltips. Users can now quickly standardize column data types in a single intuitive step, streamlining data preparation.
+*   We now support "Based on another column's values" option directly within the Set Order for Values UI.
+*   We refined the "Set Value Order" dialog by hiding irrelevant options when ordering by another column, making Average the default metric, and removing redundant text. Users can now configure factor level ordering more quickly and with less confusion.
+*   We redesigned the Step Diagram interface by refining step cards, standardizing AI explanation tooltips, persisting collapse states per data frame, and adjusting auto-collapse thresholds.&#x20;
+*   We added a visual indicator to show when an AI Explanation is stale after underlying data wrangling steps have been modified. Users can now immediately know when an explanation is out of date and needs regeneration, ensuring their documentation remains accurate.
+*   We introduced support for partial AI explanations that generate summaries only for newly added or updated steps instead of reprocessing the entire pipeline. Users can now update their workflow documentation significantly faster while preserving existing explanations.
+
+### Chart
+
+*   We added support for weight-based sum and aggregation on merged multiple-answer survey columns across charts and pivot tables. Users analyzing survey data can now accurately compute weighted statistics on multi-select questions without cumbersome data transformations.
+*   We enabled independent column width adjustments for total and subtotal columns in pivot tables.&#x20;
+
+### Analytics
+
+*   We redesigned the Standardized Mean Table in clustering analytics with variables as rows, clusters as columns, in-cell bars, and a clear legend. Users can now compare cluster characteristics across variables much more intuitively and consistently across all clustering algorithms.
+*   We updated the Driver Analysis chart in Linear Regression by removing redundant elements, refining axis labels, and enhancing explanatory text. Users can now interpret standardized coefficients and variable means more intuitively, making regression insights clearer and easier to understand.
+*   We updated the Variable Importance chart in Linear Regression and related analytics to display as a horizontal bar chart. Users can now read variable labels more clearly and compare importance values across predictors with greater ease.
+
+### Data Catalog
+
+*   We expanded the size of the column selection dialog for Data Catalog imports while keeping columns listed vertically.&#x20;
+
+### Project Collaboraiton
+
+*   We redesigned project sharing using a Git-native synchronization model combined with a content-addressable storage sidecar for large data files. Users can now collaborate smoothly with 3-way merge capabilities and conflict resolution, eliminating accidental overwrites.
+
+### MCP
+
+*   We enhanced MCP operations to queue R requests and return retryable busy indicators when R is running background tasks. Users and AI agents can now reliably execute multi-step workflows without failing prematurely due to concurrent R process conflicts.
+*   We expanded exclusive R process reservations to encompass step execution, analytics runs, artifact reruns, and dashboard rendering. Users will experience seamless concurrency where automated MCP agent actions and manual UI interactions no longer collide with "R process running" errors.
+
+
+
+## Issue fix
+
+### Data Catalog
+
+*   In the Data Catalog import column selection dialog, clicking "Select All" after filtering by search unexpectedly selected all columns in the dataset rather than only the filtered results.
+
+### Data Source
+
+*   Folder import for CSV files failed with EXP-DATASRC-3 when using "All files" because regex matching issues prevented file enumeration on specific paths, whereas manual file selection succeeded.
+
+### Data Wrangling
+
+*   A 'Wide to Long' step failed because character and numeric columns were combined into the same destination value column without type harmonization.
+*   During a "Reject All" action in the Step Diagram suggestion dialog, users could close the dialog prematurely, causing corrupted pipeline states and errors.
+
+### Chart
+
+*   Aggregating a multi-value column with weights in a pivot table produced incorrect values when configured to display or divide by original row counts.
+*   Enabling "Fill blanks with 0" alongside subtotals or totals in a pivot table triggered a JavaScript TypeError during rendering.
+*   In pivot tables with flat row layouts, calculating Percent of Total (Table Down) incorrectly divided by the sum of all stacked row variables rather than the column total for each variable block.
+*   The chart list popover omitted charts created via MCP because it populated only from disk thumbnail files rather than the complete chart store.
+
+### Analytics
+
+*   A paired Wilcoxon test failed because the pairing identifier did not appear exactly once across each comparison group.
+*   A statistical model estimation failed because explanatory variables included a constant column or exhibited perfect collinearity.
+*   Custom customer cluster names defined in the settings were not being properly reflected on the corresponding charts.
+*   The RMSE label in the Japanese UI was unexpectedly altered due to a regression across model views.
+*   Training a CatBoost model failed because the specified target variable contained only one unique value across all rows.
+*   When Test Mode was enabled without Validation Data, CatBoost and LightGBM erroneously used the test dataset for early stopping, causing overly optimistic test scores.
+
+### Dashboard
+
+*   Clicking "Run with Data Import" in a dashboard failed to update the "Last Import" timestamp of data frames referenced by the main data frame.
+
+### Note
+
+*   Custom charts embedded in notes did not have their height correctly detected, causing an unnecessary internal vertical scrollbar to appear inside the chart frame.
+*   Opening a note containing multiple large pivot tables resulted in slow load times taking 1 to 2 minutes or longer.
+*   Publishing a note containing a custom networkD3 Sankey chart resulted in an empty chart display because referenced JavaScript library files were missing from the published assets.
+
+### Parameter
+
+*   Opening a chart from the data frame hover popover unexpectedly triggered an automatic execution using that data frame's own parameter values without user confirmation.
+
+### Project
+
+*   Creating or importing a project failed on Windows with "Filename too long" because Git exceeded path length limits on deeply nested, URL-encoded file names.
+
+### MCP
+
+*   A mutate step created via MCP's `create_wrangling_step` could not be edited in the UI.
+*   After an operation timed out in the project window, the background R process was not properly cancelled and the window remained blocked, preventing subsequent agent operations.
+*   Creating or updating charts via MCP tools failed to generate thumbnail images, leaving hover popovers and chart galleries blank or outdated.
+*   Exporting large dashboards or notes to HTML or PDF via MCP failed after 120 seconds due to an inner project window timeout that was not configured to allow long-running operations.
+*   The AI tool `delete_chart` failed to find and delete existing charts if their parent data frames had not yet been opened in the current session.
+*   Using MCP's `set_step_cache` inadvertently overwrote the script of an unintended step when two steps within the same data frame shared an identical display name.
+
+
 # v17.1
 
 ## Release Date
