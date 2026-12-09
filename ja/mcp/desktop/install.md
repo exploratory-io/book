@@ -70,7 +70,7 @@ MCP がオフだと表示されたときは、システム設定に戻り、「M
 | Claude Code | Exploratory Desktop のプラグイン（スキルを含む） | 「インストール済み - v」とプラグインのバージョン。ボタンは下の表のとおり |
 | ChatGPT（Codex） | 同上 | 同上 |
 | Antigravity | 同上 | 同上 |
-| Cursor | 同上。入る場所だけが違い、\~/.cursor/mcp.json ではなく、Cursor のプラグインのフォルダ（\~/.cursor/plugins/local/exploratory）へコピーします。\~/.cursor/mcp.json に古い exploratory-desktop の項目が残っていると、その項目を削除します。ほかの項目は残ります | 同上 |
+| Cursor | 同上。入る場所だけが違い、~~/.cursor/mcp.json ではなく、Cursor のプラグインのフォルダ（~~/.cursor/plugins/local/exploratory）へコピーします。~/.cursor/mcp.json に古い exploratory-desktop の項目が残っていると、その項目を削除します。ほかの項目は残ります | 同上 |
 
 どの AI ツールも、インストールのあとに起動し直します。
 
@@ -114,6 +114,7 @@ Exploratory Desktop がネットワークに接続できないなど、システ
 - [Claude アプリ](#install-claude-app)
 - [ChatGPT アプリ（Codex）](#install-chatgpt)
 - [Cursor](#install-cursor)
+- [GitHub Copilot アプリ](#install-copilot)
 
 <a id="install-claude-app"></a>
 
@@ -121,41 +122,23 @@ Exploratory Desktop がネットワークに接続できないなど、システ
 
 Exploratory Desktop と同じコンピューターで Claude アプリを使います。マーケットプレイスを追加するには、Claude アプリから GitHub のリポジトリにアクセスできる必要があります。
 
-1. Claude アプリの「カスタマイズ」で「プラグイン」を選び（❶）、右上の「＋ 追加」を開きます（❷）。
+1. Claude アプリの「カスタマイズ」で「プラグイン」を選び（❶）、右上の「＋ 追加」を開きます（❷）。 <img src="images/ja/app-install-claude-00-installed-before.png" alt="Claude の「プラグイン」タブと右上の「追加」メニュー" />
 
-   ![Claude の「プラグイン」タブと右上の「追加」メニュー](images/ja/app-install-claude-00-installed-before.png)
+2. メニューの「マーケットプレイスを追加」を選びます（❶）。 <img src="images/ja/app-install-claude-01-add-menu.png" alt="「追加」メニューの「マーケットプレイスを追加」" />
 
-2. メニューの「マーケットプレイスを追加」を選びます（❶）。
+3. 「リポジトリから追加」を選びます（❶）。 <img src="images/ja/app-install-claude-02-add-marketplace.png" alt="マーケットプレイスを追加する画面の「リポジトリから追加」" />
 
-   ![「追加」メニューの「マーケットプレイスを追加」](images/ja/app-install-claude-01-add-menu.png)
+4. URL 欄の「リポジトリを選択」を開きます（❶）。 <img src="images/ja/app-install-claude-03-from-repo.png" alt="Claude のマーケットプレイスを追加する画面の URL 欄「リポジトリを選択」" />
 
-3. 「リポジトリから追加」を選びます（❶）。
+5. `exploratory-io/exploratory` を入力します。入力しても候補は絞り込まれないので、一覧をスクロールして `exploratory-io` の `exploratory` を選びます。URL 欄（❶）に `exploratory-io/exploratory` が表示されていることを確認し、「同期」を選びます（❷）。 <img src="images/ja/app-install-claude-04-url-entered.png" alt="Claude のリポジトリ URL 欄と「同期」ボタン" />
 
-   ![マーケットプレイスを追加する画面の「リポジトリから追加」](images/ja/app-install-claude-02-add-marketplace.png)
+6. 同期が終わると、自動で「探索」タブに切り替わります。「Exploratory Desktop」の行の「追加」を選びます（❶）。 <img src="images/ja/app-install-claude-10-after-sync.png" alt="Exploratory Desktop の行の「追加」ボタン" />
 
-4. URL 欄の「リポジトリを選択」を開きます（❶）。
+7. ローカル MCP サーバーの確認画面で exploratory-desktop が含まれていることを確認し、「続ける」を選びます（❶）。 <img src="images/ja/app-install-claude-11-add-plugin.png" alt="ローカル MCP サーバーの確認画面の「続ける」ボタン" />
 
-   ![Claude のマーケットプレイスを追加する画面の URL 欄「リポジトリを選択」](images/ja/app-install-claude-03-from-repo.png)
+8. インストールが終わると、プラグインの詳細画面が開きます。左上の「← プラグイン」を選んで（❶）、「探索」に戻ります。 <img src="images/ja/app-install-claude-12-installed.png" alt="Exploratory Desktop の詳細画面の左上にある「← プラグイン」" />
 
-5. `exploratory-io/exploratory` を入力します。入力しても候補は絞り込まれないので、一覧をスクロールして `exploratory-io` の `exploratory` を選びます。URL 欄（❶）に `exploratory-io/exploratory` が表示されていることを確認し、「同期」を選びます（❷）。
-
-   ![Claude のリポジトリ URL 欄と「同期」ボタン](images/ja/app-install-claude-04-url-entered.png)
-
-6. 同期が終わると、自動で「探索」タブに切り替わります。「Exploratory Desktop」の行の「追加」を選びます（❶）。
-
-   ![Exploratory Desktop の行の「追加」ボタン](images/ja/app-install-claude-10-after-sync.png)
-
-7. ローカル MCP サーバーの確認画面で exploratory-desktop が含まれていることを確認し、「続ける」を選びます（❶）。
-
-   ![ローカル MCP サーバーの確認画面の「続ける」ボタン](images/ja/app-install-claude-11-add-plugin.png)
-
-8. インストールが終わると、プラグインの詳細画面が開きます。左上の「← プラグイン」を選んで（❶）、「探索」に戻ります。
-
-   ![Exploratory Desktop の詳細画面の左上にある「← プラグイン」](images/ja/app-install-claude-12-installed.png)
-
-9. 「自分のもの」タブを選びます（❶）。
-
-   ![探索に戻った画面の「自分のもの」タブ](images/ja/app-install-claude-14-mine-tab.png)
+9. 「自分のもの」タブを選びます（❶）。 <img src="images/ja/app-install-claude-14-mine-tab.png" alt="探索に戻った画面の「自分のもの」タブ" />
 
 「追加したマーケットプレイスから」に「Exploratory Desktop」が表示されていることを確認します。
 
@@ -169,33 +152,19 @@ Exploratory Desktop と同じコンピューターで Claude アプリを使い�
 
 Exploratory Desktop と同じコンピューターで ChatGPT アプリ（Codex）を使います。マーケットプレイスを追加するには、ChatGPT アプリから GitHub のリポジトリにアクセスできる必要があります。
 
-1. 左の「カスタマイズ」で「プラグイン」を選び（❶）、右上の「追加」を開きます（❷）。
+1. 左の「カスタマイズ」で「プラグイン」を選び（❶）、右上の「追加」を開きます（❷）。 <img src="images/ja/app-install-chatgpt-09-plugins-menu.png" alt="ChatGPT の「プラグイン」と右上の「追加」ボタン" />
 
-   ![ChatGPT の「プラグイン」と右上の「追加」ボタン](images/ja/app-install-chatgpt-09-plugins-menu.png)
+2. メニューの「マーケットプレイスを追加」を選びます（❶）。 <img src="images/ja/app-install-chatgpt-10-add-menu.png" alt="「追加」メニューの「マーケットプレイスを追加」" />
 
-2. メニューの「マーケットプレイスを追加」を選びます（❶）。
+3. 「プラグインマーケットプレイスを追加」の「ソース」欄（❶）に `exploratory-io/exploratory` を入力します。「Git ref」と「スパースパス」は空のままにします。 <img src="images/ja/app-install-chatgpt-11-add-marketplace-dialog.png" alt="「プラグインマーケットプレイスを追加」の「ソース」欄" />
 
-   ![「追加」メニューの「マーケットプレイスを追加」](images/ja/app-install-chatgpt-10-add-menu.png)
+4. 右下の「マーケットプレイスを追加」を選びます（❶）。 <img src="images/ja/app-install-chatgpt-12-source-entered.png" alt="ソースの入力後に選べる「マーケットプレイスを追加」ボタン" />
 
-3. 「プラグインマーケットプレイスを追加」の「ソース」欄（❶）に `exploratory-io/exploratory` を入力します。「Git ref」と「スパースパス」は空のままにします。
+5. 追加したプラグインは「公開」タブの一覧に出ないので、「プラグインを検索」欄（❶）に `exploratory` と入力します。 <img src="images/ja/app-install-chatgpt-13-after-add.png" alt="マーケットプレイス追加後の「プラグインを検索」欄" />
 
-   ![「プラグインマーケットプレイスを追加」の「ソース」欄](images/ja/app-install-chatgpt-11-add-marketplace-dialog.png)
+6. 検索結果の「Exploratory Desktop」（提供元 Exploratory, Inc.）の右端にある「＋」を選びます（❶）。似た名前のプラグインが出た場合は、提供元が「Exploratory, Inc.」のものを選んでください。 <img src="images/ja/app-install-chatgpt-14-search-before.png" alt="検索結果に表示された Exploratory, Inc. 提供の Exploratory Desktop と右端の「＋」" />
 
-4. 右下の「マーケットプレイスを追加」を選びます（❶）。
-
-   ![ソースの入力後に選べる「マーケットプレイスを追加」ボタン](images/ja/app-install-chatgpt-12-source-entered.png)
-
-5. 追加したプラグインは「公開」タブの一覧に出ないので、「プラグインを検索」欄（❶）に `exploratory` と入力します。
-
-   ![マーケットプレイス追加後の「プラグインを検索」欄](images/ja/app-install-chatgpt-13-after-add.png)
-
-6. 検索結果の「Exploratory Desktop」（提供元 Exploratory, Inc.）の右端にある「＋」を選びます（❶）。似た名前のプラグインが出た場合は、提供元が「Exploratory, Inc.」のものを選んでください。
-
-   ![検索結果に表示された Exploratory, Inc. 提供の Exploratory Desktop と右端の「＋」](images/ja/app-install-chatgpt-14-search-before.png)
-
-7. 左の「インストール済み」に「Exploratory Desktop」が表示されたことを確かめます（❶）。
-
-   ![ChatGPT の「インストール済み」に表示された Exploratory Desktop](images/ja/app-install-chatgpt-16-installed-detail.png)
+7. 左の「インストール済み」に「Exploratory Desktop」が表示されたことを確かめます（❶）。 <img src="images/ja/app-install-chatgpt-16-installed-detail.png" alt="ChatGPT の「インストール済み」に表示された Exploratory Desktop" />
 
 続けて、Exploratory Desktop のシステム設定の「MCP / CLI」で「MCP」をオンにし、画面下の「保存」を選びます。接続を確かめるには、Exploratory Desktop でプロジェクトを開きます。ChatGPT アプリの Codex で「開いている Exploratory のプロジェクトのデータフレームを一覧して」と頼みます。開いているプロジェクトのデータフレーム名が返ってくれば、接続できています。詳しくは[接続を確かめる手順](#check)を参照してください。
 
@@ -205,39 +174,23 @@ Exploratory Desktop と同じコンピューターで ChatGPT アプリ（Codex�
 
 Cursor は Exploratory Desktop と同じコンピューターで使います。Cursor から GitHub のリポジトリにアクセスできる必要があります。
 
-1. Cursor の Agents ウィンドウで「Customize」を選びます（❶）。
+1. Cursor の Agents ウィンドウで「Customize」を選びます（❶）。 <img src="images/ja/app-install-cursor-m3-00-customize-entry.png" alt="Cursor の Agents ウィンドウの左上にある Customize" />
 
-   ![Cursor の Agents ウィンドウの左上にある Customize](images/ja/app-install-cursor-m3-00-customize-entry.png)
+2. 次の画面で「Plugins」（❶）、「+ Add」（❷）の順に選びます。 <img src="images/ja/app-install-cursor-m2-06-plugins-list.png" alt="Cursor の Plugins と、Installed の右にある + Add" />
 
-2. 次の画面で「Plugins」（❶）、「+ Add」（❷）の順に選びます。
+3. メニューの「From GitHub Repository」を選びます（❶）。 <img src="images/ja/app-install-cursor-m2-07-add-menu.png" alt="Cursor の + Add メニューにある From GitHub Repository" />
 
-   ![Cursor の Plugins と、Installed の右にある + Add](images/ja/app-install-cursor-m2-06-plugins-list.png)
+4. 「Import Marketplace」の「Repository」に `https://github.com/exploratory-io/exploratory` を入力します（❶）。「Scope」は「User」のまま、「Import」を選びます（❷）。 <img src="images/ja/app-install-cursor-m2-09-url-entered.png" alt="Import Marketplace の Repository 欄に URL を入力した状態と Import ボタン" />
 
-3. メニューの「From GitHub Repository」を選びます（❶）。
-
-   ![Cursor の + Add メニューにある From GitHub Repository](images/ja/app-install-cursor-m2-07-add-menu.png)
-
-4. 「Import Marketplace」の「Repository」に `https://github.com/exploratory-io/exploratory` を入力します（❶）。「Scope」は「User」のまま、「Import」を選びます（❷）。
-
-   ![Import Marketplace の Repository 欄に URL を入力した状態と Import ボタン](images/ja/app-install-cursor-m2-09-url-entered.png)
-
-   インポートが終わると、マーケットプレイスが開きます。
-
-   ![下へスクロールする前のマーケットプレイス](images/ja/app-install-cursor-m2-10-after-import.png)
+   インポートが終わると、マーケットプレイスが開きます。 <img src="images/ja/app-install-cursor-m2-10-after-import.png" alt="下へスクロールする前のマーケットプレイス" />
 
 5. 下へスクロールし、「Exploratory Desktop」の行にある「Add」を選びます（❶）。
 
-   セクション名は環境によって変わることがあるので、プラグイン名と説明文で見分けます。提供元は「Exploratory, Inc.」です。説明文は `Create data, charts, analytics, and reports in Exploratory Desktop v17 or later.` です。「exploratory」（説明文が `Work with Exploratory Desktop, search and read published content …`）は選ばないでください。
+   セクション名は環境によって変わることがあるので、プラグイン名と説明文で見分けます。提供元は「Exploratory, Inc.」です。説明文は `Create data, charts, analytics, and reports in Exploratory Desktop v17 or later.` です。「exploratory」（説明文が `Work with Exploratory Desktop, search and read published content …`）は選ばないでください。 <img src="images/ja/app-install-cursor-m2-11-io-exploratory-section.png" alt="exploratory と Exploratory Desktop が並ぶ画面。印は Exploratory Desktop の Add ボタン" />
 
-   ![exploratory と Exploratory Desktop が並ぶ画面。印は Exploratory Desktop の Add ボタン](images/ja/app-install-cursor-m2-11-io-exploratory-section.png)
+6. 追加が終わると、選んだ行のボタンが「✓ Added」に変わります。 <img src="images/ja/app-install-cursor-m2-12-after-add.png" alt="追加後に Added に変わった Exploratory Desktop のボタン" />
 
-6. 追加が終わると、選んだ行のボタンが「✓ Added」に変わります。
-
-   ![追加後に Added に変わった Exploratory Desktop のボタン](images/ja/app-install-cursor-m2-12-after-add.png)
-
-7. 「Customize」の「Plugins」に戻り、「Installed」に「Exploratory Desktop」が表示されていることを確かめます（❶）。
-
-   ![Cursor のプラグイン一覧に追加された Exploratory Desktop](images/ja/app-install-cursor-m2-13-installed.png)
+7. 「Customize」の「Plugins」に戻り、「Installed」に「Exploratory Desktop」が表示されていることを確かめます（❶）。 <img src="images/ja/app-install-cursor-m2-13-installed.png" alt="Cursor のプラグイン一覧に追加された Exploratory Desktop" />
 
 「Settings > Agents」で「Third-Party Imports」がオンだと、追加前から「Exploratory Desktop」が一覧に出ていることがあります。
 
@@ -246,6 +199,37 @@ Cursor は Exploratory Desktop と同じコンピューターで使います。C
 ![プラグインの詳細に表示される Exploratory Desktop の説明文と提供元](images/ja/app-install-cursor-m2-14-detail.png)
 
 続けて、Exploratory Desktop のシステム設定の「MCP / CLI」で「MCP」をオンにし、画面下の「保存」を選びます。接続を確かめるには、Exploratory Desktop でプロジェクトを開きます。次に、Cursor で「開いている Exploratory のプロジェクトのデータフレームを一覧して」と頼みます。開いているプロジェクトのデータフレーム名が返ってくれば、接続できています。詳しくは[接続を確かめる手順](#check)を参照してください。
+
+<a id="install-copilot"></a>
+
+#### GitHub Copilot アプリ
+
+GitHub Copilot アプリは、Exploratory Desktop と同じコンピューターで使います。対応するのは、Mac の GitHub Copilot.app と、Windows の `%LOCALAPPDATA%\Programs\GitHub Copilot` にインストールした GitHub Copilot アプリです。
+
+**Exploratory Desktop からインストールする**
+
+1. Exploratory Desktop のシステム設定で「MCP / CLI」を選び、「MCP」のスイッチをオンにします。
+2. 「AI ツールとの接続」の GitHub Copilot の行で「インストール」を選びます。
+3. 画面の下にある「保存」を選びます。
+
+インストールすると、`~/.copilot/mcp-config.json` に `exploratory-desktop` という名前で登録されます。環境変数 `COPILOT_HOME` を設定しているときは、そのフォルダの `mcp-config.json` に登録されます。
+
+**GitHub Copilot アプリからインストールする**
+
+1. GitHub Copilot アプリで「Add」を選び、「Manage marketplaces…」を選びます。
+2. `exploratory-io/exploratory` を入力して「Add」を選びます。
+3. もう一度「Add」を選び、「Plugin…」を選びます。
+4. 名前に `exploratory@exploratory` を入力します。マーケットプレイスのカタログの更新が終わってから、「Install」を選びます。
+
+続けて、Exploratory Desktop のシステム設定の「MCP / CLI」で「MCP」をオンにし、画面下の「保存」を選びます。
+
+**接続を確かめる**
+
+Exploratory Desktop でプロジェクトを開きます。GitHub Copilot アプリで新しい会話を始め、「Exploratory のプロジェクトの一覧を見せて」と頼みます。プロジェクトの一覧が返ってくれば、接続できています。
+
+**外す**
+
+Exploratory Desktop のシステム設定で、GitHub Copilot の行の「削除」を選びます。GitHub Copilot アプリからプラグインを入れた場合は、アプリ側にも残るため、GitHub Copilot アプリの Customize からプラグイン `exploratory` も外してください。
 
 <a id="commands"></a>
 

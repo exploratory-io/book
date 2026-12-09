@@ -114,6 +114,7 @@ If you can’t install the plugin from System Settings, for example because Expl
 - [Claude app](#install-claude-app)
 - [ChatGPT app (Codex)](#install-chatgpt)
 - [Cursor](#install-cursor)
+- [GitHub Copilot app](#install-copilot)
 
 <a id="install-claude-app"></a>
 
@@ -121,41 +122,23 @@ If you can’t install the plugin from System Settings, for example because Expl
 
 Use the Claude app on the same computer as Exploratory Desktop. The Claude app needs access to the GitHub repository to add the marketplace.
 
-1. In **Customize**, choose **Plugins** (❶), then open the **Add** menu (❷).
+1. In **Customize**, choose **Plugins** (❶), then open the **Add** menu (❷). <img src="images/en/app-install-claude-en-1-plugins-empty.png" alt="Plugins tab and Add button in Claude’s Customize view" />
 
-   ![Plugins tab and Add button in Claude’s Customize view](images/en/app-install-claude-en-1-plugins-empty.png)
+2. Choose **Add marketplace** (❶). <img src="images/en/app-install-claude-en-1-add-menu.png" alt="Add marketplace in Claude’s Add menu" />
 
-2. Choose **Add marketplace** (❶).
+3. In the **Add marketplace** dialog, choose **Add from a repository** (❶). <img src="images/en/app-install-claude-en-2-add-marketplace-dialog.png" alt="Add from a repository in Claude’s Add marketplace dialog" />
 
-   ![Add marketplace in Claude’s Add menu](images/en/app-install-claude-en-1-add-menu.png)
+4. In the **URL** field, click **Select a repository** (❶) and enter `exploratory-io/exploratory`. Typing does not narrow the list, so scroll through it and select the `exploratory` repository owned by `exploratory-io`. <img src="images/en/app-install-claude-en-3-repository-dialog.png" alt="Select a repository in the URL field" />
 
-3. In the **Add marketplace** dialog, choose **Add from a repository** (❶).
+5. Once the **URL** field shows `exploratory-io/exploratory`, choose **Sync** (❶). <img src="images/en/app-install-claude-en-4-url-entered.png" alt="Sync button after selecting exploratory-io/exploratory" />
 
-   ![Add from a repository in Claude’s Add marketplace dialog](images/en/app-install-claude-en-2-add-marketplace-dialog.png)
+6. When syncing finishes, Claude automatically opens the **Discover** tab. Choose **Add** on the **Exploratory Desktop** row (❶). <img src="images/en/app-install-claude-en-5-after-sync.png" alt="Add button on the Exploratory Desktop row in Discover" />
 
-4. In the **URL** field, click **Select a repository** (❶) and enter `exploratory-io/exploratory`. Typing does not narrow the list, so scroll through it and select the `exploratory` repository owned by `exploratory-io`.
+7. In the **This plugin includes local MCP servers** dialog, check that it lists `exploratory-desktop`, then choose **Continue** (❶). <img src="images/en/app-install-claude-en-6-local-mcp-dialog.png" alt="Continue button in the dialog listing the exploratory-desktop MCP server" />
 
-   ![Select a repository in the URL field](images/en/app-install-claude-en-3-repository-dialog.png)
+8. When installation finishes, the plugin details screen opens. Choose **← Plugins** (❶) to return to **Discover**. <img src="images/en/app-install-claude-en-7-detail.png" alt="Plugins back button on the Exploratory Desktop details screen" />
 
-5. Once the **URL** field shows `exploratory-io/exploratory`, choose **Sync** (❶).
-
-   ![Sync button after selecting exploratory-io/exploratory](images/en/app-install-claude-en-4-url-entered.png)
-
-6. When syncing finishes, Claude automatically opens the **Discover** tab. Choose **Add** on the **Exploratory Desktop** row (❶).
-
-   ![Add button on the Exploratory Desktop row in Discover](images/en/app-install-claude-en-5-after-sync.png)
-
-7. In the **This plugin includes local MCP servers** dialog, check that it lists `exploratory-desktop`, then choose **Continue** (❶).
-
-   ![Continue button in the dialog listing the exploratory-desktop MCP server](images/en/app-install-claude-en-6-local-mcp-dialog.png)
-
-8. When installation finishes, the plugin details screen opens. Choose **← Plugins** (❶) to return to **Discover**.
-
-   ![Plugins back button on the Exploratory Desktop details screen](images/en/app-install-claude-en-7-detail.png)
-
-9. Choose the **Yours** tab (❶).
-
-   ![Yours tab after returning to Discover](images/en/app-install-claude-en-8-back-to-discover.png)
+9. Choose the **Yours** tab (❶). <img src="images/en/app-install-claude-en-8-back-to-discover.png" alt="Yours tab after returning to Discover" />
 
 Check that **Exploratory Desktop** appears under **From marketplaces you added**.
 
@@ -171,33 +154,19 @@ Use the ChatGPT app (Codex) on the same computer as Exploratory Desktop. The Cha
 
 If the left sidebar still shows Japanese labels, follow the numbered markers to find the controls.
 
-1. Choose **Plugins** (**プラグイン**) in the left sidebar (❶), then open **Add** at the top right (❷).
+1. Choose **Plugins** (**プラグイン**) in the left sidebar (❶), then open **Add** at the top right (❷). <img src="images/en/app-install-chatgpt-en-09-plugins-menu.png" alt="Plugins in the left sidebar and the Add button at the top right" />
 
-   ![Plugins in the left sidebar and the Add button at the top right](images/en/app-install-chatgpt-en-09-plugins-menu.png)
+2. Choose **Add a marketplace** (❶). <img src="images/en/app-install-chatgpt-en-10-add-menu.png" alt="Add a marketplace in the Add menu" />
 
-2. Choose **Add a marketplace** (❶).
+3. In **Add plugin marketplace**, enter `exploratory-io/exploratory` in **Source** (❶). Leave **Git ref** and **Sparse paths** empty. <img src="images/en/app-install-chatgpt-en-11-add-marketplace-dialog.png" alt="Source field in the Add plugin marketplace dialog" />
 
-   ![Add a marketplace in the Add menu](images/en/app-install-chatgpt-en-10-add-menu.png)
+4. Choose **Add marketplace** (❶). <img src="images/en/app-install-chatgpt-en-12-source-entered.png" alt="Add marketplace button after entering the source" />
 
-3. In **Add plugin marketplace**, enter `exploratory-io/exploratory` in **Source** (❶). Leave **Git ref** and **Sparse paths** empty.
+5. When the dialog closes, enter `exploratory` in **Search plugins** (❶). <img src="images/en/app-install-chatgpt-en-13-after-add.png" alt="Search plugins field after adding the marketplace" />
 
-   ![Source field in the Add plugin marketplace dialog](images/en/app-install-chatgpt-en-11-add-marketplace-dialog.png)
+6. Find **Exploratory Desktop** from **Exploratory, Inc.** (❶) and select the **\+** on the right side of its search result. <img src="images/en/app-install-chatgpt-en-14-search.png" alt="Exploratory Desktop from Exploratory, Inc. with the plus button on the right" />
 
-4. Choose **Add marketplace** (❶).
-
-   ![Add marketplace button after entering the source](images/en/app-install-chatgpt-en-12-source-entered.png)
-
-5. When the dialog closes, enter `exploratory` in **Search plugins** (❶).
-
-   ![Search plugins field after adding the marketplace](images/en/app-install-chatgpt-en-13-after-add.png)
-
-6. Find **Exploratory Desktop** from **Exploratory, Inc.** (❶) and select the **+** on the right side of its search result.
-
-   ![Exploratory Desktop from Exploratory, Inc. with the plus button on the right](images/en/app-install-chatgpt-en-14-search.png)
-
-7. Under **Installed** (**インストール済み**) in the left sidebar, check that **Exploratory Desktop** is listed (❶).
-
-   ![Exploratory Desktop in the installed plugins list](images/en/app-install-chatgpt-en-16-installed-detail.png)
+7. Under **Installed** (**インストール済み**) in the left sidebar, check that **Exploratory Desktop** is listed (❶). <img src="images/en/app-install-chatgpt-en-16-installed-detail.png" alt="Exploratory Desktop in the installed plugins list" />
 
 Next, in Exploratory Desktop, open System Settings > MCP / CLI, turn on the MCP switch, and choose Save at the bottom of the screen. To check the connection, open a project in Exploratory Desktop and ask Codex in the ChatGPT app, “List the data frames in my open Exploratory project.” If it returns the list from your project, the connection is working. See [Check it in the AI tool](#check) for the full steps.
 
@@ -207,39 +176,23 @@ Next, in Exploratory Desktop, open System Settings > MCP / CLI, turn on the MCP 
 
 Use Cursor on the same computer as Exploratory Desktop. Cursor needs access to the GitHub repository to import the marketplace.
 
-1. In the Cursor Agents window, choose Customize (❶).
+1. In the Cursor Agents window, choose Customize (❶). <img src="images/en/app-install-cursor-m3-00-customize-entry.png" alt="Customize at the top left of Cursor’s Agents window" />
 
-   ![Customize at the top left of Cursor’s Agents window](images/en/app-install-cursor-m3-00-customize-entry.png)
+2. On the next screen, choose Plugins (❶), then + Add (❷). <img src="images/en/app-install-cursor-m2-06-plugins-list.png" alt="Plugins in Cursor and + Add to the right of Installed" />
 
-2. On the next screen, choose Plugins (❶), then + Add (❷).
+3. Choose From GitHub Repository (❶). <img src="images/en/app-install-cursor-m2-07-add-menu.png" alt="From GitHub Repository in Cursor’s + Add menu" />
 
-   ![Plugins in Cursor and + Add to the right of Installed](images/en/app-install-cursor-m2-06-plugins-list.png)
+4. In Import Marketplace, enter `https://github.com/exploratory-io/exploratory` in Repository (❶). Leave Scope set to User and choose Import (❷). <img src="images/en/app-install-cursor-m2-09-url-entered.png" alt="Repository field with the URL entered and the Import button" />
 
-3. Choose From GitHub Repository (❶).
-
-   ![From GitHub Repository in Cursor’s + Add menu](images/en/app-install-cursor-m2-07-add-menu.png)
-
-4. In Import Marketplace, enter `https://github.com/exploratory-io/exploratory` in Repository (❶). Leave Scope set to User and choose Import (❷).
-
-   ![Repository field with the URL entered and the Import button](images/en/app-install-cursor-m2-09-url-entered.png)
-
-   When the import finishes, Cursor opens the marketplace.
-
-   ![Marketplace before scrolling down](images/en/app-install-cursor-m2-10-after-import.png)
+   When the import finishes, Cursor opens the marketplace. <img src="images/en/app-install-cursor-m2-10-after-import.png" alt="Marketplace before scrolling down" />
 
 5. Scroll down and choose **Add** on the **Exploratory Desktop** row (❶).
 
-   Section names can vary, so use the plugin name and description to identify it. The publisher is **Exploratory, Inc.** and the description reads “Create data, charts, analytics, and reports in Exploratory Desktop v17 or later.” Skip the similarly named **exploratory** plugin with the description “Work with Exploratory Desktop, search and read published content …”.
+   Section names can vary, so use the plugin name and description to identify it. The publisher is **Exploratory, Inc.** and the description reads “Create data, charts, analytics, and reports in Exploratory Desktop v17 or later.” Skip the similarly named **exploratory** plugin with the description “Work with Exploratory Desktop, search and read published content …”. <img src="images/en/app-install-cursor-m2-11-io-exploratory-section.png" alt="The exploratory and Exploratory Desktop rows in the marketplace, with the Add button marked for Exploratory Desktop" />
 
-   ![The exploratory and Exploratory Desktop rows in the marketplace, with the Add button marked for Exploratory Desktop](images/en/app-install-cursor-m2-11-io-exploratory-section.png)
+6. The button on the Exploratory Desktop row changes to ✓ Added. <img src="images/en/app-install-cursor-m2-12-after-add.png" alt="Added button on the Exploratory Desktop row" />
 
-6. The button on the Exploratory Desktop row changes to ✓ Added.
-
-   ![Added button on the Exploratory Desktop row](images/en/app-install-cursor-m2-12-after-add.png)
-
-7. Return to **Customize** > **Plugins** and check that **Exploratory Desktop** appears under **Installed** (❶).
-
-   ![Exploratory Desktop added to the installed plugins list in Cursor](images/en/app-install-cursor-m2-13-installed.png)
+7. Return to **Customize** > **Plugins** and check that **Exploratory Desktop** appears under **Installed** (❶). <img src="images/en/app-install-cursor-m2-13-installed.png" alt="Exploratory Desktop added to the installed plugins list in Cursor" />
 
 If **Third-Party Imports** under **Settings** > **Agents** is turned on, **Exploratory Desktop** may already appear under **Installed** before you choose Add.
 
@@ -248,6 +201,37 @@ You can check the description and publisher in the plugin details.
 ![Exploratory Desktop details showing the description and publisher, Exploratory, Inc.](images/en/app-install-cursor-m2-14-detail.png)
 
 Next, in Exploratory Desktop, open System Settings > MCP / CLI, turn on the MCP switch, and choose Save at the bottom of the screen. To check the connection, open a project in Exploratory Desktop and ask Cursor, “List the data frames in my open Exploratory project.” If it returns the list from your project, the connection is working. See [Check it in the AI tool](#check) for the full steps.
+
+<a id="install-copilot"></a>
+
+#### GitHub Copilot app
+
+Use the GitHub Copilot app on the same computer as Exploratory Desktop. It works with GitHub Copilot.app on Mac and with the GitHub Copilot app installed in `%LOCALAPPDATA%\Programs\GitHub Copilot` on Windows.
+
+**Install from Exploratory Desktop**
+
+1. In Exploratory Desktop, open System Settings, choose MCP / CLI, and turn on the MCP switch.
+2. In the connections to AI tools, choose Install on the GitHub Copilot row.
+3. Choose Save at the bottom of the screen.
+
+The install registers `exploratory-desktop` in `~/.copilot/mcp-config.json`. If the environment variable `COPILOT_HOME` is set, it registers it in `mcp-config.json` in that folder instead.
+
+**Install from the GitHub Copilot app**
+
+1. In the GitHub Copilot app, choose Add, then choose Manage marketplaces….
+2. Enter `exploratory-io/exploratory` and choose Add.
+3. Choose Add again, then choose Plugin….
+4. Enter `exploratory@exploratory` as the name. Wait until the marketplace catalog has finished updating, then choose Install.
+
+Next, in Exploratory Desktop, open System Settings > MCP / CLI, turn on the MCP switch, and choose Save at the bottom of the screen.
+
+**Check the connection**
+
+Open a project in Exploratory Desktop. In the GitHub Copilot app, start a new conversation and ask it to list your Exploratory projects. If it returns the list of projects, the connection is working.
+
+**Remove it**
+
+In Exploratory Desktop System Settings, choose Remove on the GitHub Copilot row. If you installed the plugin from the GitHub Copilot app, it also stays in the app, so also remove the plugin `exploratory` from Customize in the GitHub Copilot app.
 
 <a id="commands"></a>
 
