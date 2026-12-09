@@ -274,6 +274,7 @@
                 ],
                 "root": "en/data-catalog"
               },
+              "en/collaboration",
               {
                 "group": "Data Import",
                 "pages": [
@@ -404,6 +405,8 @@
                   "en/wrangling/recode",
                   "en/wrangling/case_when",
                   "en/wrangling/categories",
+                  "en/wrangling/combine-multiple-answers",
+                  "en/wrangling/convert-data-type",
                   "en/wrangling/type-convert",
                   "en/wrangling/row_as_header",
                   "en/wrangling/ungroup",
@@ -871,6 +874,7 @@
                 ],
                 "root": "ja/data-catalog"
               },
+              "ja/collaboration",
               {
                 "group": "データのインポート",
                 "pages": [
@@ -924,6 +928,8 @@
                   "ja/wrangling/recode",
                   "ja/wrangling/case_when",
                   "ja/wrangling/categories",
+                  "ja/wrangling/combine-multiple-answers",
+                  "ja/wrangling/convert-data-type",
                   "ja/wrangling/window-calculation",
                   "ja/wrangling/text_wrangling",
                   "ja/wrangling/regular_expression"
@@ -7689,6 +7695,14 @@
     {
       "source": "/en/r_script.html",
       "destination": "/en/r_script"
+    },
+    {
+      "source": "/en/share/project-collaboration",
+      "destination": "/en/collaboration"
+    },
+    {
+      "source": "/ja/share/project-collaboration",
+      "destination": "/ja/collaboration"
     },
     {
       "source": "/release-note",
