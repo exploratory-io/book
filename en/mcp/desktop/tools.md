@@ -29,7 +29,7 @@ The table below shows the main tools as examples. There are many more; all of th
 
 ## All tools
 
-There are 146 tools in all. 68 are always available, and 78 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
+There are 147 tools in all. 68 are always available, and 79 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
 
 The always-available tools include reading and a few that only open a screen. With Allow create, edit and delete off, the other tools stop with a permission error.
 
@@ -61,7 +61,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | restore_project_history | When Allow create, edit and delete is on | Restores the whole project to a point in its change history. |
 | save_project | When Allow create, edit and delete is on | Creates a new project, or imports a project file. |
 
-### Data frames (10)
+### Data frames (11)
 
 **Always available (6)**
 
@@ -74,10 +74,11 @@ The always-available tools include reading and a few that only open a screen. Wi
 | preview_data_frame | Always | Returns the first rows of a data frame's last step. |
 | profile_data_frame | Always | Summarizes every column: type, missing values, statistics and distribution. |
 
-**Available with Allow create, edit and delete on (4)**
+**Available with Allow create, edit and delete on (5)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
+| delete_data_frame | When Allow create, edit and delete is on | Deletes one data frame. Its charts, analytics and branches are deleted with it. If other data frames or items use it, the first call deletes nothing and returns a list, and it is deleted after the user approves. Use delete_branch to delete a branch. |
 | execute_r_script | When Allow create, edit and delete is on | Runs an R script and returns the result. |
 | manage_data_frame | When Allow create, edit and delete is on | Runs data frame and catalog actions such as rename and delete. |
 | save_result_as_dataframe | When Allow create, edit and delete is on | Saves the data of a chart or analytics output as a new data frame. |
