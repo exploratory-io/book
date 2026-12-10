@@ -247,7 +247,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | delete_parameter | When Allow create, edit and delete is on | Deletes a parameter. |
 | rename_parameter | When Allow create, edit and delete is on | Renames a parameter. |
 | save_parameter | When Allow create, edit and delete is on | Creates a parameter, or updates one that exists. |
-| set_dashboard_parameter_value | When Allow create, edit and delete is on | Changes the selected parameter values of a displayed dashboard. |
+| select_dashboard_parameter | When Allow create, edit and delete is on | Changes the selected parameter values of a displayed dashboard. |
 
 ### Publishing (7)
 
@@ -334,4 +334,3 @@ The always-available tools include reading and a few that only open a screen. Wi
 | Name | Available | What it does |
 | --- | --- | --- |
 | rerun_artifact | When Allow create, edit and delete is on | Re-runs a chart, analytics or other item of the open project. |
-
