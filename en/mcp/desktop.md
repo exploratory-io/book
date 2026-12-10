@@ -26,10 +26,10 @@ It works through the app on your computer, as the user signed in to the app. It 
 ## Requirements
 
 - Exploratory Desktop v17 or later, signed in and running
-- The command exploratory-mcp on your PATH. The plugin starts this command. Desktop puts it on your PATH automatically when it starts; no action is needed.
+- The launcher command exploratory-mcp. The plugin starts this command. Desktop places it in the .exploratory-mcp folder in your home folder each time it starts; there is no PATH to set and no action is needed.
 - On macOS, if you run Desktop directly from the disk image, the command is not added automatically. Move Desktop to /Applications or \~/Applications and start it from there.
 - For Claude Code: node on your PATH. The plugin's review hooks use it.
-- An AI tool: Claude Code, Codex, Cursor or Antigravity
+- An AI tool: Claude Code, Codex, Cursor, Antigravity or GitHub Copilot
 
 <a id="more"></a>
 

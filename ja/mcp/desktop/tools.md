@@ -247,7 +247,7 @@ Desktop MCP を使うと、AI ツールが Exploratory Desktop で開いてい�
 | delete_parameter | 作成、変更、削除を許可したとき | パラメーターを削除します。 |
 | rename_parameter | 作成、変更、削除を許可したとき | パラメーターの名前を変更します。 |
 | save_parameter | 作成、変更、削除を許可したとき | パラメーターを作成します。すでにあれば更新します。 |
-| set_dashboard_parameter_value | 作成、変更、削除を許可したとき | 表示中のダッシュボードのパラメーターの選択を変えて、表示し直します。 |
+| select_dashboard_parameter | 作成、変更、削除を許可したとき | 表示中のダッシュボードのパラメーターの選択を変えて、表示し直します。 |
 
 ### 公開（7 個）
 
@@ -334,4 +334,3 @@ Desktop MCP を使うと、AI ツールが Exploratory Desktop で開いてい�
 | 名前 | 使える条件 | できること |
 | --- | --- | --- |
 | rerun_artifact | 作成、変更、削除を許可したとき | 開いているプロジェクトのチャートやアナリティクスなどを再実行します。 |
-
