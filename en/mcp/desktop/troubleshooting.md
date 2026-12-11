@@ -22,10 +22,10 @@ Send these to support@exploratory.io: the version of Exploratory Desktop, the na
 
 | What you see | What to do |
 | --- | --- |
-| exploratory-mcp is not found | Start Exploratory Desktop v17 or later with MCP on. The command is added automatically when the app starts. Then restart your AI tool. |
-| exploratory-mcp is not found from the AI tool (macOS) | Exploratory is open from the disk image. Move it to /Applications or \~/Applications and start it again. The command is added when the app starts. |
+| exploratory-mcp is not found | Start Exploratory Desktop v17 or later with MCP on. The command is placed in the .exploratory-mcp folder in your home folder each time the app starts, even when the app is open from the disk image. Then restart your AI tool. |
 | The card shows "Could not install." | Hold the pointer over Details to see the output. Follow the reason shown, then choose Try again. See [Install the plugin](/en/mcp/desktop/install#failure). |
 | A marketplace named "exploratory" is already registered from a different source … | Remove it with the command the message shows, then choose Install again. |
+| Desktop MCP does not connect from a regular Claude chat (claude.ai or the Claude app's Chat tab) | The Desktop MCP plugin does not run in a regular chat. Use Claude Code on the same computer as Exploratory Desktop, or use the Code tab (running on this computer) in the Claude desktop app. Use the Code tab even on screens that do not show a switch between Chat and Cowork. To read content published on exploratory.io from a regular chat, use the [Server MCP](/en/mcp/server/clients/claude). |
 | Your organization's settings may not allow this marketplace. | Ask your administrator. |
 | A Claude Code hook cannot find node | Install Node.js and add node to your PATH. |
 | A plugin check stops a call (for example get_note_image or get_dashboard_image is refused because you did not ask for an image), a limit is reached, or Desktop asks for approval | See [Limits and errors](/en/mcp/desktop/limits). To get an image, ask for an image or a screenshot in your message. |

@@ -22,10 +22,10 @@ support@exploratory.io へ、次を送ってください。Exploratory Desktop �
 
 | 表示される内容 | 対処 |
 | --- | --- |
-| exploratory-mcp が見つからない | MCP をオンにした Exploratory Desktop v17 以降を起動します。コマンドはアプリの起動時に自動で入ります。そのあと、AI ツールを起動し直します。 |
-| AI ツールから exploratory-mcp が見つからない（macOS） | Exploratory をディスクイメージから開いています。/Applications か \~/Applications に移して起動し直すと、起動時にコマンドが入ります。 |
+| exploratory-mcp が見つからない | MCP をオンにした Exploratory Desktop v17 以降を起動します。コマンドはアプリの起動時に、ホームフォルダの .exploratory-mcp に自動で置かれます。アプリをディスクイメージから開いていても置かれます。そのあと、AI ツールを起動し直します。 |
 | カードに「インストールできませんでした。」と表示される | 「詳細」にマウスを載せて、出力を確かめます。理由の文に従って直し、「もう一度試す」を選びます。詳しくは [プラグインのインストール](/ja/mcp/desktop/install#failure) を参照してください。 |
 | 別の場所から登録された exploratory があります（…）。「…」で削除してから、もう一度「インストール」を押してください。 | メッセージに出ているコマンドで削除してから、もう一度「インストール」を選びます。 |
+| Claude の通常のチャット（claude.ai や Claude アプリのチャット）から Desktop の MCP につながらない | Desktop の MCP プラグインは、通常のチャットでは動きません。Exploratory Desktop と同じパソコンの Claude Code か、Claude デスクトップアプリの Code タブ（このパソコンで実行）を使います。チャットと Cowork の切り替えがない画面でも、Code タブを使います。exploratory.io に公開したコンテンツを通常のチャットから読む場合は、[Server の MCP](/ja/mcp/server/clients/claude) を使います。 |
 | 組織の設定で、このマーケットプレイスが許可されていない可能性があります。管理者に確認してください。 | 管理者に確認します。 |
 | Claude Code のフックで node が見つからない | Node.js を入れて、node を PATH に通します。 |
 | プラグインの確認が呼び出しを止める（例: 画像を頼んでいないので get_note_image や get_dashboard_image が止められる）、制限に達する、承認を求められる | [制限とエラー](/ja/mcp/desktop/limits)を参照してください。画像が必要なときは、依頼の中で「画像」や「スクリーンショット」と頼みます。 |

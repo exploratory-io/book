@@ -29,13 +29,13 @@ The table below shows the main tools as examples. There are many more; all of th
 
 ## All tools
 
-There are 146 tools in all. 68 are always available, and 78 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
+There are 149 tools in all. 70 are always available, and 79 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
 
 The always-available tools include reading and a few that only open a screen. With Allow create, edit and delete off, the other tools stop with a permission error.
 
-### Projects (16)
+### Projects (17)
 
-**Always available (12)**
+**Always available (13)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
@@ -44,6 +44,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | get_lineage | Always | Shows which data sources a chart, analytics, note or data frame is built on. |
 | get_project | Always | Reads one project's name, description, last update time and whether it is open. |
 | get_project_history | Always | Reads and searches the project's change history. |
+| get_project_status | Always | Checks that the project is open and not busy. Can wait with wait_ms. |
 | list_created_artifacts | Always | Lists the charts, analytics, steps and branches the AI created or changed in this conversation. |
 | list_projects | Always | Lists the projects in this installation, newest first. |
 | locate_published_source | Always | Traces published data back to where it came from. |
@@ -61,7 +62,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | restore_project_history | When Allow create, edit and delete is on | Restores the whole project to a point in its change history. |
 | save_project | When Allow create, edit and delete is on | Creates a new project, or imports a project file. |
 
-### Data frames (10)
+### Data frames (11)
 
 **Always available (6)**
 
@@ -74,12 +75,13 @@ The always-available tools include reading and a few that only open a screen. Wi
 | preview_data_frame | Always | Returns the first rows of a data frame's last step. |
 | profile_data_frame | Always | Summarizes every column: type, missing values, statistics and distribution. |
 
-**Available with Allow create, edit and delete on (4)**
+**Available with Allow create, edit and delete on (5)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
+| delete_data_frame | When Allow create, edit and delete is on | Deletes one data frame. Its charts, analytics and branches are deleted with it. If other data frames or items use it, the first call deletes nothing and returns a list, and it is deleted after the user approves. Use delete_branch to delete a branch. |
 | execute_r_script | When Allow create, edit and delete is on | Runs an R script and returns the result. |
-| manage_data_frame | When Allow create, edit and delete is on | Runs data frame and catalog actions such as rename and delete. |
+| manage_data_frame | When Allow create, edit and delete is on | Runs data frame and catalog actions such as rename. |
 | save_result_as_dataframe | When Allow create, edit and delete is on | Saves the data of a chart or analytics output as a new data frame. |
 | select_data_frame | When Allow create, edit and delete is on | Selects the data frame to work on and returns its columns. |
 
@@ -201,15 +203,16 @@ The always-available tools include reading and a few that only open a screen. Wi
 | export_dashboard_pdf | When Allow create, edit and delete is on | Writes all pages of a dashboard to a PDF file. |
 | update_dashboard | When Allow create, edit and delete is on | Changes a dashboard's pages, panels, name and settings. |
 
-### Data sources and connections (18)
+### Data sources and connections (19)
 
-**Always available (8)**
+**Always available (9)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
 | get_connections | Always | Reads the data connections, or one connection's items. |
 | get_data_source_params | Always | Shows the settings a data source plugin takes and whether it needs a connection. |
 | identify_data_source | Always | Identifies the requested data source and returns its reference. |
+| list_sftp_files | Always | Lists files and folders in an SFTP folder. |
 | lookup_connection | Always | Finds a selected connection and returns its metadata without credentials. |
 | lookup_reference | Always | Returns the AI Data reference for a kind of data source. |
 | request_connection_creation | Always | Opens the connection creation dialog. |
@@ -247,7 +250,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | delete_parameter | When Allow create, edit and delete is on | Deletes a parameter. |
 | rename_parameter | When Allow create, edit and delete is on | Renames a parameter. |
 | save_parameter | When Allow create, edit and delete is on | Creates a parameter, or updates one that exists. |
-| set_dashboard_parameter_value | When Allow create, edit and delete is on | Changes the selected parameter values of a displayed dashboard. |
+| select_dashboard_parameter | When Allow create, edit and delete is on | Changes the selected parameter values of a displayed dashboard. |
 
 ### Publishing (7)
 
@@ -334,4 +337,3 @@ The always-available tools include reading and a few that only open a screen. Wi
 | Name | Available | What it does |
 | --- | --- | --- |
 | rerun_artifact | When Allow create, edit and delete is on | Re-runs a chart, analytics or other item of the open project. |
-

@@ -26,10 +26,9 @@ AI ツールから、あなたのコンピューターの Exploratory Desktop �
 ## 必要なもの
 
 - Exploratory Desktop v17 以降。サインインして、起動しておきます
-- PATH にある exploratory-mcp コマンド。プラグインが、このコマンドを起動します。Desktop の起動時に、自動で使える場所（PATH）に入ります。操作は要りません
-- macOS では、ディスクイメージから開いたままだとコマンドが自動で入りません。Desktop を /Applications か \~/Applications に移して起動します
+- 起動用のコマンド exploratory-mcp。プラグインが、このコマンドを起動します。Desktop の起動時に、ホームフォルダの .exploratory-mcp に自動で置かれます。PATH の設定などの操作は要りません
 - Claude Code で使う場合は、PATH にある node。プラグインのレビューのフックが使います
-- AI ツール: Claude Code、Codex、Cursor、Antigravity
+- AI ツール: Claude Code、Codex、Cursor、Antigravity、GitHub Copilot
 
 <a id="more"></a>
 

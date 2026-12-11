@@ -2,7 +2,7 @@
 title: "はじめる"
 ---
 
-Desktop の MCP のプラグインを入れ、Exploratory Desktop で MCP をオンにして、AI ツールにプロジェクトのデータを見せます。所要時間は 5 分ほどで、手順はこのページ 1 つで進められます。同じコンピューターに、Exploratory Desktop と、プラグインを入れる AI ツール（Claude Code、Codex、Antigravity、Cursor のいずれか）を用意してください。
+Desktop の MCP のプラグインを入れ、Exploratory Desktop で MCP をオンにして、AI ツールにプロジェクトのデータを見せます。所要時間は 5 分ほどで、手順はこのページ 1 つで進められます。同じコンピューターに、Exploratory Desktop と、プラグインを入れる AI ツール（Claude Code、Codex、Antigravity、Cursor、GitHub Copilot のいずれか）を用意してください。
 
 <a id="steps"></a>
 
@@ -35,7 +35,7 @@ codex plugin marketplace add exploratory-io/exploratory
 codex plugin add exploratory@exploratory
 ```
 
-Antigravity と Cursor は、[コマンドでインストールする](/ja/mcp/desktop/install#commands)を参照してください。
+Antigravity と Cursor は、[コマンドでインストールする](/ja/mcp/desktop/install#commands)を参照してください。GitHub Copilot は、Exploratory Desktop のシステム設定から入れます。手作業の手順はありません。システム設定が行うことは、[システム設定から入るもの](/ja/mcp/desktop/install#ai-tool-github-copilot)の GitHub Copilot の行にあります。
 
 ### 2. MCP をオンにする
 
@@ -52,6 +52,7 @@ AI ツールで、接続できたかを確かめます。
 - Claude Code: /mcp を開き、exploratory-desktop が接続済みかを確かめます。
 - Codex: codex mcp list を実行し、exploratory-desktop が一覧にあるかを確かめます。
 - Antigravity: アプリの Customizations \> Installed に、プラグインが表示されているかを確かめます。
+- GitHub Copilot: アプリの Installed の画面で、Plugins に「exploratory」、MCP Servers に「exploratory-desktop」（Plugin: exploratory）が表示されているかを確かめます。
 - Cursor: システム設定から入れた場合は、システム設定の Cursor の行に「インストール済み - v」とプラグインのバージョンが表示されているかを確かめます。手作業で入れた場合は、手順 4 のように、Cursor にデータフレームの一覧を頼んで確かめます。
 
 ### 4. AI にデータを見せる
