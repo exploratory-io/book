@@ -286,6 +286,7 @@
                       "en/import/google-drive",
                       "en/import/google-cloud-storage",
                       "en/import/sftp",
+                      "en/import/dropbox",
                       "en/import/excel",
                       "en/import/json",
                       "en/import/log",
@@ -892,7 +893,8 @@
                   {
                     "group": "ファイルのデータ",
                     "pages": [
-                      "ja/import/sftp"
+                      "ja/import/sftp",
+                      "ja/import/dropbox"
                     ],
                     "root": "ja/file-data"
                   },
