@@ -81,7 +81,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | --- | --- | --- |
 | delete_data_frame | When Allow create, edit and delete is on | Deletes one data frame. Its charts, analytics and branches are deleted with it. If other data frames or items use it, the first call deletes nothing and returns a list, and it is deleted after the user approves. Use delete_branch to delete a branch. |
 | execute_r_script | When Allow create, edit and delete is on | Runs an R script and returns the result. |
-| manage_data_frame | When Allow create, edit and delete is on | Runs data frame and catalog actions such as rename and delete. |
+| manage_data_frame | When Allow create, edit and delete is on | Runs data frame and catalog actions such as rename. |
 | save_result_as_dataframe | When Allow create, edit and delete is on | Saves the data of a chart or analytics output as a new data frame. |
 | select_data_frame | When Allow create, edit and delete is on | Selects the data frame to work on and returns its columns. |
 
