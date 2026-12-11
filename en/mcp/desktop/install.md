@@ -27,7 +27,7 @@ The section says:
 
 > Installs the Desktop MCP plugin into the AI tools on this computer. After installing, restart that AI tool.
 
-The section lists Claude Code, ChatGPT (Codex), Antigravity, Cursor and GitHub Copilot. An AI tool that is not on this computer shows Not found on this computer. The command AI tools start to reach Desktop (exploratory-mcp) is placed in the .exploratory-mcp folder in your home folder each time Exploratory Desktop starts, so there is no PATH to set and no step to register it.
+The section lists Claude Code, ChatGPT, Antigravity, Cursor and GitHub Copilot. The ChatGPT row is for Codex in the ChatGPT app. An AI tool that is not on this computer shows Not found on this computer. The command AI tools start to reach Desktop (exploratory-mcp) is placed in the .exploratory-mcp folder in your home folder each time Exploratory Desktop starts, so there is no PATH to set and no step to register it.
 
 Next, on the same screen, do this.
 

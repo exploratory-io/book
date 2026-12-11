@@ -27,7 +27,7 @@ Exploratory Desktop で、画面の左下にある自分の名前を選び、開
 
 > Desktop MCP のプラグインを、このPC上の AI ツールにインストールします。インストールしたあとは、その AI ツールを起動し直してください。
 
-この欄には、Claude Code、ChatGPT（Codex）、Antigravity、Cursor、GitHub Copilot が並びます。このコンピューターにない AI ツールには、「このパソコンに見つかりません」と表示されます。AI ツールが Desktop につなぐための起動用コマンド（exploratory-mcp）は、Exploratory Desktop の起動時に、ホームフォルダの .exploratory-mcp に自動で置かれます。PATH の設定やコマンドを登録する操作は要りません。
+この欄には、Claude Code、ChatGPT、Antigravity、Cursor、GitHub Copilot が並びます。ChatGPT の行は、ChatGPT アプリの Codex 用です。このコンピューターにない AI ツールには、「このパソコンに見つかりません」と表示されます。AI ツールが Desktop につなぐための起動用コマンド（exploratory-mcp）は、Exploratory Desktop の起動時に、ホームフォルダの .exploratory-mcp に自動で置かれます。PATH の設定やコマンドを登録する操作は要りません。
 
 続けて、同じ画面で、次の操作をします。
 

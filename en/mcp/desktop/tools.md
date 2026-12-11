@@ -29,13 +29,13 @@ The table below shows the main tools as examples. There are many more; all of th
 
 ## All tools
 
-There are 147 tools in all. 68 are always available, and 79 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
+There are 149 tools in all. 70 are always available, and 79 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
 
 The always-available tools include reading and a few that only open a screen. With Allow create, edit and delete off, the other tools stop with a permission error.
 
-### Projects (16)
+### Projects (17)
 
-**Always available (12)**
+**Always available (13)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
@@ -44,6 +44,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | get_lineage | Always | Shows which data sources a chart, analytics, note or data frame is built on. |
 | get_project | Always | Reads one project's name, description, last update time and whether it is open. |
 | get_project_history | Always | Reads and searches the project's change history. |
+| get_project_status | Always | Checks that the project is open and not busy. Can wait with wait_ms. |
 | list_created_artifacts | Always | Lists the charts, analytics, steps and branches the AI created or changed in this conversation. |
 | list_projects | Always | Lists the projects in this installation, newest first. |
 | locate_published_source | Always | Traces published data back to where it came from. |
@@ -202,15 +203,16 @@ The always-available tools include reading and a few that only open a screen. Wi
 | export_dashboard_pdf | When Allow create, edit and delete is on | Writes all pages of a dashboard to a PDF file. |
 | update_dashboard | When Allow create, edit and delete is on | Changes a dashboard's pages, panels, name and settings. |
 
-### Data sources and connections (18)
+### Data sources and connections (19)
 
-**Always available (8)**
+**Always available (9)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
 | get_connections | Always | Reads the data connections, or one connection's items. |
 | get_data_source_params | Always | Shows the settings a data source plugin takes and whether it needs a connection. |
 | identify_data_source | Always | Identifies the requested data source and returns its reference. |
+| list_sftp_files | Always | Lists files and folders in an SFTP folder. |
 | lookup_connection | Always | Finds a selected connection and returns its metadata without credentials. |
 | lookup_reference | Always | Returns the AI Data reference for a kind of data source. |
 | request_connection_creation | Always | Opens the connection creation dialog. |
