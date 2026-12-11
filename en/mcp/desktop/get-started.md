@@ -35,7 +35,7 @@ codex plugin marketplace add exploratory-io/exploratory
 codex plugin add exploratory@exploratory
 ```
 
-For Antigravity and Cursor, see [Install with commands](/en/mcp/desktop/install#commands). Install GitHub Copilot from System Settings in Exploratory Desktop. There are no by-hand steps for it; if you can't install from System Settings, see [GitHub Copilot](/en/mcp/desktop/install#ai-tool-github-copilot).
+For Antigravity and Cursor, see [Install with commands](/en/mcp/desktop/install#commands). Install GitHub Copilot from System Settings in Exploratory Desktop. There are no by-hand steps for it. What System Settings does is in the GitHub Copilot row of [What System Settings installs](/en/mcp/desktop/install#ai-tool-github-copilot).
 
 ### 2. Turn on MCP
 

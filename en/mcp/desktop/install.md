@@ -5,7 +5,7 @@ title: "Install the plugin"
 After you install it, an AI tool can use Exploratory Desktop. In Exploratory Desktop, System Settings installs the Desktop MCP plugin into the AI tools on this computer.
 It takes about 5 minutes. You need Exploratory Desktop and the AI tool you want to install into (Claude Code, Codex, Antigravity, Cursor or GitHub Copilot) on the same computer.
 
-Claude Code, Codex, Antigravity, Cursor and GitHub Copilot all install from System Settings in Exploratory Desktop. If you can’t install from System Settings, see [Install by hand](#manual) for Claude Code, Codex, Antigravity and Cursor. This page has no by-hand steps for GitHub Copilot: install it from System Settings, or from the GitHub Copilot app’s own screen (see [GitHub Copilot](#ai-tool-github-copilot)).
+Claude Code, Codex, Antigravity, Cursor and GitHub Copilot all install from System Settings in Exploratory Desktop. If you can’t install from System Settings, see [Install by hand](#manual) for Claude Code, Codex, Antigravity and Cursor. GitHub Copilot has no by-hand steps: install it from System Settings. What System Settings does is in the GitHub Copilot row of [What System Settings installs](#ai-tool-github-copilot).
 
 <a id="steps"></a>
 
@@ -81,7 +81,7 @@ You install the same way from System Settings for every AI tool, but what gets i
 | Claude Code | The Exploratory Desktop plugin (with its skills) | "Installed - v" followed by the plugin version; the buttons are in the table below |
 | ChatGPT | Same | Same |
 | Antigravity | Same. It works with the Antigravity app alone, without the agy command: it copies the plugin to the Antigravity plugin folder (~/.gemini/config/plugins/exploratory) | Same |
-| GitHub Copilot | Same, for the GitHub Copilot desktop app. It copies the plugin to the folder the app itself uses (~/.copilot/installed-plugins/exploratory/exploratory) and turns it on in ~/.copilot/settings.json. An exploratory-desktop entry that an earlier version wrote in ~/.copilot/mcp-config.json is deleted | Same |
+| GitHub Copilot | Same, for the GitHub Copilot desktop app. It copies the plugin to the folder the app itself uses (\~/.copilot/installed-plugins/exploratory/exploratory) and turns it on in \~/.copilot/settings.json. An exploratory-desktop entry that an earlier version wrote in \~/.copilot/mcp-config.json is deleted | Same |
 | Cursor | Same. Only the location differs: it copies the plugin to the Cursor plugin folder (\~/.cursor/plugins/local/exploratory) instead of writing \~/.cursor/mcp.json. If \~/.cursor/mcp.json still has an old exploratory-desktop entry, it deletes that entry; other entries stay | Same |
 
 Restart the AI tool after installing, whichever one it is.

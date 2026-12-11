@@ -5,7 +5,7 @@ title: "プラグインのインストール"
 インストールすると、AI ツールから Exploratory Desktop を使えるようになります。Exploratory Desktop のシステム設定から、Desktop MCP のプラグインを、このコンピューターの AI ツールにインストールします。
 所要時間は 5 分ほどです。同じコンピューターに、Exploratory Desktop と、プラグインを入れる AI ツール（Claude Code、Codex、Antigravity、Cursor、GitHub Copilot のいずれか）を用意してください。
 
-Claude Code、Codex、Antigravity、Cursor、GitHub Copilot は、どれも Exploratory Desktop のシステム設定から入れられます。システム設定から入れられない場合は、Claude Code、Codex、Antigravity、Cursor は[手作業でインストールする](#manual)をご覧ください。GitHub Copilot には、このページに手作業の手順はありません。システム設定から入れるか、GitHub Copilot のアプリの画面から入れます（[GitHub Copilot の入れ方](#ai-tool-github-copilot)）。
+Claude Code、Codex、Antigravity、Cursor、GitHub Copilot は、どれも Exploratory Desktop のシステム設定から入れられます。システム設定から入れられない場合は、Claude Code、Codex、Antigravity、Cursor は[手作業でインストールする](#manual)をご覧ください。GitHub Copilot には手作業の手順はありません。システム設定から入れてください。システム設定が行うことは、[システム設定から入るもの](#ai-tool-github-copilot)の GitHub Copilot の行にあります。
 
 <a id="steps"></a>
 
@@ -18,10 +18,10 @@ Exploratory Desktop で、画面の左下にある自分の名前を選び、開
 ![Exploratory Desktop の左下の自分の名前を選ぶと開くメニュー。①が自分の名前、②が「システム設定」](images/ja/open-system-settings.png)
 
 1. 左のメニューで、「MCP / CLI」を選びます。
-2. 「MCP」のスイッチをオンにします。初期状態ではオフです。オフの間は、下の「Exploratory Desktop プラグインのインストール」の欄が薄く表示され、ボタンを押せません。
-3. 「Exploratory Desktop プラグインのインストール」の欄で、使う AI ツールの行の「インストール」を選びます。
+2. 「MCP」のスイッチをオンにします。初期状態ではオフです。オフの間は、下の「Exploratory デスクトップ プラグインのインストール」の欄が薄く表示され、ボタンを押せません。
+3. 「Exploratory デスクトップ プラグインのインストール」の欄で、使う AI ツールの行の「インストール」を選びます。
 
-![システム設定の「MCP / CLI」にある、「Exploratory Desktop プラグインのインストール」の欄](images/ja/desktop-plugin-card.png)
+![システム設定の「MCP / CLI」にある、「Exploratory デスクトップ プラグインのインストール」の欄](images/ja/desktop-plugin-card.png)
 
 この欄の説明は次のとおりです。
 
@@ -81,7 +81,7 @@ MCP がオフだと表示されたときは、システム設定に戻り、「M
 | Claude Code | Exploratory Desktop のプラグイン（スキルを含む） | 「インストール済み - v」とプラグインのバージョン。ボタンは下の表のとおり |
 | ChatGPT | 同上 | 同上 |
 | Antigravity | 同上。agy コマンドがなく、Antigravity のアプリだけでも入れられます。Antigravity のプラグインのフォルダ（~/.gemini/config/plugins/exploratory）へコピーします | 同上 |
-| GitHub Copilot | 同上。GitHub Copilot のアプリ（デスクトップ版）が対象です。アプリの画面から入れたときと同じフォルダ（~/.copilot/installed-plugins/exploratory/exploratory）へコピーし、~/.copilot/settings.json でプラグインを有効にします。以前の版が ~/.copilot/mcp-config.json に書いた exploratory-desktop の項目は削除します | 同上 |
+| GitHub Copilot | 同上。GitHub Copilot のアプリ（デスクトップ版）が対象です。アプリの画面から入れたときと同じフォルダ（\~/.copilot/installed-plugins/exploratory/exploratory）へコピーし、\~/.copilot/settings.json でプラグインを有効にします。以前の版が \~/.copilot/mcp-config.json に書いた exploratory-desktop の項目は削除します | 同上 |
 | Cursor | 同上。入る場所だけが違い、\~/.cursor/mcp.json ではなく、Cursor のプラグインのフォルダ（\~/.cursor/plugins/local/exploratory）へコピーします。~/.cursor/mcp.json に古い exploratory-desktop の項目が残っていると、その項目を削除します。ほかの項目は残ります | 同上 |
 
 どの AI ツールも、インストールのあとに起動し直します。

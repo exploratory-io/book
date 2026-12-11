@@ -35,7 +35,7 @@ codex plugin marketplace add exploratory-io/exploratory
 codex plugin add exploratory@exploratory
 ```
 
-Antigravity と Cursor は、[コマンドでインストールする](/ja/mcp/desktop/install#commands)を参照してください。GitHub Copilot は、Exploratory Desktop のシステム設定から入れます。手作業の手順はありません。システム設定から入れられない場合は、[GitHub Copilot の入れ方](/ja/mcp/desktop/install#ai-tool-github-copilot)を参照してください。
+Antigravity と Cursor は、[コマンドでインストールする](/ja/mcp/desktop/install#commands)を参照してください。GitHub Copilot は、Exploratory Desktop のシステム設定から入れます。手作業の手順はありません。システム設定が行うことは、[システム設定から入るもの](/ja/mcp/desktop/install#ai-tool-github-copilot)の GitHub Copilot の行にあります。
 
 ### 2. MCP をオンにする
 
