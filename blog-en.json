@@ -7,6 +7,12 @@
       "moreButtonUrl": "https://exploratory.io/insight?type=note&sort=&language=en&q=tag%3Ablog&searchType=keyword",
       "insights": [
         {
+         "title": "Exploratory Collaboration, Visually Explained",
+         "desc": "Until now, when you shared a project, the last person to publish replaced the whole project with their copy. Starting with v17.2, Exploratory shares a project's changes as a history. When teammates change different parts of a project, their changes are merged automatically. You only choose when you and a teammate changed the same setting to different values.",
+         "path": "introduction-to-collaboration-in-exploratory-en",
+         "url": "https://exploratory.io/page/kanaugust/DVm0ojj1IV"
+        },
+        {
          "title": "Analyze Sensitive Data Locally with AI Agents Using Exploratory’s Local Data Catalog",
          "desc": "This guide introduces Exploratory v17's Local Data Catalog, a tool designed to store, document, and reuse prepared datasets directly on your computer. It explains how to filter and query data locally using DuckDB, schedule automated updates, and safely connect sensitive datasets to AI agents without uploading raw data to external servers. It is useful for data analysts and teams handling sensitive records who need reusable, secure data workflows.",
          "path": "local-data-catalog-analyze-sensitive-data-with-ai-agent-en",
