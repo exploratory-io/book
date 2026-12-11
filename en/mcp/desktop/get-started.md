@@ -35,7 +35,7 @@ codex plugin marketplace add exploratory-io/exploratory
 codex plugin add exploratory@exploratory
 ```
 
-For Antigravity and Cursor, see [Install with commands](/en/mcp/desktop/install#commands).
+For Antigravity and Cursor, see [Install with commands](/en/mcp/desktop/install#commands). Install GitHub Copilot from System Settings in Exploratory Desktop. There are no by-hand steps for it. What System Settings does is in the GitHub Copilot row of [What System Settings installs](/en/mcp/desktop/install#ai-tool-github-copilot).
 
 ### 2. Turn on MCP
 
@@ -52,6 +52,7 @@ Check that the connection works in your AI tool.
 - Claude Code: open /mcp and check that exploratory-desktop is connected.
 - Codex: run codex mcp list and check that exploratory-desktop is listed.
 - Antigravity: check that the plugin appears under Customizations > Installed in the app.
+- GitHub Copilot: open Installed in the app and check that Plugins lists exploratory and MCP Servers lists exploratory-desktop (Plugin: exploratory).
 - Cursor: if you installed from System Settings, check that the Cursor row there shows "Installed - v" followed by the plugin version. If you installed by hand, ask Cursor to list the data frames in your open Exploratory project (step 4).
 
 ### 4. Ask the AI to look at your data

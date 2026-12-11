@@ -5,7 +5,7 @@ title: "Install the plugin"
 After you install it, an AI tool can use Exploratory Desktop. In Exploratory Desktop, System Settings installs the Desktop MCP plugin into the AI tools on this computer.
 It takes about 5 minutes. You need Exploratory Desktop and the AI tool you want to install into (Claude Code, Codex, Antigravity, Cursor or GitHub Copilot) on the same computer.
 
-Claude Code, Codex, Antigravity, Cursor and GitHub Copilot all install from System Settings in Exploratory Desktop. If you can’t install from System Settings, see [Install by hand](#manual).
+Claude Code, Codex, Antigravity, Cursor and GitHub Copilot all install from System Settings in Exploratory Desktop. If you can’t install from System Settings, see [Install by hand](#manual) for Claude Code, Codex, Antigravity and Cursor. GitHub Copilot has no by-hand steps: install it from System Settings. What System Settings does is in the GitHub Copilot row of [What System Settings installs](#ai-tool-github-copilot).
 
 <a id="steps"></a>
 
@@ -27,7 +27,7 @@ The section says:
 
 > Installs the Desktop MCP plugin into the AI tools on this computer. After installing, restart that AI tool.
 
-The section lists Claude Code, ChatGPT (Codex), Antigravity, Cursor and GitHub Copilot. An AI tool that is not on this computer shows Not found on this computer. The command AI tools start to reach Desktop (exploratory-mcp) is placed in the .exploratory-mcp folder in your home folder each time Exploratory Desktop starts, so there is no PATH to set and no step to register it.
+The section lists Claude Code, ChatGPT, Antigravity, Cursor and GitHub Copilot. The ChatGPT row is for Codex in the ChatGPT app. An AI tool that is not on this computer shows Not found on this computer. The command AI tools start to reach Desktop (exploratory-mcp) is placed in the .exploratory-mcp folder in your home folder each time Exploratory Desktop starts, so there is no PATH to set and no step to register it.
 
 Next, on the same screen, do this.
 
@@ -79,9 +79,9 @@ You install the same way from System Settings for every AI tool, but what gets i
 | AI tool | What System Settings installs | What System Settings shows |
 | --- | --- | --- |
 | Claude Code | The Exploratory Desktop plugin (with its skills) | "Installed - v" followed by the plugin version; the buttons are in the table below |
-| ChatGPT (Codex) | Same | Same |
+| ChatGPT | Same | Same |
 | Antigravity | Same. It works with the Antigravity app alone, without the agy command: it copies the plugin to the Antigravity plugin folder (~/.gemini/config/plugins/exploratory) | Same |
-| GitHub Copilot | Same, for the GitHub Copilot desktop app. It copies the plugin to the folder the app itself uses (~/.copilot/installed-plugins/exploratory/exploratory) and turns it on in ~/.copilot/settings.json. An exploratory-desktop entry that an earlier version wrote in ~/.copilot/mcp-config.json is deleted | Same |
+| GitHub Copilot | Same, for the GitHub Copilot desktop app. It copies the plugin to the folder the app itself uses (\~/.copilot/installed-plugins/exploratory/exploratory) and turns it on in \~/.copilot/settings.json. An exploratory-desktop entry that an earlier version wrote in \~/.copilot/mcp-config.json is deleted | Same |
 | Cursor | Same. Only the location differs: it copies the plugin to the Cursor plugin folder (\~/.cursor/plugins/local/exploratory) instead of writing \~/.cursor/mcp.json. If \~/.cursor/mcp.json still has an old exploratory-desktop entry, it deletes that entry; other entries stay | Same |
 
 Restart the AI tool after installing, whichever one it is.
@@ -262,7 +262,7 @@ Needs Git. This copies the plugin into the same folder that System Settings uses
 
 It depends on how you installed it.
 
-- Installed from System Settings (Claude Code, ChatGPT (Codex), Antigravity, Cursor, GitHub Copilot): when a newer version exists, that AI tool's row in System Settings shows Update; choose it. To remove it, choose Remove on the same row.
+- Installed from System Settings (Claude Code, ChatGPT, Antigravity, Cursor, GitHub Copilot): when a newer version exists, that AI tool's row in System Settings shows Update; choose it. To remove it, choose Remove on the same row.
 - Installed with commands (Claude Code, Codex, Antigravity, Cursor). Follow the steps in the table below to update or remove the plugin.
 
 | AI tool | Update | Remove |
