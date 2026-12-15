@@ -116,6 +116,7 @@ function vocabulary(names, products) {
   const gone = new Set();
   const goneFlags = new Set();
   const goneFields = new Set();
+  const goneCommands = new Set();
   const globalFlags = new Set();
   products.forEach(function (product) {
     const list = names.products[product];
@@ -136,11 +137,13 @@ function vocabulary(names, products) {
     (list.gone || []).forEach(function (n) { gone.add(n); });
     (list.goneFlags || []).forEach(function (f) { goneFlags.add(f); });
     (list.goneFields || []).forEach(function (f) { goneFields.add(f); });
+    (list.goneCommands || []).forEach(function (c) { goneCommands.add(c); });
     (list.globalFlags || []).forEach(function (f) { globalFlags.add(f); });
   });
   gone.forEach(function (n) { if (tools.has(n)) gone.delete(n); });
   flags.forEach(function (f) { goneFlags.delete(f); });
-  return { tools: tools, args: args, enums: enums, commands: commands, flags: flags, gone: gone, goneFlags: goneFlags, goneFields: goneFields, globalFlags: globalFlags };
+  commands.forEach(function (_flags, c) { goneCommands.delete(c); });
+  return { tools: tools, args: args, enums: enums, commands: commands, flags: flags, gone: gone, goneFlags: goneFlags, goneFields: goneFields, goneCommands: goneCommands, globalFlags: globalFlags };
 }
 
 /**
@@ -355,6 +358,9 @@ function checkCli(line, vocab, server, add) {
     const parts = match[1].split(/\s+/);
     const words = server && parts[0] === "server" ? server : vocab;
     const command = commandOfText(match[1], words.commands);
+    // A command the previous release had: renamed or removed.
+    const removed = commandOfText(match[1], words.goneCommands);
+    if (removed && (!command || command.length < removed.length)) return add(line, "unknown-command", "unknown-command:" + removed, removed);
     // The server CLI's commands are all listed, so a word after a known noun that is no command is a mistake.
     if (!command && parts[0] === "server") {
       let depth = 1;
