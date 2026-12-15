@@ -8752,7 +8752,6 @@
     "owner",
     "page-id",
     "preview-rows",
-    "project",
     "queries",
     "query",
     "quiet",
@@ -8796,16 +8795,13 @@
     "help",
     "input",
     "json",
-    "no-browser",
     "no-wait",
     "output",
-    "project",
     "quiet",
     "timeout",
     "url",
     "verbose",
     "version",
-    "with-token",
     "yes"
    ]
   }

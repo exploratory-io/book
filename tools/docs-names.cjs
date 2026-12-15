@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 "use strict";
 
-// tam#40934: check the tool names, arguments, commands and flags written in documents against a saved list.
+// Check the tool names, arguments, commands and flags written in documents against a saved list.
 // This file has no dependencies on purpose: the plugin, CLI and book repositories run a copy of it in CI.
 //
 //   node docs-names.cjs --names tool-names.json --root <repo> [--base <base checkout> [--base-names <json>]]
@@ -12,7 +12,7 @@ const fs = require("fs");
 const path = require("path");
 
 // A line that says a thing is gone or unavailable is not a usage of it.
-const REMOVAL_LINE = /\b(removed|no longer|not available|deprecated|was dropped)\b|廃止|もう使えません|使えなくなりました|削除されました/i;
+const REMOVAL_LINE = /\b(removed|no longer|not available|not accepted|deprecated|was dropped)\b|廃止|使えません|使えなくなりました|削除されました/i;
 // "when the tool definition has `sql`": the argument is named under its own condition, not offered as always there.
 const CONDITIONAL_ARG = /(?:(?:when|if) the tool definition has (?:an? )?|道具の定義に\s*)`([A-Za-z0-9_]+)`/g;
 const SKIP_DIRS = new Set([".git", "node_modules", "package", "images"]);
@@ -195,8 +195,8 @@ function joinContinued(text) {
   let start = -1;
   for (let i = 0; i < lines.length - 1; i++) {
     const at = start < 0 ? i : start;
-    if (!/\s\\$/.test(lines[at])) { start = -1; continue; }
-    lines[at] = lines[at].slice(0, -1) + lines[i + 1].trim();
+    if (!/\\$/.test(lines[at])) { start = -1; continue; }
+    lines[at] = lines[at].slice(0, -1).trimEnd() + " " + lines[i + 1].trim();
     lines[i + 1] = "";
     start = at;
   }
@@ -275,10 +275,10 @@ function checkNames(doc, names) {
     // In a tool's row: an argument that belongs only to other tools, or a wrong name in the arguments column.
     if (rowTool && vocab.tools.has(rowTool)) {
       const tool = vocab.tools.get(rowTool);
-      const conditional = new Set(Array.from(line.text.matchAll(CONDITIONAL_ARG), function (m) { return m[1]; }));
       line.row.forEach(function (cell, c) {
         if (c === column) return;
         const argsColumn = /argument|引数/i.test(line.header[c] || "");
+        const conditional = new Set(Array.from(cell.matchAll(CONDITIONAL_ARG), function (m) { return m[1]; }));
         codeSpans(cell).forEach(function (span) {
           if (!/^[a-z][a-z0-9_]*$/.test(span) || tool.args.has(span) || tool.enums.has(span) || vocab.tools.has(span) || conditional.has(span)) return;
           if (argsColumn) add(line, "unknown-arg", "unknown-arg:" + span, rowTool);
@@ -291,12 +291,28 @@ function checkNames(doc, names) {
     if (line.row && !rowTool && /^(name|argument|parameter|引数|名前|パラメータ)/i.test(line.header[0] || "")) {
       const own = sectionTool(line.headings, vocab.tools);
       const name = /^`([a-z][a-z0-9_]*)`$/.exec(line.row[0] || "");
-      if (own && name && !vocab.tools.get(own).args.has(name[1]) && !vocab.tools.has(name[1])) add(line, "unknown-arg", "unknown-arg:" + name[1], own);
+      const result = /response|result|return|返り値|戻り値|結果|返す/i.test(line.headings[line.headings.length - 1] || "");
+      if (own && name && !result && !vocab.tools.get(own).args.has(name[1])) add(line, "unknown-arg", "unknown-arg:" + name[1], own);
     }
 
     if (isCli) checkCli(line, vocab, server, add);
   });
   return dedupe(findings);
+}
+
+/**
+ * @param {string} text - a command line
+ * @returns {string} up to the first shell separator outside quotes: what follows is another program's
+ */
+function firstCommand(text) {
+  let quote = null;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quote) { if (c === quote) quote = null; continue; }
+    if (c === '"' || c === "'") quote = c;
+    else if (c === ";" || text.startsWith("&&", i) || text.startsWith("||", i) || text.startsWith(" | ", i)) return text.slice(0, i);
+  }
+  return text;
 }
 
 /**
@@ -332,8 +348,7 @@ function checkCli(line, vocab, server, add) {
   // One piece per "expl": each command owns only the flags written after it.
   let written = false;
   code.split(/(?=\bexpl\s)/).forEach(function (whole_) {
-    // What follows a shell separator is another program's.
-    const piece = whole_.split(/\s(?:&&|\|\||\||;)\s|;\s/)[0];
+    const piece = firstCommand(whole_);
     const match = /^expl\s+((?:[a-z][a-z-]*)(?:\s+[a-z][a-z-]*)*)/.exec(piece);
     if (!match) return;
     written = true;
