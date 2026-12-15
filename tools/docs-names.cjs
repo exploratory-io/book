@@ -238,8 +238,8 @@ function checkNames(doc, names) {
   const toolColumns = new Map();
   rowsByTable.forEach(function (rows, table) { toolColumns.set(table, toolColumn(rows, vocab.tools)); });
   const findings = [];
-  function add(line, kind, fact, op) {
-    findings.push({ check: "A", kind: kind, fact: fact, op: op, file: doc.file, line: line.n,
+  function add(line, kind, fact, op, product) {
+    findings.push({ ...(product ? { product: product } : {}), check: "A", kind: kind, fact: fact, op: op, file: doc.file, line: line.n,
       section: line.section, lang: languageOf(doc.file), text: line.text.trim().slice(0, 200) });
   }
 
@@ -344,7 +344,8 @@ function checkCli(line, vocab, server, add) {
       const name = flag.slice(2);
       const known = command && words.commands.get(command);
       const ok = known ? known.has(name) || globalFlag(words, name) : words.flags.has(name);
-      if (!ok) add(line, "unknown-flag", "unknown-flag:" + flag, op);
+      if (!ok) add(line, "unknown-flag", "unknown-flag:" + flag, op,
+        command ? (/^server /.test(command) ? "server-cli" : "desktop-cli") : undefined);
     });
   };
 
@@ -360,7 +361,7 @@ function checkCli(line, vocab, server, add) {
     const command = commandOfText(match[1], words.commands);
     // A command the previous release had: renamed or removed.
     const removed = commandOfText(match[1], words.goneCommands);
-    if (removed && (!command || command.length < removed.length)) return add(line, "unknown-command", "unknown-command:" + removed, removed);
+    if (removed && (!command || command.length < removed.length)) return add(line, "unknown-command", "unknown-command:" + removed, removed, /^server /.test(removed) ? "server-cli" : "desktop-cli");
     // The server CLI's commands are all listed, so a word after a known noun that is no command is a mistake.
     if (!command && parts[0] === "server") {
       let depth = 1;
@@ -371,7 +372,7 @@ function checkCli(line, vocab, server, add) {
       })) depth++;
       if (depth < parts.length) {
         const unknown = parts.slice(0, depth + 1).join(" ");
-        add(line, "unknown-command", "unknown-command:" + unknown, unknown);
+        add(line, "unknown-command", "unknown-command:" + unknown, unknown, "server-cli");
       }
     }
     // Where a flag is clearly one of expl's (a row or code line with its command, the span holding the
@@ -405,7 +406,7 @@ function globalFlag(vocab, name) {
 function dedupe(findings) {
   const seen = new Set();
   return findings.filter(function (f) {
-    const key = [f.check, f.file, f.line, f.fact, f.op].join("|");
+    const key = [f.check, f.product, f.file, f.line, f.fact, f.op].join("|");
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
@@ -467,7 +468,7 @@ function checkTree(root, names) {
  */
 function newFindings(head, base) {
   const left = new Map();
-  const key = function (f) { return [f.file, f.fact, f.op, f.text].join("|"); };
+  const key = function (f) { return [f.product, f.file, f.fact, f.op, f.text].join("|"); };
   base.forEach(function (f) { left.set(key(f), (left.get(key(f)) || 0) + 1); });
   return head.filter(function (f) {
     const count = left.get(key(f)) || 0;
