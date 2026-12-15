@@ -116,6 +116,7 @@ function vocabulary(names, products) {
   const gone = new Set();
   const goneFlags = new Set();
   const goneFields = new Set();
+  const globalFlags = new Set();
   products.forEach(function (product) {
     const list = names.products[product];
     if (!list) throw new Error("No name list for product " + product);
@@ -135,10 +136,11 @@ function vocabulary(names, products) {
     (list.gone || []).forEach(function (n) { gone.add(n); });
     (list.goneFlags || []).forEach(function (f) { goneFlags.add(f); });
     (list.goneFields || []).forEach(function (f) { goneFields.add(f); });
+    (list.globalFlags || []).forEach(function (f) { globalFlags.add(f); });
   });
   gone.forEach(function (n) { if (tools.has(n)) gone.delete(n); });
   flags.forEach(function (f) { goneFlags.delete(f); });
-  return { tools: tools, args: args, enums: enums, commands: commands, flags: flags, gone: gone, goneFlags: goneFlags, goneFields: goneFields };
+  return { tools: tools, args: args, enums: enums, commands: commands, flags: flags, gone: gone, goneFlags: goneFlags, goneFields: goneFields, globalFlags: globalFlags };
 }
 
 /**
@@ -184,6 +186,34 @@ function commandOfText(words, commands) {
 }
 
 /**
+ * A command continued with a trailing backslash is one line. The joined lines stay, empty, so numbers hold.
+ * @param {string} text
+ * @returns {string}
+ */
+function joinContinued(text) {
+  const lines = text.replace(/\r\n/g, "\n").split("\n");
+  let start = -1;
+  for (let i = 0; i < lines.length - 1; i++) {
+    const at = start < 0 ? i : start;
+    if (!/\s\\$/.test(lines[at])) { start = -1; continue; }
+    lines[at] = lines[at].slice(0, -1) + lines[i + 1].trim();
+    lines[i + 1] = "";
+    start = at;
+  }
+  return lines.join("\n");
+}
+
+/**
+ * @param {Array<string>} headings - of one line, outermost first
+ * @param {Map} tools
+ * @returns {?string} the tool whose own section the line is in
+ */
+function sectionTool(headings, tools) {
+  for (let i = headings.length - 1; i >= 0; i--) if (tools.has(headings[i])) return headings[i];
+  return null;
+}
+
+/**
  * The name checks (check A) of one document.
  * @param {{file: string, text: string, products: Array<string>}} doc
  * @param {Object} names - tool-names.json
@@ -195,7 +225,7 @@ function checkNames(doc, names) {
   // A Desktop page may send the reader to an "expl server" command: that one is the server CLI's.
   const server = isCli && doc.products.indexOf("server-cli") < 0 && names.products["server-cli"]
     ? vocabulary(names, ["server-cli"]) : null;
-  const lines = parse(doc.text);
+  const lines = parse(joinContinued(doc.text));
   const rowsByTable = new Map();
   lines.forEach(function (l) {
     if (!l.row) return;
@@ -257,6 +287,13 @@ function checkNames(doc, names) {
       });
     }
 
+    // A tool's own parameter table: its first column lists that tool's arguments.
+    if (line.row && !rowTool && /^(name|argument|parameter|引数|名前|パラメータ)/i.test(line.header[0] || "")) {
+      const own = sectionTool(line.headings, vocab.tools);
+      const name = /^`([a-z][a-z0-9_]*)`$/.exec(line.row[0] || "");
+      if (own && name && !vocab.tools.get(own).args.has(name[1]) && !vocab.tools.has(name[1])) add(line, "unknown-arg", "unknown-arg:" + name[1], own);
+    }
+
     if (isCli) checkCli(line, vocab, server, add);
   });
   return dedupe(findings);
@@ -294,16 +331,27 @@ function checkCli(line, vocab, server, add) {
 
   // One piece per "expl": each command owns only the flags written after it.
   let written = false;
-  code.split(/(?=\bexpl\s)/).forEach(function (piece) {
+  code.split(/(?=\bexpl\s)/).forEach(function (whole_) {
+    // What follows a shell separator is another program's.
+    const piece = whole_.split(/\s(?:&&|\|\||\||;)\s|;\s/)[0];
     const match = /^expl\s+((?:[a-z][a-z-]*)(?:\s+[a-z][a-z-]*)*)/.exec(piece);
     if (!match) return;
     written = true;
     const parts = match[1].split(/\s+/);
     const words = server && parts[0] === "server" ? server : vocab;
     const command = commandOfText(match[1], words.commands);
-    if (!command && parts[0] === "server" && parts.length > 1 &&
-      !Array.from(words.commands.keys()).some(function (k) { return k === "server " + parts[1] || k.indexOf("server " + parts[1] + " ") === 0; })) {
-      add(line, "unknown-command", "unknown-command:" + parts.slice(0, 2).join(" "), parts.slice(0, 2).join(" "));
+    // The server CLI's commands are all listed, so a word after a known noun that is no command is a mistake.
+    if (!command && parts[0] === "server") {
+      let depth = 1;
+      const keys = Array.from(words.commands.keys());
+      while (depth < parts.length && keys.some(function (k) {
+        const prefix = parts.slice(0, depth + 1).join(" ");
+        return k === prefix || k.indexOf(prefix + " ") === 0;
+      })) depth++;
+      if (depth < parts.length) {
+        const unknown = parts.slice(0, depth + 1).join(" ");
+        add(line, "unknown-command", "unknown-command:" + unknown, unknown);
+      }
     }
     // Where a flag is clearly one of expl's (a row or code line with its command, the span holding the
     // command in a sentence), it must exist for that command.
@@ -326,7 +374,7 @@ function checkCli(line, vocab, server, add) {
  * @returns {boolean} whether it is accepted by every command
  */
 function globalFlag(vocab, name) {
-  return vocab.flags.has(name) && !Array.from(vocab.commands.values()).some(function (flags) { return flags.has(name); });
+  return vocab.globalFlags.has(name) || vocab.flags.has(name) && !Array.from(vocab.commands.values()).some(function (flags) { return flags.has(name); });
 }
 
 /**

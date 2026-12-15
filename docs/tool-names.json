@@ -7276,7 +7276,19 @@
     "yes"
    ],
    "gone": [],
-   "goneFlags": []
+   "goneFlags": [],
+   "globalFlags": [
+    "help",
+    "input",
+    "json",
+    "no-wait",
+    "project",
+    "quiet",
+    "timeout",
+    "verbose",
+    "version",
+    "yes"
+   ]
   },
   "server-mcp": {
    "tools": {
@@ -8779,6 +8791,22 @@
    "gone": [],
    "goneFlags": [
     "token"
+   ],
+   "globalFlags": [
+    "help",
+    "input",
+    "json",
+    "no-browser",
+    "no-wait",
+    "output",
+    "project",
+    "quiet",
+    "timeout",
+    "url",
+    "verbose",
+    "version",
+    "with-token",
+    "yes"
    ]
   }
  }
