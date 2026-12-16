@@ -456,6 +456,8 @@
                       "en/viz/contour",
                       "en/viz/singlevalue",
                       "en/viz/wordcloud",
+                      "en/viz/treemap",
+                      "en/viz/sankey",
                       "en/viz/r-custom"
                     ]
                   },
@@ -961,6 +963,8 @@
                       "ja/viz/heatmap",
                       "ja/viz/contour",
                       "ja/viz/wordcloud",
+                      "ja/viz/treemap",
+                      "ja/viz/sankey",
                       "ja/viz/r-custom"
                     ],
                     "root": "ja/viz/types"
