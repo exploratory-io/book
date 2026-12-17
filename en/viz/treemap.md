@@ -14,7 +14,7 @@ This page builds a treemap from sample sales order data. Then it sets the color,
 
 This page uses the following data. It has 712 rows of sales orders and 13 columns: "Region", "Category", "Sub Category (Detail)", "Sales Channel", "Customer ID", "Priority", "Returned", "Order Date", "Sales", "Profit", "Quantity", "Discount (%)", and "Satisfaction [1-5]". One row is one order.
 
-You can download [this data (CSV)](/en/viz/data/treemap_sales.csv) and try it. Import the downloaded CSV file and name the data frame "Sales Orders". At the end of the import, the "Create Data Frame" dialog opens. Enter "Sales Orders" in "Name" ❶ and click "Create".
+You can download [this data (CSV)](https://raw.githubusercontent.com/exploratory-io/book/master/en/viz/data/treemap_sales.csv) and try it. Import the downloaded CSV file and name the data frame "Sales Orders". At the end of the import, the "Create Data Frame" dialog opens. Enter "Sales Orders" in "Name" ❶ and click "Create".
 
 ![In the Create Data Frame dialog, enter Sales Orders in Name](images/treemap-02.png)
 

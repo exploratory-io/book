@@ -19,7 +19,7 @@ This page uses the following data. It has 1,000 rows of visitor behavior and 6 c
 - Outcome: 3 values (Bounced, Signed Up, Purchased)
 - Next Action: 10 values, such as Dormant, Returned, Opened Email, Used Coupon, and Installed App
 
-You can download [this data (CSV)](/en/viz/data/visitor_flow.csv) and try it. Import the downloaded CSV file and name the data frame "Visitor Journeys". At the end of the import, the "Create Data Frame" dialog opens. Enter "Visitor Journeys" in "Name" ❶ and click "Create".
+You can download [this data (CSV)](https://raw.githubusercontent.com/exploratory-io/book/master/en/viz/data/visitor_flow.csv) and try it. Import the downloaded CSV file and name the data frame "Visitor Journeys". At the end of the import, the "Create Data Frame" dialog opens. Enter "Visitor Journeys" in "Name" ❶ and click "Create".
 
 ![In the Create Data Frame dialog, enter Visitor Journeys in Name](images/sankey-02.png)
 
