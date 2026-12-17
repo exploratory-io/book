@@ -1,0 +1,1001 @@
+Visitor ID,Source,Landing Page,Outcome,Next Action,Purchase Amount
+1,Search,Blog,Signed Up,Repurchased,0
+2,Social,Home,Bounced,Returned,0
+3,Social,Home,Purchased,Shared on Social,5700
+4,Email,Home,Bounced,Dormant,0
+5,Search,Blog,Bounced,Opened Email,0
+6,Direct,Campaign,Signed Up,Installed App,0
+7,Email,Home,Bounced,Returned,0
+8,Ads,Campaign,Bounced,Returned,0
+9,Ads,Product Page,Bounced,Contacted Support,0
+10,Search,Campaign,Signed Up,Returned,0
+11,Search,Product Page,Bounced,Returned,0
+12,Search,Home,Signed Up,Used Coupon,0
+13,Ads,Campaign,Bounced,Dormant,0
+14,Social,Product Page,Bounced,Contacted Support,0
+15,Ads,Campaign,Purchased,Shared on Social,4400
+16,Social,Blog,Bounced,Returned,0
+17,Ads,Product Page,Purchased,Posted Review,3700
+18,Email,Home,Signed Up,Shared on Social,0
+19,Social,Home,Bounced,Dormant,0
+20,Ads,Campaign,Signed Up,Repurchased,0
+21,Email,Home,Bounced,Returned,0
+22,Search,Home,Purchased,Repurchased,1700
+23,Ads,Campaign,Purchased,Posted Review,9600
+24,Search,Home,Bounced,Dormant,0
+25,Search,Home,Bounced,Contacted Support,0
+26,Social,Product Page,Bounced,Opened Email,0
+27,Search,Product Page,Signed Up,Returned,0
+28,Social,Blog,Bounced,Dormant,0
+29,Direct,Product Page,Bounced,Contacted Support,0
+30,Search,Home,Bounced,Dormant,0
+31,Social,Blog,Bounced,Dormant,0
+32,Social,Blog,Bounced,Returned,0
+33,Social,Blog,Bounced,Opened Email,0
+34,Search,Product Page,Bounced,Dormant,0
+35,Direct,Blog,Signed Up,Returned,0
+36,Ads,Campaign,Purchased,Repurchased,4900
+37,Ads,Campaign,Bounced,Returned,0
+38,Search,Home,Bounced,Returned,0
+39,Ads,Product Page,Bounced,Dormant,0
+40,Social,Blog,Bounced,Dormant,0
+41,Direct,Home,Purchased,Returned,10800
+42,Ads,Campaign,Bounced,Dormant,0
+43,Ads,Product Page,Purchased,Repurchased,5800
+44,Social,Blog,Bounced,Dormant,0
+45,Social,Product Page,Purchased,Repurchased,4900
+46,Ads,Campaign,Bounced,Dormant,0
+47,Search,Home,Bounced,Opened Email,0
+48,Social,Blog,Bounced,Dormant,0
+49,Ads,Campaign,Bounced,Dormant,0
+50,Ads,Home,Bounced,Shared on Social,0
+51,Social,Blog,Bounced,Returned,0
+52,Direct,Product Page,Purchased,Used Coupon,7600
+53,Social,Blog,Bounced,Opened Email,0
+54,Search,Home,Purchased,Used Coupon,10900
+55,Search,Product Page,Purchased,Returned,18200
+56,Search,Product Page,Bounced,Dormant,0
+57,Search,Home,Signed Up,Contacted Support,0
+58,Social,Blog,Purchased,Repurchased,7200
+59,Ads,Campaign,Bounced,Used Coupon,0
+60,Social,Blog,Purchased,Contacted Support,5100
+61,Email,Product Page,Purchased,Returned,9000
+62,Search,Blog,Bounced,Dormant,0
+63,Social,Blog,Bounced,Dormant,0
+64,Search,Product Page,Bounced,Opened Email,0
+65,Ads,Campaign,Signed Up,Used Coupon,0
+66,Search,Home,Signed Up,Used Coupon,0
+67,Social,Blog,Bounced,Returned,0
+68,Ads,Campaign,Signed Up,Used Coupon,0
+69,Search,Campaign,Bounced,Returned,0
+70,Direct,Campaign,Signed Up,Opened Email,0
+71,Search,Home,Bounced,Returned,0
+72,Direct,Home,Bounced,Returned,0
+73,Search,Product Page,Bounced,Dormant,0
+74,Search,Blog,Signed Up,Returned,0
+75,Social,Home,Purchased,Contacted Support,2900
+76,Direct,Product Page,Bounced,Returned,0
+77,Direct,Product Page,Signed Up,Used Coupon,0
+78,Social,Blog,Bounced,Opened Email,0
+79,Ads,Campaign,Bounced,Shared on Social,0
+80,Email,Blog,Bounced,Returned,0
+81,Social,Product Page,Signed Up,Returned,0
+82,Ads,Campaign,Signed Up,Shared on Social,0
+83,Social,Product Page,Bounced,Returned,0
+84,Search,Blog,Bounced,Unsubscribed,0
+85,Ads,Product Page,Signed Up,Shared on Social,0
+86,Search,Product Page,Bounced,Dormant,0
+87,Ads,Campaign,Purchased,Posted Review,15100
+88,Search,Blog,Bounced,Used Coupon,0
+89,Search,Home,Signed Up,Installed App,0
+90,Search,Home,Signed Up,Opened Email,0
+91,Search,Product Page,Bounced,Dormant,0
+92,Search,Product Page,Bounced,Opened Email,0
+93,Ads,Campaign,Signed Up,Repurchased,0
+94,Direct,Blog,Bounced,Unsubscribed,0
+95,Ads,Product Page,Bounced,Opened Email,0
+96,Ads,Product Page,Bounced,Opened Email,0
+97,Social,Product Page,Bounced,Returned,0
+98,Social,Home,Bounced,Returned,0
+99,Direct,Product Page,Bounced,Unsubscribed,0
+100,Ads,Home,Bounced,Dormant,0
+101,Ads,Product Page,Bounced,Returned,0
+102,Social,Product Page,Bounced,Returned,0
+103,Search,Product Page,Purchased,Repurchased,8700
+104,Email,Home,Signed Up,Opened Email,0
+105,Ads,Campaign,Signed Up,Used Coupon,0
+106,Search,Home,Bounced,Opened Email,0
+107,Search,Product Page,Signed Up,Returned,0
+108,Social,Blog,Bounced,Returned,0
+109,Email,Blog,Signed Up,Repurchased,0
+110,Social,Product Page,Bounced,Dormant,0
+111,Email,Product Page,Signed Up,Returned,0
+112,Ads,Product Page,Purchased,Used Coupon,13000
+113,Social,Home,Purchased,Posted Review,8400
+114,Social,Home,Bounced,Dormant,0
+115,Search,Product Page,Purchased,Opened Email,13900
+116,Search,Home,Bounced,Installed App,0
+117,Ads,Campaign,Bounced,Dormant,0
+118,Search,Blog,Signed Up,Returned,0
+119,Social,Blog,Bounced,Contacted Support,0
+120,Ads,Product Page,Purchased,Shared on Social,8400
+121,Email,Product Page,Bounced,Opened Email,0
+122,Social,Blog,Bounced,Dormant,0
+123,Social,Home,Bounced,Repurchased,0
+124,Search,Home,Bounced,Returned,0
+125,Ads,Product Page,Signed Up,Returned,0
+126,Social,Product Page,Purchased,Contacted Support,15500
+127,Social,Blog,Bounced,Contacted Support,0
+128,Search,Campaign,Signed Up,Opened Email,0
+129,Search,Home,Signed Up,Used Coupon,0
+130,Social,Product Page,Bounced,Dormant,0
+131,Social,Blog,Bounced,Dormant,0
+132,Search,Campaign,Purchased,Posted Review,5900
+133,Search,Campaign,Purchased,Installed App,2900
+134,Ads,Campaign,Bounced,Returned,0
+135,Email,Product Page,Bounced,Dormant,0
+136,Social,Blog,Bounced,Dormant,0
+137,Social,Blog,Bounced,Returned,0
+138,Social,Home,Bounced,Dormant,0
+139,Email,Home,Bounced,Dormant,0
+140,Social,Blog,Bounced,Dormant,0
+141,Ads,Campaign,Bounced,Dormant,0
+142,Ads,Campaign,Bounced,Used Coupon,0
+143,Search,Home,Bounced,Dormant,0
+144,Search,Campaign,Bounced,Dormant,0
+145,Ads,Product Page,Signed Up,Opened Email,0
+146,Social,Blog,Bounced,Returned,0
+147,Search,Product Page,Bounced,Dormant,0
+148,Ads,Campaign,Signed Up,Opened Email,0
+149,Search,Home,Bounced,Dormant,0
+150,Direct,Product Page,Signed Up,Installed App,0
+151,Ads,Product Page,Bounced,Returned,0
+152,Social,Product Page,Bounced,Dormant,0
+153,Search,Campaign,Bounced,Contacted Support,0
+154,Social,Blog,Bounced,Dormant,0
+155,Social,Blog,Bounced,Dormant,0
+156,Search,Product Page,Bounced,Repurchased,0
+157,Social,Product Page,Bounced,Dormant,0
+158,Search,Home,Bounced,Returned,0
+159,Search,Product Page,Bounced,Dormant,0
+160,Search,Home,Bounced,Used Coupon,0
+161,Search,Home,Bounced,Installed App,0
+162,Direct,Home,Bounced,Dormant,0
+163,Social,Blog,Purchased,Repurchased,11500
+164,Ads,Campaign,Bounced,Dormant,0
+165,Direct,Home,Bounced,Returned,0
+166,Social,Product Page,Bounced,Shared on Social,0
+167,Search,Home,Signed Up,Installed App,0
+168,Search,Product Page,Bounced,Returned,0
+169,Ads,Product Page,Bounced,Unsubscribed,0
+170,Search,Blog,Bounced,Dormant,0
+171,Ads,Product Page,Purchased,Repurchased,10600
+172,Direct,Home,Purchased,Returned,17600
+173,Direct,Home,Bounced,Dormant,0
+174,Social,Product Page,Purchased,Used Coupon,8500
+175,Social,Blog,Bounced,Opened Email,0
+176,Direct,Blog,Bounced,Shared on Social,0
+177,Ads,Product Page,Bounced,Dormant,0
+178,Ads,Product Page,Bounced,Dormant,0
+179,Ads,Campaign,Signed Up,Returned,0
+180,Email,Product Page,Bounced,Dormant,0
+181,Search,Home,Signed Up,Returned,0
+182,Search,Blog,Bounced,Repurchased,0
+183,Direct,Home,Bounced,Dormant,0
+184,Social,Blog,Bounced,Dormant,0
+185,Direct,Product Page,Purchased,Contacted Support,19100
+186,Search,Product Page,Purchased,Repurchased,11000
+187,Ads,Campaign,Signed Up,Opened Email,0
+188,Ads,Product Page,Bounced,Opened Email,0
+189,Email,Home,Bounced,Unsubscribed,0
+190,Social,Blog,Purchased,Unsubscribed,8100
+191,Ads,Product Page,Signed Up,Opened Email,0
+192,Social,Home,Bounced,Returned,0
+193,Search,Campaign,Bounced,Used Coupon,0
+194,Email,Blog,Signed Up,Repurchased,0
+195,Search,Home,Purchased,Shared on Social,18400
+196,Social,Blog,Bounced,Opened Email,0
+197,Search,Home,Bounced,Opened Email,0
+198,Direct,Product Page,Bounced,Dormant,0
+199,Search,Product Page,Purchased,Shared on Social,10400
+200,Ads,Campaign,Bounced,Used Coupon,0
+201,Search,Product Page,Purchased,Returned,16700
+202,Search,Campaign,Purchased,Opened Email,16900
+203,Social,Blog,Bounced,Dormant,0
+204,Search,Campaign,Bounced,Dormant,0
+205,Search,Home,Bounced,Returned,0
+206,Social,Blog,Signed Up,Opened Email,0
+207,Social,Blog,Bounced,Unsubscribed,0
+208,Search,Home,Bounced,Dormant,0
+209,Search,Product Page,Bounced,Dormant,0
+210,Ads,Product Page,Bounced,Opened Email,0
+211,Email,Blog,Bounced,Returned,0
+212,Search,Home,Bounced,Opened Email,0
+213,Ads,Campaign,Bounced,Dormant,0
+214,Email,Home,Bounced,Dormant,0
+215,Direct,Blog,Bounced,Returned,0
+216,Search,Product Page,Bounced,Installed App,0
+217,Ads,Home,Signed Up,Opened Email,0
+218,Email,Home,Bounced,Returned,0
+219,Email,Product Page,Purchased,Dormant,5600
+220,Search,Product Page,Purchased,Contacted Support,14900
+221,Search,Blog,Bounced,Dormant,0
+222,Search,Blog,Signed Up,Installed App,0
+223,Search,Home,Bounced,Dormant,0
+224,Social,Blog,Bounced,Opened Email,0
+225,Email,Product Page,Bounced,Unsubscribed,0
+226,Social,Blog,Signed Up,Returned,0
+227,Search,Home,Bounced,Dormant,0
+228,Search,Product Page,Purchased,Shared on Social,11200
+229,Social,Blog,Signed Up,Returned,0
+230,Direct,Campaign,Bounced,Returned,0
+231,Search,Campaign,Signed Up,Dormant,0
+232,Search,Home,Bounced,Dormant,0
+233,Social,Blog,Bounced,Returned,0
+234,Ads,Campaign,Purchased,Used Coupon,16200
+235,Social,Blog,Bounced,Dormant,0
+236,Ads,Product Page,Bounced,Unsubscribed,0
+237,Ads,Campaign,Signed Up,Posted Review,0
+238,Social,Blog,Bounced,Dormant,0
+239,Social,Blog,Bounced,Returned,0
+240,Social,Home,Bounced,Dormant,0
+241,Search,Product Page,Purchased,Returned,14200
+242,Social,Blog,Signed Up,Returned,0
+243,Email,Product Page,Signed Up,Repurchased,0
+244,Search,Home,Bounced,Returned,0
+245,Social,Blog,Bounced,Dormant,0
+246,Search,Product Page,Bounced,Dormant,0
+247,Social,Blog,Bounced,Installed App,0
+248,Search,Product Page,Bounced,Dormant,0
+249,Social,Home,Bounced,Dormant,0
+250,Email,Blog,Bounced,Opened Email,0
+251,Ads,Campaign,Bounced,Dormant,0
+252,Email,Home,Bounced,Used Coupon,0
+253,Social,Blog,Bounced,Dormant,0
+254,Ads,Home,Bounced,Dormant,0
+255,Social,Blog,Bounced,Dormant,0
+256,Search,Product Page,Bounced,Dormant,0
+257,Search,Home,Purchased,Posted Review,6600
+258,Social,Blog,Bounced,Returned,0
+259,Social,Blog,Bounced,Dormant,0
+260,Email,Home,Bounced,Unsubscribed,0
+261,Social,Home,Bounced,Dormant,0
+262,Search,Home,Bounced,Returned,0
+263,Search,Home,Purchased,Installed App,6400
+264,Ads,Product Page,Bounced,Dormant,0
+265,Ads,Campaign,Purchased,Contacted Support,15900
+266,Search,Home,Purchased,Posted Review,12800
+267,Search,Home,Bounced,Dormant,0
+268,Ads,Home,Purchased,Repurchased,16300
+269,Ads,Campaign,Bounced,Dormant,0
+270,Search,Campaign,Bounced,Dormant,0
+271,Search,Product Page,Bounced,Dormant,0
+272,Search,Home,Purchased,Repurchased,9000
+273,Social,Blog,Signed Up,Opened Email,0
+274,Search,Product Page,Bounced,Returned,0
+275,Search,Product Page,Signed Up,Returned,0
+276,Search,Blog,Bounced,Returned,0
+277,Search,Product Page,Purchased,Shared on Social,6300
+278,Search,Home,Bounced,Dormant,0
+279,Social,Blog,Signed Up,Used Coupon,0
+280,Ads,Home,Purchased,Used Coupon,12400
+281,Search,Blog,Bounced,Dormant,0
+282,Social,Home,Bounced,Dormant,0
+283,Direct,Product Page,Purchased,Returned,19100
+284,Social,Blog,Bounced,Returned,0
+285,Search,Product Page,Bounced,Dormant,0
+286,Search,Product Page,Bounced,Dormant,0
+287,Search,Blog,Bounced,Returned,0
+288,Search,Product Page,Purchased,Shared on Social,7300
+289,Search,Blog,Bounced,Dormant,0
+290,Search,Campaign,Bounced,Returned,0
+291,Search,Home,Signed Up,Opened Email,0
+292,Search,Blog,Bounced,Dormant,0
+293,Email,Product Page,Bounced,Returned,0
+294,Search,Home,Purchased,Used Coupon,15200
+295,Social,Blog,Bounced,Dormant,0
+296,Ads,Campaign,Signed Up,Posted Review,0
+297,Search,Campaign,Purchased,Used Coupon,16100
+298,Search,Blog,Bounced,Returned,0
+299,Search,Product Page,Bounced,Unsubscribed,0
+300,Email,Blog,Bounced,Returned,0
+301,Ads,Campaign,Signed Up,Used Coupon,0
+302,Search,Product Page,Purchased,Used Coupon,10800
+303,Social,Blog,Bounced,Returned,0
+304,Social,Product Page,Bounced,Dormant,0
+305,Social,Product Page,Bounced,Dormant,0
+306,Email,Campaign,Bounced,Returned,0
+307,Search,Home,Bounced,Returned,0
+308,Direct,Product Page,Bounced,Dormant,0
+309,Search,Product Page,Bounced,Dormant,0
+310,Social,Product Page,Signed Up,Unsubscribed,0
+311,Search,Product Page,Signed Up,Opened Email,0
+312,Search,Campaign,Bounced,Returned,0
+313,Direct,Home,Bounced,Dormant,0
+314,Ads,Product Page,Purchased,Posted Review,3800
+315,Search,Home,Signed Up,Opened Email,0
+316,Social,Blog,Signed Up,Opened Email,0
+317,Search,Home,Bounced,Unsubscribed,0
+318,Social,Blog,Bounced,Dormant,0
+319,Email,Product Page,Purchased,Installed App,2000
+320,Ads,Campaign,Bounced,Returned,0
+321,Ads,Product Page,Signed Up,Used Coupon,0
+322,Search,Blog,Bounced,Returned,0
+323,Social,Home,Bounced,Dormant,0
+324,Email,Campaign,Signed Up,Installed App,0
+325,Direct,Home,Bounced,Dormant,0
+326,Email,Home,Signed Up,Opened Email,0
+327,Direct,Product Page,Bounced,Dormant,0
+328,Ads,Campaign,Bounced,Dormant,0
+329,Search,Home,Bounced,Dormant,0
+330,Ads,Product Page,Bounced,Contacted Support,0
+331,Email,Home,Purchased,Posted Review,6100
+332,Search,Product Page,Bounced,Shared on Social,0
+333,Social,Product Page,Bounced,Dormant,0
+334,Direct,Home,Bounced,Dormant,0
+335,Search,Home,Bounced,Shared on Social,0
+336,Social,Product Page,Purchased,Installed App,9400
+337,Social,Blog,Bounced,Dormant,0
+338,Search,Product Page,Signed Up,Installed App,0
+339,Social,Blog,Bounced,Unsubscribed,0
+340,Email,Home,Bounced,Dormant,0
+341,Email,Home,Bounced,Dormant,0
+342,Search,Home,Bounced,Shared on Social,0
+343,Social,Blog,Bounced,Returned,0
+344,Social,Home,Signed Up,Used Coupon,0
+345,Ads,Campaign,Signed Up,Opened Email,0
+346,Search,Home,Bounced,Unsubscribed,0
+347,Social,Home,Bounced,Dormant,0
+348,Search,Campaign,Signed Up,Used Coupon,0
+349,Social,Home,Purchased,Posted Review,6400
+350,Ads,Product Page,Bounced,Dormant,0
+351,Social,Home,Bounced,Contacted Support,0
+352,Search,Blog,Bounced,Returned,0
+353,Ads,Campaign,Purchased,Installed App,14800
+354,Social,Home,Purchased,Returned,16100
+355,Email,Blog,Bounced,Dormant,0
+356,Search,Home,Bounced,Dormant,0
+357,Direct,Blog,Bounced,Returned,0
+358,Search,Blog,Bounced,Dormant,0
+359,Direct,Blog,Bounced,Dormant,0
+360,Social,Blog,Bounced,Returned,0
+361,Search,Product Page,Signed Up,Returned,0
+362,Search,Blog,Bounced,Dormant,0
+363,Direct,Blog,Bounced,Unsubscribed,0
+364,Search,Product Page,Bounced,Dormant,0
+365,Social,Blog,Signed Up,Dormant,0
+366,Direct,Product Page,Purchased,Contacted Support,16700
+367,Search,Blog,Signed Up,Repurchased,0
+368,Ads,Campaign,Bounced,Dormant,0
+369,Ads,Campaign,Bounced,Unsubscribed,0
+370,Social,Product Page,Bounced,Opened Email,0
+371,Social,Home,Bounced,Dormant,0
+372,Social,Product Page,Purchased,Posted Review,15200
+373,Email,Home,Purchased,Dormant,18700
+374,Search,Home,Purchased,Posted Review,17200
+375,Search,Home,Bounced,Dormant,0
+376,Social,Product Page,Bounced,Returned,0
+377,Search,Blog,Signed Up,Repurchased,0
+378,Direct,Product Page,Signed Up,Used Coupon,0
+379,Search,Product Page,Signed Up,Repurchased,0
+380,Social,Blog,Bounced,Dormant,0
+381,Social,Home,Bounced,Unsubscribed,0
+382,Social,Product Page,Bounced,Dormant,0
+383,Ads,Campaign,Bounced,Dormant,0
+384,Email,Home,Purchased,Posted Review,12100
+385,Search,Home,Bounced,Returned,0
+386,Search,Blog,Bounced,Dormant,0
+387,Ads,Campaign,Purchased,Used Coupon,16700
+388,Direct,Product Page,Signed Up,Opened Email,0
+389,Search,Product Page,Bounced,Opened Email,0
+390,Email,Home,Bounced,Dormant,0
+391,Search,Home,Bounced,Dormant,0
+392,Search,Blog,Bounced,Installed App,0
+393,Email,Home,Bounced,Dormant,0
+394,Social,Blog,Bounced,Dormant,0
+395,Search,Home,Bounced,Returned,0
+396,Search,Product Page,Bounced,Dormant,0
+397,Ads,Product Page,Bounced,Dormant,0
+398,Search,Product Page,Bounced,Returned,0
+399,Social,Blog,Bounced,Dormant,0
+400,Search,Blog,Bounced,Returned,0
+401,Ads,Campaign,Bounced,Dormant,0
+402,Search,Home,Bounced,Dormant,0
+403,Email,Home,Bounced,Opened Email,0
+404,Direct,Product Page,Bounced,Returned,0
+405,Email,Home,Signed Up,Used Coupon,0
+406,Ads,Product Page,Bounced,Dormant,0
+407,Social,Blog,Purchased,Repurchased,9000
+408,Ads,Campaign,Bounced,Dormant,0
+409,Search,Home,Bounced,Returned,0
+410,Email,Campaign,Signed Up,Opened Email,0
+411,Email,Home,Bounced,Dormant,0
+412,Social,Home,Bounced,Dormant,0
+413,Ads,Campaign,Signed Up,Returned,0
+414,Ads,Campaign,Bounced,Returned,0
+415,Ads,Campaign,Signed Up,Returned,0
+416,Social,Blog,Bounced,Returned,0
+417,Social,Product Page,Purchased,Installed App,7200
+418,Search,Product Page,Signed Up,Opened Email,0
+419,Ads,Home,Bounced,Dormant,0
+420,Direct,Home,Signed Up,Installed App,0
+421,Social,Blog,Signed Up,Shared on Social,0
+422,Social,Product Page,Purchased,Repurchased,8400
+423,Ads,Home,Bounced,Returned,0
+424,Search,Product Page,Purchased,Repurchased,13900
+425,Search,Blog,Bounced,Returned,0
+426,Social,Product Page,Signed Up,Opened Email,0
+427,Search,Campaign,Signed Up,Returned,0
+428,Email,Product Page,Bounced,Dormant,0
+429,Direct,Home,Bounced,Opened Email,0
+430,Direct,Product Page,Signed Up,Installed App,0
+431,Email,Home,Purchased,Contacted Support,11400
+432,Search,Campaign,Bounced,Unsubscribed,0
+433,Social,Home,Purchased,Posted Review,7100
+434,Social,Blog,Bounced,Returned,0
+435,Search,Campaign,Purchased,Installed App,19400
+436,Direct,Home,Signed Up,Used Coupon,0
+437,Ads,Campaign,Bounced,Opened Email,0
+438,Search,Home,Bounced,Dormant,0
+439,Social,Product Page,Bounced,Contacted Support,0
+440,Email,Home,Bounced,Dormant,0
+441,Search,Home,Bounced,Dormant,0
+442,Search,Campaign,Signed Up,Used Coupon,0
+443,Social,Home,Bounced,Dormant,0
+444,Ads,Product Page,Bounced,Dormant,0
+445,Search,Campaign,Signed Up,Posted Review,0
+446,Social,Home,Bounced,Dormant,0
+447,Social,Blog,Bounced,Dormant,0
+448,Email,Campaign,Signed Up,Opened Email,0
+449,Search,Home,Bounced,Dormant,0
+450,Search,Product Page,Bounced,Returned,0
+451,Email,Home,Bounced,Returned,0
+452,Social,Product Page,Bounced,Opened Email,0
+453,Social,Blog,Bounced,Dormant,0
+454,Search,Campaign,Bounced,Returned,0
+455,Search,Blog,Bounced,Returned,0
+456,Ads,Campaign,Bounced,Installed App,0
+457,Social,Home,Bounced,Opened Email,0
+458,Email,Product Page,Purchased,Used Coupon,6000
+459,Ads,Campaign,Bounced,Opened Email,0
+460,Search,Home,Bounced,Dormant,0
+461,Search,Campaign,Bounced,Returned,0
+462,Social,Blog,Bounced,Dormant,0
+463,Search,Home,Bounced,Dormant,0
+464,Social,Blog,Signed Up,Installed App,0
+465,Search,Home,Purchased,Returned,18400
+466,Email,Product Page,Bounced,Returned,0
+467,Ads,Campaign,Bounced,Dormant,0
+468,Search,Product Page,Purchased,Shared on Social,7600
+469,Social,Blog,Bounced,Returned,0
+470,Ads,Campaign,Bounced,Used Coupon,0
+471,Social,Home,Bounced,Dormant,0
+472,Email,Product Page,Bounced,Unsubscribed,0
+473,Ads,Product Page,Bounced,Dormant,0
+474,Social,Blog,Bounced,Unsubscribed,0
+475,Search,Home,Bounced,Dormant,0
+476,Search,Home,Bounced,Dormant,0
+477,Direct,Product Page,Purchased,Installed App,9300
+478,Social,Blog,Signed Up,Opened Email,0
+479,Social,Blog,Bounced,Returned,0
+480,Ads,Product Page,Signed Up,Opened Email,0
+481,Ads,Campaign,Signed Up,Used Coupon,0
+482,Search,Home,Bounced,Returned,0
+483,Direct,Blog,Bounced,Returned,0
+484,Email,Blog,Signed Up,Opened Email,0
+485,Social,Blog,Bounced,Dormant,0
+486,Social,Product Page,Bounced,Used Coupon,0
+487,Search,Blog,Bounced,Dormant,0
+488,Search,Campaign,Signed Up,Opened Email,0
+489,Direct,Product Page,Bounced,Dormant,0
+490,Search,Product Page,Bounced,Installed App,0
+491,Search,Product Page,Bounced,Dormant,0
+492,Email,Home,Bounced,Dormant,0
+493,Search,Home,Bounced,Dormant,0
+494,Search,Blog,Signed Up,Repurchased,0
+495,Social,Blog,Bounced,Returned,0
+496,Social,Home,Bounced,Returned,0
+497,Social,Blog,Bounced,Returned,0
+498,Social,Home,Bounced,Unsubscribed,0
+499,Direct,Home,Bounced,Returned,0
+500,Search,Product Page,Bounced,Dormant,0
+501,Social,Product Page,Bounced,Dormant,0
+502,Ads,Product Page,Purchased,Used Coupon,18800
+503,Ads,Campaign,Signed Up,Returned,0
+504,Ads,Campaign,Signed Up,Contacted Support,0
+505,Social,Home,Bounced,Opened Email,0
+506,Email,Blog,Bounced,Dormant,0
+507,Social,Home,Bounced,Returned,0
+508,Direct,Product Page,Signed Up,Posted Review,0
+509,Ads,Campaign,Purchased,Repurchased,12000
+510,Social,Blog,Purchased,Used Coupon,14700
+511,Direct,Blog,Bounced,Dormant,0
+512,Social,Product Page,Bounced,Dormant,0
+513,Search,Home,Bounced,Dormant,0
+514,Ads,Product Page,Bounced,Dormant,0
+515,Ads,Product Page,Bounced,Dormant,0
+516,Search,Home,Purchased,Used Coupon,5900
+517,Ads,Product Page,Bounced,Installed App,0
+518,Social,Home,Purchased,Posted Review,15800
+519,Search,Blog,Bounced,Dormant,0
+520,Ads,Campaign,Signed Up,Dormant,0
+521,Direct,Product Page,Bounced,Dormant,0
+522,Ads,Product Page,Bounced,Dormant,0
+523,Search,Blog,Signed Up,Used Coupon,0
+524,Search,Blog,Bounced,Dormant,0
+525,Social,Blog,Bounced,Dormant,0
+526,Email,Home,Purchased,Returned,14100
+527,Direct,Product Page,Bounced,Unsubscribed,0
+528,Ads,Product Page,Signed Up,Installed App,0
+529,Email,Blog,Bounced,Returned,0
+530,Email,Product Page,Bounced,Dormant,0
+531,Ads,Home,Bounced,Installed App,0
+532,Search,Campaign,Bounced,Returned,0
+533,Search,Blog,Bounced,Dormant,0
+534,Search,Product Page,Bounced,Dormant,0
+535,Search,Product Page,Bounced,Dormant,0
+536,Search,Home,Bounced,Opened Email,0
+537,Social,Blog,Bounced,Returned,0
+538,Search,Blog,Bounced,Unsubscribed,0
+539,Search,Product Page,Bounced,Dormant,0
+540,Ads,Campaign,Signed Up,Shared on Social,0
+541,Social,Home,Purchased,Posted Review,1100
+542,Email,Home,Bounced,Opened Email,0
+543,Ads,Campaign,Signed Up,Shared on Social,0
+544,Search,Product Page,Purchased,Repurchased,16300
+545,Search,Home,Signed Up,Returned,0
+546,Search,Blog,Signed Up,Repurchased,0
+547,Email,Blog,Purchased,Repurchased,7900
+548,Social,Blog,Bounced,Returned,0
+549,Social,Home,Bounced,Dormant,0
+550,Ads,Product Page,Purchased,Shared on Social,2600
+551,Direct,Home,Bounced,Dormant,0
+552,Social,Blog,Bounced,Opened Email,0
+553,Search,Product Page,Purchased,Installed App,12300
+554,Email,Home,Bounced,Dormant,0
+555,Ads,Campaign,Signed Up,Opened Email,0
+556,Social,Product Page,Purchased,Used Coupon,7600
+557,Search,Home,Bounced,Dormant,0
+558,Search,Blog,Bounced,Dormant,0
+559,Direct,Home,Bounced,Opened Email,0
+560,Direct,Blog,Bounced,Dormant,0
+561,Ads,Campaign,Bounced,Returned,0
+562,Search,Product Page,Bounced,Dormant,0
+563,Search,Home,Bounced,Dormant,0
+564,Ads,Campaign,Signed Up,Used Coupon,0
+565,Email,Home,Bounced,Dormant,0
+566,Ads,Product Page,Bounced,Dormant,0
+567,Search,Product Page,Bounced,Dormant,0
+568,Ads,Product Page,Bounced,Contacted Support,0
+569,Search,Home,Bounced,Dormant,0
+570,Email,Home,Bounced,Returned,0
+571,Search,Product Page,Purchased,Posted Review,13700
+572,Social,Blog,Bounced,Opened Email,0
+573,Search,Home,Bounced,Dormant,0
+574,Search,Home,Bounced,Returned,0
+575,Direct,Product Page,Bounced,Opened Email,0
+576,Social,Home,Bounced,Returned,0
+577,Ads,Product Page,Bounced,Opened Email,0
+578,Social,Home,Signed Up,Opened Email,0
+579,Direct,Home,Bounced,Dormant,0
+580,Ads,Product Page,Signed Up,Returned,0
+581,Search,Home,Bounced,Dormant,0
+582,Email,Product Page,Bounced,Unsubscribed,0
+583,Ads,Home,Purchased,Returned,8200
+584,Search,Home,Bounced,Unsubscribed,0
+585,Social,Product Page,Purchased,Repurchased,19500
+586,Social,Product Page,Bounced,Dormant,0
+587,Search,Campaign,Bounced,Dormant,0
+588,Social,Product Page,Bounced,Dormant,0
+589,Email,Home,Bounced,Returned,0
+590,Ads,Campaign,Bounced,Returned,0
+591,Social,Blog,Bounced,Returned,0
+592,Search,Campaign,Purchased,Used Coupon,6600
+593,Ads,Campaign,Bounced,Dormant,0
+594,Ads,Campaign,Bounced,Dormant,0
+595,Direct,Campaign,Purchased,Repurchased,18100
+596,Ads,Campaign,Signed Up,Opened Email,0
+597,Social,Blog,Bounced,Dormant,0
+598,Social,Blog,Bounced,Opened Email,0
+599,Social,Product Page,Bounced,Returned,0
+600,Social,Product Page,Bounced,Dormant,0
+601,Direct,Blog,Bounced,Dormant,0
+602,Email,Product Page,Bounced,Returned,0
+603,Search,Product Page,Bounced,Opened Email,0
+604,Ads,Home,Bounced,Used Coupon,0
+605,Email,Product Page,Signed Up,Opened Email,0
+606,Email,Blog,Bounced,Returned,0
+607,Social,Blog,Signed Up,Installed App,0
+608,Social,Product Page,Bounced,Dormant,0
+609,Email,Home,Bounced,Contacted Support,0
+610,Search,Home,Purchased,Posted Review,18200
+611,Email,Campaign,Bounced,Dormant,0
+612,Search,Home,Bounced,Used Coupon,0
+613,Social,Blog,Bounced,Returned,0
+614,Social,Blog,Bounced,Returned,0
+615,Ads,Product Page,Bounced,Dormant,0
+616,Social,Blog,Bounced,Dormant,0
+617,Search,Home,Bounced,Returned,0
+618,Search,Home,Purchased,Shared on Social,6100
+619,Ads,Campaign,Bounced,Opened Email,0
+620,Search,Home,Signed Up,Used Coupon,0
+621,Direct,Product Page,Bounced,Dormant,0
+622,Search,Campaign,Purchased,Used Coupon,2900
+623,Social,Home,Bounced,Contacted Support,0
+624,Search,Home,Bounced,Returned,0
+625,Search,Product Page,Bounced,Dormant,0
+626,Ads,Product Page,Bounced,Dormant,0
+627,Search,Blog,Bounced,Unsubscribed,0
+628,Ads,Home,Bounced,Dormant,0
+629,Social,Blog,Bounced,Dormant,0
+630,Email,Home,Bounced,Dormant,0
+631,Direct,Campaign,Bounced,Returned,0
+632,Social,Home,Bounced,Dormant,0
+633,Search,Product Page,Purchased,Repurchased,2900
+634,Direct,Product Page,Purchased,Repurchased,14300
+635,Social,Home,Bounced,Opened Email,0
+636,Search,Campaign,Signed Up,Returned,0
+637,Search,Product Page,Purchased,Posted Review,10500
+638,Search,Product Page,Bounced,Returned,0
+639,Ads,Product Page,Bounced,Dormant,0
+640,Ads,Campaign,Bounced,Returned,0
+641,Email,Product Page,Purchased,Opened Email,13400
+642,Search,Home,Bounced,Installed App,0
+643,Email,Blog,Signed Up,Installed App,0
+644,Search,Home,Bounced,Returned,0
+645,Ads,Product Page,Purchased,Posted Review,15900
+646,Search,Product Page,Bounced,Dormant,0
+647,Search,Blog,Signed Up,Installed App,0
+648,Direct,Product Page,Bounced,Dormant,0
+649,Ads,Campaign,Bounced,Dormant,0
+650,Email,Home,Bounced,Dormant,0
+651,Ads,Campaign,Purchased,Installed App,14200
+652,Direct,Blog,Signed Up,Opened Email,0
+653,Social,Home,Bounced,Dormant,0
+654,Social,Blog,Bounced,Dormant,0
+655,Social,Blog,Bounced,Installed App,0
+656,Search,Home,Bounced,Returned,0
+657,Search,Product Page,Bounced,Dormant,0
+658,Social,Blog,Bounced,Dormant,0
+659,Ads,Campaign,Purchased,Contacted Support,2100
+660,Direct,Campaign,Signed Up,Shared on Social,0
+661,Social,Blog,Bounced,Returned,0
+662,Ads,Campaign,Bounced,Dormant,0
+663,Search,Home,Bounced,Dormant,0
+664,Ads,Campaign,Bounced,Installed App,0
+665,Social,Blog,Bounced,Dormant,0
+666,Social,Home,Signed Up,Opened Email,0
+667,Email,Campaign,Bounced,Contacted Support,0
+668,Search,Product Page,Purchased,Shared on Social,4500
+669,Social,Blog,Bounced,Dormant,0
+670,Ads,Campaign,Purchased,Used Coupon,3900
+671,Ads,Product Page,Purchased,Repurchased,14400
+672,Social,Home,Bounced,Returned,0
+673,Direct,Campaign,Bounced,Returned,0
+674,Social,Product Page,Purchased,Posted Review,8300
+675,Social,Product Page,Bounced,Dormant,0
+676,Social,Blog,Bounced,Dormant,0
+677,Social,Blog,Signed Up,Opened Email,0
+678,Search,Home,Bounced,Unsubscribed,0
+679,Search,Home,Signed Up,Opened Email,0
+680,Search,Home,Bounced,Returned,0
+681,Ads,Home,Bounced,Dormant,0
+682,Ads,Product Page,Bounced,Dormant,0
+683,Search,Home,Bounced,Dormant,0
+684,Social,Blog,Signed Up,Installed App,0
+685,Social,Blog,Bounced,Dormant,0
+686,Social,Product Page,Bounced,Opened Email,0
+687,Social,Home,Bounced,Dormant,0
+688,Social,Blog,Signed Up,Opened Email,0
+689,Search,Blog,Bounced,Dormant,0
+690,Email,Blog,Bounced,Returned,0
+691,Search,Blog,Bounced,Opened Email,0
+692,Social,Product Page,Bounced,Returned,0
+693,Direct,Product Page,Bounced,Dormant,0
+694,Social,Blog,Bounced,Dormant,0
+695,Social,Blog,Bounced,Dormant,0
+696,Social,Home,Signed Up,Used Coupon,0
+697,Ads,Campaign,Bounced,Dormant,0
+698,Search,Home,Bounced,Repurchased,0
+699,Email,Product Page,Bounced,Returned,0
+700,Social,Home,Bounced,Opened Email,0
+701,Email,Home,Bounced,Dormant,0
+702,Email,Product Page,Purchased,Used Coupon,13900
+703,Ads,Product Page,Bounced,Returned,0
+704,Ads,Campaign,Bounced,Unsubscribed,0
+705,Ads,Campaign,Signed Up,Used Coupon,0
+706,Search,Product Page,Bounced,Returned,0
+707,Social,Product Page,Bounced,Dormant,0
+708,Social,Home,Signed Up,Posted Review,0
+709,Email,Home,Bounced,Dormant,0
+710,Ads,Campaign,Purchased,Repurchased,4300
+711,Ads,Campaign,Bounced,Opened Email,0
+712,Social,Blog,Bounced,Dormant,0
+713,Search,Home,Bounced,Opened Email,0
+714,Ads,Campaign,Signed Up,Opened Email,0
+715,Social,Blog,Bounced,Used Coupon,0
+716,Social,Product Page,Signed Up,Used Coupon,0
+717,Search,Home,Signed Up,Shared on Social,0
+718,Search,Home,Bounced,Unsubscribed,0
+719,Social,Blog,Bounced,Dormant,0
+720,Ads,Campaign,Bounced,Dormant,0
+721,Search,Product Page,Purchased,Returned,8700
+722,Ads,Campaign,Bounced,Returned,0
+723,Email,Home,Bounced,Dormant,0
+724,Ads,Home,Bounced,Dormant,0
+725,Search,Blog,Bounced,Returned,0
+726,Direct,Home,Bounced,Dormant,0
+727,Search,Home,Bounced,Returned,0
+728,Social,Product Page,Bounced,Unsubscribed,0
+729,Social,Home,Signed Up,Unsubscribed,0
+730,Search,Home,Bounced,Returned,0
+731,Ads,Home,Bounced,Opened Email,0
+732,Social,Product Page,Purchased,Used Coupon,14000
+733,Ads,Campaign,Purchased,Opened Email,13600
+734,Search,Campaign,Bounced,Returned,0
+735,Ads,Campaign,Bounced,Returned,0
+736,Search,Blog,Bounced,Dormant,0
+737,Search,Home,Bounced,Used Coupon,0
+738,Direct,Home,Bounced,Opened Email,0
+739,Search,Product Page,Bounced,Dormant,0
+740,Search,Home,Bounced,Returned,0
+741,Search,Home,Bounced,Returned,0
+742,Social,Home,Bounced,Dormant,0
+743,Ads,Product Page,Purchased,Posted Review,17700
+744,Search,Home,Signed Up,Installed App,0
+745,Search,Home,Bounced,Dormant,0
+746,Social,Blog,Bounced,Dormant,0
+747,Social,Product Page,Bounced,Dormant,0
+748,Direct,Home,Bounced,Dormant,0
+749,Search,Product Page,Bounced,Opened Email,0
+750,Ads,Campaign,Signed Up,Installed App,0
+751,Social,Product Page,Bounced,Opened Email,0
+752,Email,Product Page,Bounced,Dormant,0
+753,Social,Home,Bounced,Returned,0
+754,Search,Product Page,Bounced,Dormant,0
+755,Social,Blog,Signed Up,Installed App,0
+756,Search,Product Page,Bounced,Dormant,0
+757,Social,Home,Bounced,Unsubscribed,0
+758,Search,Blog,Bounced,Dormant,0
+759,Email,Campaign,Bounced,Dormant,0
+760,Social,Blog,Bounced,Dormant,0
+761,Ads,Campaign,Bounced,Dormant,0
+762,Search,Campaign,Bounced,Dormant,0
+763,Direct,Home,Purchased,Used Coupon,19400
+764,Search,Blog,Bounced,Returned,0
+765,Search,Campaign,Signed Up,Installed App,0
+766,Search,Blog,Bounced,Dormant,0
+767,Social,Blog,Bounced,Returned,0
+768,Ads,Product Page,Bounced,Dormant,0
+769,Direct,Product Page,Purchased,Dormant,4300
+770,Ads,Campaign,Bounced,Dormant,0
+771,Social,Blog,Bounced,Installed App,0
+772,Direct,Product Page,Bounced,Dormant,0
+773,Search,Home,Bounced,Dormant,0
+774,Email,Home,Bounced,Dormant,0
+775,Ads,Home,Bounced,Returned,0
+776,Social,Blog,Bounced,Returned,0
+777,Search,Blog,Signed Up,Dormant,0
+778,Ads,Campaign,Bounced,Unsubscribed,0
+779,Search,Product Page,Bounced,Returned,0
+780,Email,Home,Bounced,Dormant,0
+781,Email,Home,Bounced,Shared on Social,0
+782,Ads,Campaign,Bounced,Returned,0
+783,Ads,Campaign,Bounced,Dormant,0
+784,Social,Product Page,Purchased,Repurchased,9700
+785,Direct,Home,Bounced,Returned,0
+786,Search,Product Page,Bounced,Dormant,0
+787,Ads,Campaign,Purchased,Shared on Social,17600
+788,Search,Home,Purchased,Repurchased,6700
+789,Social,Blog,Bounced,Opened Email,0
+790,Search,Campaign,Bounced,Dormant,0
+791,Search,Product Page,Bounced,Dormant,0
+792,Search,Product Page,Purchased,Opened Email,1300
+793,Email,Product Page,Bounced,Unsubscribed,0
+794,Search,Home,Bounced,Dormant,0
+795,Social,Product Page,Bounced,Returned,0
+796,Ads,Campaign,Bounced,Installed App,0
+797,Search,Home,Signed Up,Installed App,0
+798,Social,Home,Bounced,Returned,0
+799,Direct,Blog,Bounced,Returned,0
+800,Search,Campaign,Bounced,Dormant,0
+801,Direct,Home,Bounced,Unsubscribed,0
+802,Search,Product Page,Signed Up,Opened Email,0
+803,Email,Product Page,Bounced,Dormant,0
+804,Ads,Campaign,Purchased,Shared on Social,11900
+805,Search,Blog,Bounced,Dormant,0
+806,Ads,Campaign,Bounced,Dormant,0
+807,Search,Product Page,Bounced,Dormant,0
+808,Email,Campaign,Bounced,Dormant,0
+809,Search,Product Page,Bounced,Dormant,0
+810,Search,Home,Purchased,Opened Email,1600
+811,Social,Blog,Bounced,Dormant,0
+812,Social,Blog,Signed Up,Contacted Support,0
+813,Social,Product Page,Bounced,Dormant,0
+814,Email,Home,Bounced,Returned,0
+815,Social,Blog,Bounced,Dormant,0
+816,Social,Blog,Bounced,Dormant,0
+817,Email,Home,Bounced,Dormant,0
+818,Email,Home,Bounced,Dormant,0
+819,Search,Product Page,Bounced,Dormant,0
+820,Ads,Product Page,Bounced,Used Coupon,0
+821,Search,Product Page,Bounced,Returned,0
+822,Social,Blog,Bounced,Used Coupon,0
+823,Ads,Campaign,Signed Up,Returned,0
+824,Direct,Product Page,Signed Up,Installed App,0
+825,Direct,Home,Purchased,Returned,19000
+826,Search,Home,Signed Up,Returned,0
+827,Search,Home,Bounced,Returned,0
+828,Social,Home,Bounced,Returned,0
+829,Search,Product Page,Bounced,Dormant,0
+830,Ads,Product Page,Bounced,Dormant,0
+831,Ads,Campaign,Bounced,Used Coupon,0
+832,Email,Blog,Bounced,Opened Email,0
+833,Direct,Home,Bounced,Shared on Social,0
+834,Ads,Product Page,Bounced,Opened Email,0
+835,Social,Home,Bounced,Shared on Social,0
+836,Social,Product Page,Bounced,Returned,0
+837,Search,Home,Bounced,Unsubscribed,0
+838,Direct,Product Page,Bounced,Returned,0
+839,Email,Product Page,Purchased,Installed App,18000
+840,Social,Product Page,Purchased,Returned,4000
+841,Email,Blog,Bounced,Dormant,0
+842,Search,Home,Bounced,Dormant,0
+843,Search,Product Page,Bounced,Returned,0
+844,Social,Blog,Bounced,Opened Email,0
+845,Social,Home,Purchased,Contacted Support,15800
+846,Social,Blog,Bounced,Returned,0
+847,Search,Campaign,Bounced,Opened Email,0
+848,Ads,Campaign,Bounced,Dormant,0
+849,Ads,Product Page,Purchased,Installed App,17300
+850,Social,Product Page,Signed Up,Contacted Support,0
+851,Email,Product Page,Purchased,Shared on Social,15100
+852,Ads,Campaign,Bounced,Returned,0
+853,Search,Home,Signed Up,Installed App,0
+854,Email,Blog,Bounced,Returned,0
+855,Search,Product Page,Purchased,Repurchased,11800
+856,Search,Product Page,Bounced,Dormant,0
+857,Search,Home,Bounced,Used Coupon,0
+858,Ads,Home,Bounced,Dormant,0
+859,Search,Home,Bounced,Dormant,0
+860,Search,Home,Signed Up,Opened Email,0
+861,Search,Blog,Bounced,Dormant,0
+862,Search,Product Page,Bounced,Shared on Social,0
+863,Ads,Product Page,Purchased,Repurchased,12700
+864,Search,Campaign,Bounced,Unsubscribed,0
+865,Search,Blog,Bounced,Returned,0
+866,Social,Product Page,Bounced,Dormant,0
+867,Social,Home,Bounced,Unsubscribed,0
+868,Ads,Campaign,Purchased,Returned,14800
+869,Ads,Product Page,Bounced,Dormant,0
+870,Search,Blog,Signed Up,Opened Email,0
+871,Social,Product Page,Bounced,Dormant,0
+872,Email,Home,Purchased,Used Coupon,10600
+873,Direct,Blog,Bounced,Dormant,0
+874,Search,Home,Bounced,Dormant,0
+875,Social,Blog,Bounced,Dormant,0
+876,Search,Home,Bounced,Opened Email,0
+877,Search,Blog,Bounced,Dormant,0
+878,Social,Blog,Bounced,Returned,0
+879,Ads,Campaign,Bounced,Dormant,0
+880,Email,Home,Bounced,Dormant,0
+881,Search,Home,Signed Up,Returned,0
+882,Email,Product Page,Bounced,Returned,0
+883,Email,Product Page,Bounced,Dormant,0
+884,Direct,Home,Bounced,Dormant,0
+885,Social,Blog,Bounced,Returned,0
+886,Ads,Campaign,Signed Up,Opened Email,0
+887,Direct,Product Page,Bounced,Returned,0
+888,Ads,Campaign,Bounced,Returned,0
+889,Social,Blog,Bounced,Returned,0
+890,Search,Home,Signed Up,Installed App,0
+891,Search,Home,Bounced,Dormant,0
+892,Search,Product Page,Bounced,Dormant,0
+893,Search,Home,Bounced,Opened Email,0
+894,Search,Home,Bounced,Dormant,0
+895,Search,Product Page,Bounced,Dormant,0
+896,Search,Product Page,Bounced,Returned,0
+897,Social,Product Page,Bounced,Dormant,0
+898,Search,Home,Purchased,Shared on Social,4600
+899,Search,Product Page,Purchased,Used Coupon,19400
+900,Search,Home,Bounced,Dormant,0
+901,Direct,Home,Signed Up,Opened Email,0
+902,Ads,Campaign,Bounced,Dormant,0
+903,Search,Product Page,Bounced,Dormant,0
+904,Search,Home,Bounced,Dormant,0
+905,Search,Home,Bounced,Dormant,0
+906,Search,Blog,Bounced,Opened Email,0
+907,Search,Product Page,Bounced,Returned,0
+908,Search,Product Page,Bounced,Returned,0
+909,Search,Home,Bounced,Dormant,0
+910,Search,Home,Bounced,Shared on Social,0
+911,Social,Blog,Signed Up,Repurchased,0
+912,Ads,Campaign,Bounced,Returned,0
+913,Ads,Product Page,Signed Up,Opened Email,0
+914,Search,Product Page,Purchased,Used Coupon,6100
+915,Search,Blog,Signed Up,Opened Email,0
+916,Social,Home,Bounced,Dormant,0
+917,Search,Campaign,Bounced,Dormant,0
+918,Ads,Home,Signed Up,Installed App,0
+919,Ads,Campaign,Purchased,Posted Review,19400
+920,Direct,Home,Signed Up,Dormant,0
+921,Search,Home,Bounced,Dormant,0
+922,Email,Home,Bounced,Dormant,0
+923,Email,Product Page,Bounced,Dormant,0
+924,Search,Home,Bounced,Dormant,0
+925,Direct,Home,Bounced,Dormant,0
+926,Direct,Product Page,Bounced,Returned,0
+927,Ads,Home,Bounced,Dormant,0
+928,Search,Product Page,Bounced,Dormant,0
+929,Social,Blog,Bounced,Dormant,0
+930,Social,Product Page,Bounced,Returned,0
+931,Ads,Campaign,Bounced,Returned,0
+932,Email,Campaign,Signed Up,Opened Email,0
+933,Search,Home,Signed Up,Returned,0
+934,Search,Home,Bounced,Dormant,0
+935,Ads,Campaign,Bounced,Used Coupon,0
+936,Ads,Home,Purchased,Used Coupon,16000
+937,Email,Home,Bounced,Dormant,0
+938,Social,Blog,Purchased,Installed App,7900
+939,Direct,Campaign,Purchased,Shared on Social,11100
+940,Search,Product Page,Bounced,Returned,0
+941,Search,Product Page,Bounced,Opened Email,0
+942,Email,Home,Bounced,Unsubscribed,0
+943,Search,Home,Signed Up,Contacted Support,0
+944,Social,Product Page,Bounced,Dormant,0
+945,Social,Blog,Signed Up,Opened Email,0
+946,Social,Blog,Bounced,Returned,0
+947,Ads,Campaign,Bounced,Opened Email,0
+948,Ads,Home,Bounced,Unsubscribed,0
+949,Email,Home,Bounced,Dormant,0
+950,Direct,Blog,Signed Up,Opened Email,0
+951,Search,Home,Bounced,Dormant,0
+952,Search,Home,Bounced,Dormant,0
+953,Ads,Product Page,Bounced,Dormant,0
+954,Direct,Home,Bounced,Dormant,0
+955,Social,Blog,Signed Up,Repurchased,0
+956,Search,Home,Bounced,Dormant,0
+957,Direct,Product Page,Bounced,Opened Email,0
+958,Search,Campaign,Purchased,Dormant,17700
+959,Social,Blog,Bounced,Opened Email,0
+960,Search,Blog,Bounced,Opened Email,0
+961,Social,Blog,Bounced,Returned,0
+962,Social,Product Page,Bounced,Dormant,0
+963,Search,Home,Bounced,Dormant,0
+964,Ads,Product Page,Bounced,Returned,0
+965,Search,Home,Bounced,Returned,0
+966,Search,Blog,Signed Up,Installed App,0
+967,Social,Product Page,Bounced,Opened Email,0
+968,Direct,Home,Bounced,Dormant,0
+969,Email,Home,Bounced,Dormant,0
+970,Ads,Home,Bounced,Dormant,0
+971,Email,Blog,Bounced,Dormant,0
+972,Social,Blog,Bounced,Returned,0
+973,Social,Product Page,Bounced,Returned,0
+974,Email,Product Page,Bounced,Dormant,0
+975,Search,Campaign,Bounced,Installed App,0
+976,Search,Home,Bounced,Dormant,0
+977,Search,Product Page,Purchased,Used Coupon,7800
+978,Ads,Campaign,Bounced,Dormant,0
+979,Ads,Product Page,Bounced,Dormant,0
+980,Direct,Home,Bounced,Dormant,0
+981,Search,Product Page,Bounced,Dormant,0
+982,Search,Home,Bounced,Dormant,0
+983,Email,Blog,Signed Up,Returned,0
+984,Social,Home,Bounced,Used Coupon,0
+985,Search,Product Page,Bounced,Dormant,0
+986,Social,Blog,Bounced,Dormant,0
+987,Social,Home,Signed Up,Installed App,0
+988,Search,Home,Bounced,Dormant,0
+989,Email,Blog,Bounced,Dormant,0
+990,Social,Product Page,Bounced,Opened Email,0
+991,Search,Product Page,Bounced,Opened Email,0
+992,Social,Blog,Bounced,Unsubscribed,0
+993,Ads,Campaign,Purchased,Installed App,8800
+994,Search,Home,Purchased,Installed App,17600
+995,Search,Home,Bounced,Opened Email,0
+996,Ads,Product Page,Bounced,Dormant,0
+997,Ads,Campaign,Purchased,Posted Review,1300
+998,Search,Home,Bounced,Unsubscribed,0
+999,Search,Home,Purchased,Posted Review,3700
+1000,Search,Product Page,Signed Up,Installed App,0
