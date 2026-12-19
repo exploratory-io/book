@@ -23,7 +23,7 @@ You can download [this data (CSV)](https://raw.githubusercontent.com/exploratory
 
 ![In the Create Data Frame dialog, enter Visitor Journeys in Name](images/sankey-02.png)
 
-Open "Visitor Journeys" and check the data in the Summary view.
+Open "Visitor Journeys" and check the data in the Table view.
 
 1. Click "Visitor Journeys" ❶ on the left.
 

@@ -18,7 +18,7 @@ You can download [this data (CSV)](https://raw.githubusercontent.com/exploratory
 
 ![In the Create Data Frame dialog, enter Sales Orders in Name](images/treemap-02.png)
 
-Open "Sales Orders" and check the data in the Summary view.
+Open "Sales Orders" and check the data in the Table view.
 
 1. Click "Sales Orders" ❶ on the left.
 
@@ -198,7 +198,7 @@ When a column has many categories, small tiles pile up and the chart gets hard t
 
 ![Click Apply](images/treemap-39.png)
 
-The chart now has the top 9 sub categories by sales, and one "Others" tile for the rest. The legend lists Bookcases, Chairs, Computers, Notebooks, Pens, Refrigerators, Smartphones, Tables, (NA), and Others. "Files" and "Limited Item 1" to "Limited Item 6" go into "Others".
+The chart now has the top 9 sub categories by sales, and one "Others" tile for the rest. The legend lists Computers, Smartphones, Refrigerators, Tables, Chairs, Bookcases, Notebooks, and Pens in order of sales, followed by Others and (NA). "Files" and "Limited Item 1" to "Limited Item 6" go into "Others".
 
 ![Legend of the treemap with the top 9 by sales and the Others group](images/treemap-40.png)
 
