@@ -1,5 +1,71 @@
 # Release Note
 
+## 17.1
+
+Released on 12/19/2026
+
+### Download
+
+- [New Install](https://exploratory-download.s3-us-west-2.amazonaws.com/collab-server/exploratory-server-17.1.1.tar.gz)  ([Instruction](https://exploratory.io/note/exploratory/Exploratory-Server-Installation-Guide-v17-and-later-OoI2QDi6))
+  - A package that contains the Docker images and the installation script (about 5.3 GB).
+- [Upgrade Install](https://exploratory-download.s3-us-west-2.amazonaws.com/collab-server/upgrade_17.1.1.sh) ([Instruction](https://exploratory.io/note/exploratory/How-to-Upgrade-Exploratory-Server-v17-and-later-Ddm7GqS2))
+  - The upgrade script. Download it to the directory where Exploratory Server is installed (usually the `exploratory` directory), and run it there.
+
+### Product Enhancement
+
+#### Data Catalog
+
+- Now you can create data in the Data Catalog from the browser by importing Excel files, CSV files, or Google Sheets, without using Desktop.
+
+#### Page
+
+- The first image embedded in a page is now used as its thumbnail when you don't set one.
+
+#### Dashboard
+
+- When you publish a dashboard with the "Speed up dashboard filters" option, clicking a chart on the published dashboard now filters the other charts quickly without starting an R session.
+
+#### Schedule
+
+- Admins can now choose whether to show the thumbnail in the notification emails.
+
+#### Admin
+
+- Admins can now see the access logs of all the contents, including notes, dashboards, charts, and data, in one place. The logs also show when interactive mode was started.
+- Admins can now require multi-factor authentication (MFA) for each user or for all the users.
+- We improved the Stats page. On hosted servers, it now also shows the disk usage of the server.
+- We improved the Teams page.
+
+#### Account
+
+- Now you can choose the default verification method for multi-factor authentication (MFA) at login.
+
+### Issue fix
+
+#### Data Catalog
+
+- The Access Log tab was not shown to the owners of the data.
+- The gray space at the bottom of the Table tab was too large.
+
+#### Page
+
+- Pages shared by URL asked visitors to sign in.
+- Clicking an external link in a page did not open it.
+
+#### Dashboard
+
+- On a dashboard published with the "Speed up dashboard filters" option, clicking a chart after turning off interactive mode turned interactive mode on again.
+- An error dialog was shown instead of the "No data to display" message when no data was left for Analytics after applying parameters.
+- The disk usage included the temporary files of interactive mode.
+
+#### Parameter
+
+- The values of a cascading parameter were not updated until you clicked the Run button when the parent parameter was changed.
+
+#### Schedule
+
+- A scheduled run failed when the access token of an OAuth data source, such as Google Sheets, expired during the run.
+
 ## 17.0
 
 Released on 11/27/2026
@@ -9,7 +75,7 @@ Released on 11/27/2026
 - [New Install](https://exploratory-download.s3-us-west-2.amazonaws.com/collab-server/exploratory-server-17.0.1.tar.gz)  ([Instruction](https://exploratory.io/note/exploratory/Exploratory-Server-Installation-Guide-v17-and-later-OoI2QDi6))
   - A package that contains the Docker images and the installation script (about 5.5 GB).
 - [Upgrade Install](https://exploratory-download.s3-us-west-2.amazonaws.com/collab-server/upgrade_17.0.1.sh) ([Instruction](https://exploratory.io/note/exploratory/How-to-Upgrade-Exploratory-Server-v17-and-later-Ddm7GqS2))
-  - The upgrade script. When you run it, it downloads the necessary Docker images automatically.
+  - The upgrade script. Download it to the directory where Exploratory Server is installed (usually the `exploratory` directory), and run it there.
 
 ### Product Enhancement
 
