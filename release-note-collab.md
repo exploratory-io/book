@@ -16,6 +16,7 @@ Released on 12/19/2026
 #### Data Catalog
 
 - Now you can create data in the Data Catalog from the browser by importing Excel files, CSV files, or Google Sheets, without using Desktop.
+- On servers with AI enabled, the data page now shows the AI tab, where you can ask AI questions about the data and wrangle it.
 
 #### Page
 
