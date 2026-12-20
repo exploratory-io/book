@@ -763,10 +763,12 @@
       "r-custom",
       "r-wordcloud",
       "radar",
+      "sankey",
       "scatter",
       "singlevalue",
       "summarytable",
       "table",
+      "treemap",
       "violin"
      ]
     },
@@ -817,10 +819,12 @@
       "r-custom",
       "r-wordcloud",
       "radar",
+      "sankey",
       "scatter",
       "singlevalue",
       "summarytable",
       "table",
+      "treemap",
       "violin"
      ]
     },
@@ -1159,6 +1163,8 @@
     },
     "update_note": {
      "args": [
+      "base_rev",
+      "edits",
       "execution_id",
       "expected_revision",
       "find",
@@ -1166,7 +1172,9 @@
       "markdown",
       "matchCase",
       "mode",
+      "new",
       "note_id",
+      "old",
       "project_id",
       "replace",
       "settings",
@@ -1236,10 +1244,12 @@
       "r-custom",
       "r-wordcloud",
       "radar",
+      "sankey",
       "scatter",
       "singlevalue",
       "summarytable",
       "table",
+      "treemap",
       "violin"
      ]
     },
@@ -1983,7 +1993,6 @@
       "team"
      ],
      "required": [
-      "confirmed_by_user",
       "note_id",
       "project_id"
      ],
@@ -2109,17 +2118,22 @@
     "update_dashboard": {
      "args": [
       "analytics",
+      "base_rev",
       "chart",
       "columns",
       "content",
       "dashboard_id",
       "description",
       "edit_panel",
+      "edits",
       "execution_id",
+      "field",
       "height",
       "idempotency_key",
       "mode",
       "name",
+      "new",
+      "old",
       "outputType",
       "page",
       "pages",
@@ -2151,7 +2165,9 @@
       "rows",
       "sans-serif",
       "scroll",
-      "serif"
+      "serif",
+      "text",
+      "title"
      ]
     },
     "select_dashboard_parameter": {
@@ -2196,7 +2212,6 @@
       "team"
      ],
      "required": [
-      "confirmed_by_user",
       "dashboard_id",
       "project_id"
      ],
@@ -2217,7 +2232,6 @@
       "team"
      ],
      "required": [
-      "confirmed_by_user",
       "dataFrameId",
       "project_id"
      ],
@@ -2445,7 +2459,6 @@
       "project_id"
      ],
      "required": [
-      "confirmed_by_user",
       "id",
       "project_id"
      ],
@@ -2473,6 +2486,16 @@
       "limit",
       "project_id",
       "query"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "diagnose_project_history": {
+     "args": [
+      "max_commits",
+      "project_id"
      ],
      "required": [
       "project_id"
@@ -2827,10 +2850,31 @@
       "weekdays",
       "weekly"
      ]
+    },
+    "publish_file_to_catalog": {
+     "args": [
+      "confirmed_by_user",
+      "delimiter",
+      "description",
+      "encoding",
+      "execution_id",
+      "file_path",
+      "has_header",
+      "idempotency_key",
+      "sheet",
+      "skip_rows",
+      "tags",
+      "title"
+     ],
+     "required": [
+      "file_path"
+     ],
+     "enums": []
     }
    },
    "gone": [],
-   "goneFlags": []
+   "goneFlags": [],
+   "goneCommands": []
   },
   "desktop-cli": {
    "tools": {
@@ -3569,10 +3613,12 @@
       "r-custom",
       "r-wordcloud",
       "radar",
+      "sankey",
       "scatter",
       "singlevalue",
       "summarytable",
       "table",
+      "treemap",
       "violin"
      ]
     },
@@ -3623,10 +3669,12 @@
       "r-custom",
       "r-wordcloud",
       "radar",
+      "sankey",
       "scatter",
       "singlevalue",
       "summarytable",
       "table",
+      "treemap",
       "violin"
      ]
     },
@@ -3965,6 +4013,8 @@
     },
     "update_note": {
      "args": [
+      "base_rev",
+      "edits",
       "execution_id",
       "expected_revision",
       "find",
@@ -3972,7 +4022,9 @@
       "markdown",
       "matchCase",
       "mode",
+      "new",
       "note_id",
+      "old",
       "project_id",
       "replace",
       "settings",
@@ -4042,10 +4094,12 @@
       "r-custom",
       "r-wordcloud",
       "radar",
+      "sankey",
       "scatter",
       "singlevalue",
       "summarytable",
       "table",
+      "treemap",
       "violin"
      ]
     },
@@ -4789,7 +4843,6 @@
       "team"
      ],
      "required": [
-      "confirmed_by_user",
       "note_id",
       "project_id"
      ],
@@ -4915,17 +4968,22 @@
     "update_dashboard": {
      "args": [
       "analytics",
+      "base_rev",
       "chart",
       "columns",
       "content",
       "dashboard_id",
       "description",
       "edit_panel",
+      "edits",
       "execution_id",
+      "field",
       "height",
       "idempotency_key",
       "mode",
       "name",
+      "new",
+      "old",
       "outputType",
       "page",
       "pages",
@@ -4957,7 +5015,9 @@
       "rows",
       "sans-serif",
       "scroll",
-      "serif"
+      "serif",
+      "text",
+      "title"
      ]
     },
     "select_dashboard_parameter": {
@@ -5002,7 +5062,6 @@
       "team"
      ],
      "required": [
-      "confirmed_by_user",
       "dashboard_id",
       "project_id"
      ],
@@ -5023,7 +5082,6 @@
       "team"
      ],
      "required": [
-      "confirmed_by_user",
       "dataFrameId",
       "project_id"
      ],
@@ -5251,7 +5309,6 @@
       "project_id"
      ],
      "required": [
-      "confirmed_by_user",
       "id",
       "project_id"
      ],
@@ -5279,6 +5336,16 @@
       "limit",
       "project_id",
       "query"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "diagnose_project_history": {
+     "args": [
+      "max_commits",
+      "project_id"
      ],
      "required": [
       "project_id"
@@ -5633,6 +5700,26 @@
       "weekdays",
       "weekly"
      ]
+    },
+    "publish_file_to_catalog": {
+     "args": [
+      "confirmed_by_user",
+      "delimiter",
+      "description",
+      "encoding",
+      "execution_id",
+      "file_path",
+      "has_header",
+      "idempotency_key",
+      "sheet",
+      "skip_rows",
+      "tags",
+      "title"
+     ],
+     "required": [
+      "file_path"
+     ],
+     "enums": []
     }
    },
    "commands": {
@@ -6202,6 +6289,8 @@
     "note edit": {
      "tool": "update_note",
      "flags": [
+      "base-rev",
+      "edits",
       "execution-id",
       "expected-revision",
       "idempotency-key",
@@ -6649,8 +6738,10 @@
     "dashboard edit": {
      "tool": "update_dashboard",
      "flags": [
+      "base-rev",
       "dashboard-id",
       "edit-panel",
+      "edits",
       "execution-id",
       "idempotency-key",
       "mode",
@@ -6829,6 +6920,12 @@
      "flags": [
       "limit",
       "query"
+     ]
+    },
+    "project diagnose-history": {
+     "tool": "diagnose_project_history",
+     "flags": [
+      "max-commits"
      ]
     },
     "settings get": {
@@ -7033,6 +7130,22 @@
       "notify",
       "schedule"
      ]
+    },
+    "catalog publish-file": {
+     "tool": "publish_file_to_catalog",
+     "flags": [
+      "delimiter",
+      "description",
+      "encoding",
+      "execution-id",
+      "file-path",
+      "has-header",
+      "idempotency-key",
+      "sheet",
+      "skip-rows",
+      "tags",
+      "title"
+     ]
     }
    },
    "flags": [
@@ -7049,6 +7162,7 @@
     "aspect-ratio",
     "audience",
     "axes",
+    "base-rev",
     "before-step",
     "branch",
     "change-description",
@@ -7100,6 +7214,7 @@
     "disabled",
     "display-name",
     "edit-panel",
+    "edits",
     "empty-value-type",
     "encoding",
     "end-date",
@@ -7117,6 +7232,7 @@
     "force-new",
     "format",
     "from-step",
+    "has-header",
     "head-bytes",
     "height",
     "help",
@@ -7151,6 +7267,7 @@
     "marker",
     "match-case",
     "max",
+    "max-commits",
     "metric-name",
     "metrics",
     "migrate-from-connection-id",
@@ -7229,6 +7346,7 @@
     "settings",
     "sheet",
     "show-in-view",
+    "skip-rows",
     "slots",
     "sort",
     "sort-by",
@@ -7277,6 +7395,7 @@
    ],
    "gone": [],
    "goneFlags": [],
+   "goneCommands": [],
    "globalFlags": [
     "help",
     "input",

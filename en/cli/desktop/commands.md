@@ -102,6 +102,7 @@ Commands are added or removed depending on the Desktop version. To see the exact
 | expl project search-server | Lists published projects on the signed-in Exploratory server. | Always |
 | expl project close | Closes the project's window after saving. | When Allow create, edit and delete is on |
 | expl project import | Downloads a published project and imports it as a new local project. | When Allow create, edit and delete is on |
+| expl project diagnose-history | Checks the project history for a recovery candidate. Set `--max-commits` to limit the search. | Always |
 | expl project restore-history | Restores the whole project to a point in its change history. | When Allow create, edit and delete is on |
 | expl project save | Creates a new project, or imports a project file. | When Allow create, edit and delete is on |
 
@@ -187,7 +188,7 @@ Commands are added or removed depending on the Desktop version. To see the exact
 | expl note export-html | Writes a note to an HTML file. | When Allow create, edit and delete is on |
 | expl note export-pdf | Writes a note to a PDF file. | When Allow create, edit and delete is on |
 | expl note open | Opens a note in the window. | When Allow create, edit and delete is on |
-| expl note edit | Appends to or replaces the body of a note, or renames it. | When Allow create, edit and delete is on |
+| expl note edit | Use `--edits @edits.json` to replace matching text. For full replacement, pass the latest `rev` with `--base-rev`. | When Allow create, edit and delete is on |
 
 ### Dashboards
 
@@ -201,7 +202,7 @@ Commands are added or removed depending on the Desktop version. To see the exact
 | expl dashboard delete | Deletes a dashboard. | When Allow create, edit and delete is on |
 | expl dashboard export-html | Writes a dashboard to an HTML file. | When Allow create, edit and delete is on |
 | expl dashboard export-pdf | Writes all pages of a dashboard to a PDF file. | When Allow create, edit and delete is on |
-| expl dashboard edit | Changes a dashboard's pages, panels, name and settings. | When Allow create, edit and delete is on |
+| expl dashboard edit | Use `--edits @edits.json` to edit panel text or titles. For changes such as layout, pass the latest `rev` with `--base-rev`. | When Allow create, edit and delete is on |
 
 ### Data sources and connections
 
@@ -283,6 +284,7 @@ Commands are added or removed depending on the Desktop version. To see the exact
 | expl project read-catalog | Reads data frames, charts, analytics, notes, parameters and dashboards of the project in one call. | Always |
 | expl catalog search | Searches the local data catalog on this computer. | Always |
 | expl catalog delete | Deletes a catalog item with its data, schedule and access log. | When Allow create, edit and delete is on |
+| expl catalog publish-file | Publishes a CSV or Excel file to the local Data Catalog. Pass an absolute path with `--file-path`. | When Allow create, edit and delete is on |
 | expl catalog set-schedule | Sets the refresh schedule of a catalog item. | When Allow create, edit and delete is on |
 | expl catalog update | Changes the description of a catalog item or its columns. | When Allow create, edit and delete is on |
 

@@ -11,7 +11,7 @@ Flags you can add to any command. You can place them before or after the command
 | --- | --- |
 | `--project <id\|name>` | The project to work on |
 | `--json` | Print the result as JSON, as the tool returned it |
-| `--yes`, -y | Skip the confirmation of an operation that is hard to undo |
+| `--yes`, -y | Skip the terminal prompt for an operation that is hard to undo |
 | `--no-wait` | Do not wait for a long operation; print its ids and exit |
 | `--timeout <seconds>` | Longest time to wait. Without it, a tool call waits up to 120 seconds for the answer, and waiting for a long operation to finish has no overall limit |
 | `--quiet`, -q | No progress output |
