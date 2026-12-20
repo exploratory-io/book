@@ -456,6 +456,8 @@
                       "en/viz/contour",
                       "en/viz/singlevalue",
                       "en/viz/wordcloud",
+                      "en/viz/treemap",
+                      "en/viz/sankey",
                       "en/viz/r-custom"
                     ]
                   },
@@ -512,6 +514,7 @@
                   "en/analytics/regression",
                   "en/analytics/logistic",
                   "en/analytics/ordered_logistic_regression",
+                  "en/analytics/variable_selection",
                   "en/analytics/glm",
                   "en/analytics/survival",
                   "en/analytics/var_importance_time",
@@ -521,6 +524,7 @@
                   "en/analytics/var_importance",
                   "en/analytics/xgboost",
                   "en/analytics/lightgbm",
+                  "en/analytics/auto_fit",
                   "en/analytics/forecasting",
                   "en/analytics/arima",
                   "en/analytics/time_series_clustering",
@@ -961,6 +965,8 @@
                       "ja/viz/heatmap",
                       "ja/viz/contour",
                       "ja/viz/wordcloud",
+                      "ja/viz/treemap",
+                      "ja/viz/sankey",
                       "ja/viz/r-custom"
                     ],
                     "root": "ja/viz/types"
@@ -993,11 +999,13 @@
                   "ja/analytics/normality",
                   "ja/analytics/regression",
                   "ja/analytics/logistic",
+                  "ja/analytics/variable_selection",
                   "ja/analytics/glm",
                   "ja/analytics/decision_tree",
                   "ja/analytics/var_importance",
                   "ja/analytics/xgboost",
                   "ja/analytics/lightgbm",
+                  "ja/analytics/auto_fit",
                   "ja/analytics/pca",
                   "ja/analytics/factanal",
                   "ja/analytics/kmeans",
