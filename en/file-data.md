@@ -8,6 +8,7 @@ Explore guides to importing local files and files in cloud storage.
 - [Import CSV / Delimited File or Excel File or Parquet File Data from Amazon S3](/en/import/s3) - Import CSV / delimited, Excel or Parquet files from Amazon S3.
 - [Import CSV / Delimited File or Excel File Data from Google Drive](/en/import/google-drive) - Import CSV / delimited or Excel files from Google Drive.
 - [Import CSV / Delimited File or Excel File Data from Google Cloud Storage (To be Introduced)](/en/import/google-cloud-storage) - The Google Cloud Storage guide is marked 'To be Introduced'.
+- [Import Data from Files in Dropbox](/en/import/dropbox) - Import CSV files from Dropbox without downloading them first.
 - [Import Excel File Data](/en/import/excel) - Import local and remote Excel files.
 - [Import JSON Data](/en/import/json) - Import local and remote JSON files.
 - [Import Log File Data](/en/import/log) - Import local and remote log files.
