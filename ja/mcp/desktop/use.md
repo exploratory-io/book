@@ -24,7 +24,7 @@ Desktop の MCP で、手元のプロジェクトについて AI に頼めるこ
 
 ## 始める前に
 
-MCP のスイッチと「作成、変更、削除を許可する」の設定は、[はじめる](/ja/mcp/desktop/get-started#steps)の手順 2 で行います。削除、公開、R コードの実行などの前の確認は、[許可の範囲と設定](/ja/mcp/desktop/permissions)を参照してください。以降の例の「確認を出します」は、確認なしで実行する設定がオフのときの動きです。
+MCP のスイッチと「作成、変更、削除を許可する」の設定は、[はじめる](/ja/mcp/desktop/get-started#steps)の手順 2 で行います。削除、公開、R コードの実行などの前の確認は、[許可の範囲と設定](/ja/mcp/desktop/permissions)を参照してください。削除とパブリッシュは、確認なしで実行する設定をオンにしていても、Desktop v17.3 ではその都度確認します。
 
 <a id="server-or-desktop"></a>
 

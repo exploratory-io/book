@@ -14,9 +14,9 @@ An operation with HIGH risk (publishing, deleting and so on) asks first. The RIS
 | --- | --- |
 | In a terminal, without `--yes` | It asks Continue? \[y/N\]. y or yes (any case) runs it; anything else cancels (exit code 1). |
 | Not in a terminal (script, CI, AI agent, or output sent to a file or a pipe), without `--yes` | Nothing runs; exit code 2. |
-| With `--yes` | It runs without asking. |
+| With `--yes` | The CLI sends the request without prompting. |
 
-`--yes` (or a y at the prompt) counts as the user's confirmation.
+`--yes` and answering y apply to the terminal prompt. In Desktop v17.3, approve deletion, publishing, unpublishing, and restoring from project history in Desktop each time. If a call needs missing R packages, Desktop can install them and continue after one approval.
 
 <a id="wait"></a>
 

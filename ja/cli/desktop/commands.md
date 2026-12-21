@@ -102,6 +102,7 @@ expl tools list が終了コード 0 で終わっても、Desktop に接続で�
 | expl project search-server | サインインしている Exploratory サーバーで公開されているプロジェクトを一覧します。 | いつでも |
 | expl project close | 保存してから、プロジェクトのウィンドウを閉じます。 | 作成、変更、削除を許可したとき |
 | expl project import | 公開されているプロジェクトをダウンロードし、新しいローカルプロジェクトとして取り込みます。 | 作成、変更、削除を許可したとき |
+| expl project diagnose-history | 履歴を調べ、復元候補を返します。`--max-commits` で調べる件数を指定できます。 | いつでも |
 | expl project restore-history | プロジェクト全体を、変更履歴のある時点に戻します。 | 作成、変更、削除を許可したとき |
 | expl project save | 新しいプロジェクトを作成するか、プロジェクトファイルを取り込みます。 | 作成、変更、削除を許可したとき |
 
@@ -187,7 +188,7 @@ expl tools list が終了コード 0 で終わっても、Desktop に接続で�
 | expl note export-html | ノートを HTML ファイルに書き出します。 | 作成、変更、削除を許可したとき |
 | expl note export-pdf | ノートを PDF ファイルに書き出します。 | 作成、変更、削除を許可したとき |
 | expl note open | ノートを画面で開きます。 | 作成、変更、削除を許可したとき |
-| expl note edit | ノートの本文に追記するか、置き換えます。名前も変更できます。 | 作成、変更、削除を許可したとき |
+| expl note edit | `--edits @edits.json` で一致した本文を置き換えます。全文を差し替えるときは、直前に取得した `rev` を `--base-rev` に指定します。 | 作成、変更、削除を許可したとき |
 
 ### ダッシュボード
 
@@ -201,7 +202,7 @@ expl tools list が終了コード 0 で終わっても、Desktop に接続で�
 | expl dashboard delete | ダッシュボードを削除します。 | 作成、変更、削除を許可したとき |
 | expl dashboard export-html | ダッシュボードを HTML ファイルに書き出します。 | 作成、変更、削除を許可したとき |
 | expl dashboard export-pdf | ダッシュボードの全ページを PDF ファイルに書き出します。 | 作成、変更、削除を許可したとき |
-| expl dashboard edit | ダッシュボードのページ、パネル、名前、設定を変更します。 | 作成、変更、削除を許可したとき |
+| expl dashboard edit | `--edits @edits.json` でパネルの本文やタイトルを直します。構成などを変えるときは、直前に取得した `rev` を `--base-rev` に指定します。 | 作成、変更、削除を許可したとき |
 
 ### データソースと接続
 
@@ -283,6 +284,7 @@ expl tools list が終了コード 0 で終わっても、Desktop に接続で�
 | expl project read-catalog | プロジェクトのデータフレーム、チャート、アナリティクス、ノート、パラメーター、ダッシュボードをまとめて読み取ります。 | いつでも |
 | expl catalog search | このコンピューターのデータカタログを検索します。 | いつでも |
 | expl catalog delete | カタログの項目を、データ、スケジュール、アクセスログごと削除します。 | 作成、変更、削除を許可したとき |
+| expl catalog publish-file | CSV または Excel ファイルをローカルのデータカタログにパブリッシュします。`--file-path` に絶対パスを指定します。 | 作成、変更、削除を許可したとき |
 | expl catalog set-schedule | カタログの項目の更新スケジュールを設定します。 | 作成、変更、削除を許可したとき |
 | expl catalog update | カタログの項目と列の説明を変更します。 | 作成、変更、削除を許可したとき |
 

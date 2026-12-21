@@ -24,7 +24,7 @@ The charts and text that come out depend on your data and your AI tool. You can 
 
 ## Before you start
 
-The MCP switch and the Allow create, edit and delete setting are in step 2 of [Get started](/en/mcp/desktop/get-started#steps). For when Desktop asks you before it deletes, publishes or runs R code, see [Permissions and settings](/en/mcp/desktop/permissions). Where an example below says Desktop asks you, it means the setting that runs these without asking is off.
+The MCP switch and the Allow create, edit and delete setting are in step 2 of [Get started](/en/mcp/desktop/get-started#steps). For when Desktop asks you before it deletes, publishes or runs R code, see [Permissions and settings](/en/mcp/desktop/permissions). In v17.3, Desktop asks every time before deleting or publishing, even when the setting to run changes without asking is on.
 
 <a id="server-or-desktop"></a>
 

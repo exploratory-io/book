@@ -29,13 +29,13 @@ The table below shows the main tools as examples. There are many more; all of th
 
 ## All tools
 
-There are 149 tools in all. 70 are always available, and 79 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
+There are 151 tools in all. 71 are always available, and 80 work only when Allow create, edit and delete is on in System Settings \> MCP / CLI. The tools you can use depend on your Exploratory Desktop version and the MCP / CLI settings.
 
 The always-available tools include reading and a few that only open a screen. With Allow create, edit and delete off, the other tools stop with a permission error.
 
-### Projects (17)
+### Projects (18)
 
-**Always available (13)**
+**Always available (14)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
@@ -43,6 +43,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | get_environment | Always | Shows the connected Desktop: app version, Agent API version, OS, signed-in user and open projects. |
 | get_lineage | Always | Shows which data sources a chart, analytics, note or data frame is built on. |
 | get_project | Always | Reads one project's name, description, last update time and whether it is open. |
+| diagnose_project_history | Always | Inspects project history for missing or damaged project data and returns a recovery candidate. Use `max_commits` to limit how many versions it reads. |
 | get_project_history | Always | Reads and searches the project's change history. |
 | get_project_status | Always | Checks that the project is open and not busy. Can wait with wait_ms. |
 | list_created_artifacts | Always | Lists the charts, analytics, steps and branches the AI created or changed in this conversation. |
@@ -91,7 +92,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 
 | Name | Available | What it does |
 | --- | --- | --- |
-| get_wrangling_command | Always | Shows the parameters a wrangling command accepts. |
+| get_wrangling_command | Always | Shows accepted parameters for a wrangling command. |
 | list_ai_proposals | Always | Lists the AI proposals of the project with their review status. |
 
 **Available with Allow create, edit and delete on (13)**
@@ -112,6 +113,8 @@ The always-available tools include reading and a few that only open a screen. Wi
 | set_step_disabled | When Allow create, edit and delete is on | Disables or re-enables a step without deleting it. |
 | update_ai_proposal | When Allow create, edit and delete is on | Records whether a fix from an AI proposal worked after publishing. |
 
+When a left or inner join finds several matches for a row, use the join step parameter `multiple` to choose which matches to keep. The default `all` keeps all matches. `first` and `last` keep the first and last match, respectively. `any` keeps one match without specifying which.
+
 ### Charts (15)
 
 **Always available (7)**
@@ -131,7 +134,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | Name | Available | What it does |
 | --- | --- | --- |
 | copy_chart | When Allow create, edit and delete is on | Duplicates a chart, or pastes it into another data frame. |
-| create_chart | When Allow create, edit and delete is on | Creates an editable chart from a data frame. |
+| create_chart | When Allow create, edit and delete is on | Creates an editable chart from a data frame, including Treemap (`treemap`) and Sankey (`sankey`). |
 | delete_chart | When Allow create, edit and delete is on | Deletes a chart. |
 | export_chart_data | When Allow create, edit and delete is on | Writes a chart's data to a file. |
 | install_chart_map | When Allow create, edit and delete is on | Installs or updates a map extension from the Exploratory server. |
@@ -140,6 +143,8 @@ The always-available tools include reading and a few that only open a screen. Wi
 | update_chart | When Allow create, edit and delete is on | Changes a chart's type, aggregation, name and other settings. |
 
 ### Analytics (9)
+
+Desktop v17.3 includes Auto Fit (`exp_auto_fit`) and Regression Variable Selection (`exp_variable_selection`). Check the template of each analysis for supported columns and settings.
 
 **Always available (5)**
 
@@ -166,7 +171,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 
 | Name | Available | What it does |
 | --- | --- | --- |
-| get_note | Always | Reads one note including its Markdown body. |
+| get_note | Always | Returns the note and its current revision (`rev`). |
 | get_note_image | Always | Returns the whole note preview as a PNG image. |
 | list_notes | Always | Lists the notes of the project without their bodies. |
 
@@ -180,7 +185,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | export_note_html | When Allow create, edit and delete is on | Writes a note to an HTML file. |
 | export_note_pdf | When Allow create, edit and delete is on | Writes a note to a PDF file. |
 | open_note | When Allow create, edit and delete is on | Opens a note in the window. |
-| update_note | When Allow create, edit and delete is on | Appends to or replaces the body of a note, or renames it. |
+| update_note | When Allow create, edit and delete is on | Uses `edits` to replace matching text. For a full replacement, pass the `rev` from `get_note` as `base_rev`. |
 
 ### Dashboards (9)
 
@@ -188,7 +193,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 
 | Name | Available | What it does |
 | --- | --- | --- |
-| get_dashboard | Always | Reads one dashboard's pages, Markdown, variables and settings. |
+| get_dashboard | Always | Returns the dashboard and its current revision (`rev`). |
 | get_dashboard_image | Always | Returns a page of a saved dashboard as a PNG image. |
 | list_dashboards | Always | Lists the dashboards of the project. |
 | validate_dashboard | Always | Checks a dashboard layout without saving it. |
@@ -201,7 +206,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | delete_dashboard | When Allow create, edit and delete is on | Deletes a dashboard. |
 | export_dashboard_html | When Allow create, edit and delete is on | Writes a dashboard to an HTML file. |
 | export_dashboard_pdf | When Allow create, edit and delete is on | Writes all pages of a dashboard to a PDF file. |
-| update_dashboard | When Allow create, edit and delete is on | Changes a dashboard's pages, panels, name and settings. |
+| update_dashboard | When Allow create, edit and delete is on | Uses `edits` to change panel text or titles. For other updates, such as changing the layout, pass the latest `rev` as `base_rev`. |
 
 ### Data sources and connections (19)
 
@@ -268,8 +273,8 @@ The always-available tools include reading and a few that only open a screen. Wi
 | publish_dashboard | When Allow create, edit and delete is on | Publishes a dashboard to the server with a public URL. |
 | publish_data_frame | When Allow create, edit and delete is on | Publishes a data frame's steps to the server. |
 | publish_note | When Allow create, edit and delete is on | Publishes a note to the server with a public URL. |
-| publish_project | When Allow create, edit and delete is on | Opens the Publish dialog for the project. |
-| unpublish | When Allow create, edit and delete is on | Cancels the publishing of a note or dashboard. |
+| publish_project | When Allow create, edit and delete is on | Publishes or unpublishes a project, or reads its changes or publishing history depending on the action. |
+| unpublish | When Allow create, edit and delete is on | Unpublishes a note or dashboard by its published `id`, invalidating its published URL. Desktop asks for approval. |
 
 ### Settings and shared resources (17)
 
@@ -300,7 +305,7 @@ The always-available tools include reading and a few that only open a screen. Wi
 | save_palette | When Allow create, edit and delete is on | Creates or updates a color palette. |
 | update_system_settings | When Allow create, edit and delete is on | Changes the system settings that are allowed to change. |
 
-### Local data catalog (10)
+### Local data catalog (11)
 
 **Always available (7)**
 
@@ -314,11 +319,12 @@ The always-available tools include reading and a few that only open a screen. Wi
 | read_catalog | Always | Reads data frames, charts, analytics, notes, parameters and dashboards of the project in one call. |
 | search_catalog | Always | Searches the local data catalog on this computer. |
 
-**Available with Allow create, edit and delete on (3)**
+**Available with Allow create, edit and delete on (4)**
 
 | Name | Available | What it does |
 | --- | --- | --- |
 | delete_catalog_item | When Allow create, edit and delete is on | Deletes a catalog item with its data, schedule and access log. |
+| publish_file_to_catalog | When Allow create, edit and delete is on | Publishes a local CSV or Excel file by its absolute `file_path`, or updates the existing item for that file. Use `sheet` to select an Excel sheet. Desktop asks for approval. |
 | set_catalog_schedule | When Allow create, edit and delete is on | Sets the refresh schedule of a catalog item. |
 | update_catalog_item | When Allow create, edit and delete is on | Changes the description of a catalog item or its columns. |
 

@@ -1,0 +1,8928 @@
+{
+ "scope": [
+  {
+   "match": "^(en|ja)/cli/server(/|\\.md)",
+   "products": [
+    "server-cli"
+   ]
+  },
+  {
+   "match": "^(en|ja)/cli/desktop(/|\\.md)",
+   "products": [
+    "desktop-cli"
+   ]
+  },
+  {
+   "match": "^(en|ja)/mcp/server(/|\\.md)",
+   "products": [
+    "server-mcp"
+   ]
+  },
+  {
+   "match": "^(en|ja)/mcp/desktop(/|\\.md)",
+   "products": [
+    "desktop-mcp"
+   ]
+  }
+ ],
+ "products": {
+  "desktop-mcp": {
+   "tools": {
+    "get_environment": {
+     "args": [],
+     "required": [],
+     "enums": []
+    },
+    "list_projects": {
+     "args": [
+      "limit_projects"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "ask_project": {
+     "args": [
+      "hint"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "get_project": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "search_projects": {
+     "args": [
+      "limit_matches_per_project",
+      "limit_projects",
+      "query"
+     ],
+     "required": [
+      "query"
+     ],
+     "enums": []
+    },
+    "search_server_projects": {
+     "args": [
+      "offset",
+      "query",
+      "scope",
+      "team"
+     ],
+     "required": [],
+     "enums": [
+      "all",
+      "mine",
+      "my_teams",
+      "shared"
+     ]
+    },
+    "locate_published_source": {
+     "args": [
+      "item"
+     ],
+     "required": [
+      "item"
+     ],
+     "enums": []
+    },
+    "import_project": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "url"
+     ],
+     "required": [
+      "url"
+     ],
+     "enums": []
+    },
+    "open_project": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "safe_mode"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_project": {
+     "args": [
+      "copy",
+      "description",
+      "execution_id",
+      "idempotency_key",
+      "import_path",
+      "name",
+      "project_id"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "close_project": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "reopen"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_r_packages": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "add_r_package": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "file_path",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_r_package": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "restore_project_history": {
+     "args": [
+      "commit",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "commit",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "edit_wrangling_steps": {
+     "args": [
+      "action",
+      "before_step",
+      "comment",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "step",
+      "steps",
+      "title"
+     ],
+     "required": [
+      "action",
+      "dataframe_id",
+      "project_id"
+     ],
+     "enums": [
+      "annotate",
+      "cache",
+      "clear_cache",
+      "disable",
+      "enable",
+      "group",
+      "move",
+      "refresh_cache",
+      "ungroup"
+     ]
+    },
+    "preview_wrangling_steps": {
+     "args": [
+      "changes",
+      "check_downstream",
+      "command",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "thresholds"
+     ],
+     "required": [
+      "changes",
+      "dataframe_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "apply_wrangling_preview": {
+     "args": [
+      "changes",
+      "execution_id",
+      "idempotency_key",
+      "placement_rationales",
+      "preview_token",
+      "project_id",
+      "proposal",
+      "reasons"
+     ],
+     "required": [
+      "preview_token",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_ai_proposals": {
+     "args": [
+      "dataframe_id",
+      "include_evidence",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "update_ai_proposal": {
+     "args": [
+      "after_count",
+      "before_count",
+      "checked_at",
+      "data_version",
+      "execution_id",
+      "idempotency_key",
+      "issueId",
+      "note",
+      "project_id",
+      "proposal_id",
+      "result",
+      "verification"
+     ],
+     "required": [
+      "project_id",
+      "proposal_id",
+      "verification"
+     ],
+     "enums": [
+      "not_resolved",
+      "partially_resolved",
+      "resolved"
+     ]
+    },
+    "copy_wrangling_steps": {
+     "args": [
+      "before_step",
+      "confirmed_by_user",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "steps",
+      "to_dataframe_id",
+      "to_project_id"
+     ],
+     "required": [
+      "dataframe_id",
+      "project_id",
+      "steps"
+     ],
+     "enums": []
+    },
+    "manage_data_frame": {
+     "args": [
+      "action",
+      "code",
+      "comment",
+      "confirmed_by_user",
+      "dataframe_id",
+      "execution_id",
+      "file_name",
+      "folder",
+      "idempotency_key",
+      "include_referenced",
+      "item_id",
+      "name",
+      "path",
+      "project_id",
+      "script",
+      "sort",
+      "step",
+      "to_project_id",
+      "type",
+      "with_steps"
+     ],
+     "required": [
+      "action",
+      "project_id"
+     ],
+     "enums": [
+      "copy",
+      "create_folder",
+      "create_script",
+      "dataframe",
+      "date_asc",
+      "date_desc",
+      "export",
+      "import",
+      "move",
+      "name_asc",
+      "name_desc",
+      "r_script",
+      "reimport",
+      "rename",
+      "rename_folder",
+      "rename_script",
+      "save_step_as",
+      "script",
+      "sort"
+     ]
+    },
+    "get_step_diagram": {
+     "args": [
+      "action",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "step"
+     ],
+     "required": [
+      "action",
+      "dataframe_id",
+      "project_id"
+     ],
+     "enums": [
+      "get",
+      "open",
+      "summary_prompt"
+     ]
+    },
+    "publish_project": {
+     "args": [
+      "action",
+      "change_description",
+      "confirmed_by_user",
+      "convert_to_git",
+      "description",
+      "execution_id",
+      "idempotency_key",
+      "limit",
+      "notify_team",
+      "offset",
+      "overwrite",
+      "project_id",
+      "tags",
+      "team",
+      "title"
+     ],
+     "required": [
+      "action",
+      "project_id"
+     ],
+     "enums": [
+      "changes",
+      "history",
+      "publish",
+      "unpublish"
+     ]
+    },
+    "get_execution": {
+     "args": [
+      "execution_id",
+      "operation_id",
+      "wait_ms"
+     ],
+     "required": [
+      "execution_id"
+     ],
+     "enums": []
+    },
+    "cancel_execution": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "operation_id",
+      "project_id"
+     ],
+     "required": [
+      "execution_id",
+      "operation_id"
+     ],
+     "enums": []
+    },
+    "rerun_artifact": {
+     "args": [
+      "artifact_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "reimport_sources",
+      "type"
+     ],
+     "required": [
+      "artifact_id",
+      "project_id",
+      "type"
+     ],
+     "enums": [
+      "analytics",
+      "chart",
+      "dashboard"
+     ]
+    },
+    "get_project_status": {
+     "args": [
+      "project_id",
+      "wait_ms"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_data_frames": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_data_frame": {
+     "args": [
+      "dataFrameId",
+      "project_id",
+      "rows"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "profile_data_frame": {
+     "args": [
+      "columns",
+      "dataFrameId",
+      "project_id",
+      "step"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_chart": {
+     "args": [
+      "chartId",
+      "project_id",
+      "showInView"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_analytics": {
+     "args": [
+      "analyticsId",
+      "outputType",
+      "outputTypes",
+      "project_id"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_guide": {
+     "args": [
+      "project_id",
+      "tool",
+      "topic"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "preview_data_frame": {
+     "args": [
+      "dataFrameId",
+      "limit",
+      "project_id",
+      "step"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "search_artifacts": {
+     "args": [
+      "limit",
+      "project_id",
+      "query",
+      "types"
+     ],
+     "required": [
+      "project_id",
+      "query"
+     ],
+     "enums": [
+      "analytics",
+      "chart",
+      "dataframe",
+      "folder",
+      "note",
+      "script",
+      "step",
+      "variable"
+     ]
+    },
+    "get_lineage": {
+     "args": [
+      "id",
+      "project_id",
+      "type"
+     ],
+     "required": [
+      "id",
+      "project_id",
+      "type"
+     ],
+     "enums": [
+      "analytics",
+      "chart",
+      "dataframe",
+      "note"
+     ]
+    },
+    "get_chart_data": {
+     "args": [
+      "chartId",
+      "limit",
+      "project_id",
+      "selection"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_chart_image": {
+     "args": [
+      "aspectRatio",
+      "chartId",
+      "height",
+      "perRepeat",
+      "project_id",
+      "scale",
+      "width"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": [
+      "16:9",
+      "1:1",
+      "3:2",
+      "4:3"
+     ]
+    },
+    "export_chart_data": {
+     "args": [
+      "chartId",
+      "delimiter",
+      "execution_id",
+      "file_name",
+      "format",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": [
+      "\t",
+      " ",
+      ",",
+      "-",
+      ";",
+      "csv",
+      "json",
+      "parquet",
+      "rdata",
+      "rds",
+      "xlsx"
+     ]
+    },
+    "export_note_html": {
+     "args": [
+      "execution_id",
+      "file_name",
+      "format",
+      "idempotency_key",
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": [
+      "edf",
+      "html",
+      "word"
+     ]
+    },
+    "export_dashboard_html": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "export_note_pdf": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "export_dashboard_pdf": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_result_as_dataframe": {
+     "args": [
+      "analyticsId",
+      "chartId",
+      "dataFrameName",
+      "execution_id",
+      "folder",
+      "idempotency_key",
+      "outputId",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameName",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_chart": {
+     "args": [
+      "axes",
+      "dataFrame",
+      "dataFrameId",
+      "description",
+      "execution_id",
+      "filters",
+      "idempotency_key",
+      "marker",
+      "project_id",
+      "settings",
+      "step",
+      "title"
+     ],
+     "required": [
+      "axes",
+      "marker",
+      "project_id"
+     ],
+     "enums": [
+      "area",
+      "bar",
+      "boxplot",
+      "bubble",
+      "contour",
+      "densityplot",
+      "easymap",
+      "errbar",
+      "errbar-agg",
+      "geojson",
+      "heatmap",
+      "hist",
+      "line",
+      "map",
+      "maphmap",
+      "pie",
+      "pivot",
+      "r-custom",
+      "r-wordcloud",
+      "radar",
+      "sankey",
+      "scatter",
+      "singlevalue",
+      "summarytable",
+      "table",
+      "treemap",
+      "violin"
+     ]
+    },
+    "update_chart": {
+     "args": [
+      "axes",
+      "chartId",
+      "column",
+      "comment",
+      "exclude",
+      "execution_id",
+      "expected_revision",
+      "filters",
+      "idempotency_key",
+      "keepOnly",
+      "marker",
+      "operator",
+      "parameter",
+      "parameterFilters",
+      "project_id",
+      "run",
+      "settings",
+      "step",
+      "title"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": [
+      "area",
+      "bar",
+      "boxplot",
+      "bubble",
+      "contour",
+      "densityplot",
+      "easymap",
+      "errbar",
+      "errbar-agg",
+      "geojson",
+      "heatmap",
+      "hist",
+      "line",
+      "map",
+      "maphmap",
+      "pie",
+      "pivot",
+      "r-custom",
+      "r-wordcloud",
+      "radar",
+      "sankey",
+      "scatter",
+      "singlevalue",
+      "summarytable",
+      "table",
+      "treemap",
+      "violin"
+     ]
+    },
+    "copy_chart": {
+     "args": [
+      "chartId",
+      "dataFrameId",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "title"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_charts": {
+     "args": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_analytics": {
+     "args": [
+      "analysisType",
+      "colorBy",
+      "column",
+      "dataFrame",
+      "dataFrameId",
+      "execution_id",
+      "filters",
+      "func",
+      "idempotency_key",
+      "outputSettings",
+      "project_id",
+      "repeatBy",
+      "settings",
+      "slots",
+      "title"
+     ],
+     "required": [
+      "analysisType",
+      "project_id",
+      "slots"
+     ],
+     "enums": []
+    },
+    "list_analytics": {
+     "args": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_wrangling_step": {
+     "args": [
+      "column",
+      "command",
+      "createBranch",
+      "dataFrame",
+      "dataFrameId",
+      "description",
+      "execute",
+      "execution_id",
+      "fromStep",
+      "idempotency_key",
+      "insertPosition",
+      "issue",
+      "kind",
+      "label",
+      "name",
+      "params",
+      "project_id",
+      "reason",
+      "saveWithError",
+      "side",
+      "stepName",
+      "steps",
+      "summary"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "add_prediction",
+      "add_row",
+      "after",
+      "arrange",
+      "augment",
+      "augment_kmeans",
+      "before",
+      "bin",
+      "bind_cols",
+      "build_coxph",
+      "build_glm",
+      "build_kmeans",
+      "build_kmeans.kv",
+      "build_lm",
+      "build_lr",
+      "build_model",
+      "build_multinom",
+      "case_when",
+      "clean_names",
+      "complete",
+      "convert_to_NA",
+      "count",
+      "create_weight_column",
+      "date_format",
+      "distinct",
+      "do_anomaly_detection",
+      "do_apriori",
+      "do_bayes_ab",
+      "do_chisq.test",
+      "do_cmdscale",
+      "do_cor",
+      "do_cor.kv",
+      "do_cosine_sim.kv",
+      "do_dist",
+      "do_dist.kv",
+      "do_ngram",
+      "do_prophet",
+      "do_roc",
+      "do_survfit",
+      "do_svd",
+      "do_svd.kv",
+      "do_t.test",
+      "do_tfidf",
+      "do_tokenize",
+      "do_tokenize_icu",
+      "do_var.test",
+      "drop_na",
+      "duplicate_keys",
+      "evaluate_binary",
+      "evaluate_multi",
+      "evaluate_regression",
+      "exp_balance",
+      "exp_bayes_ab",
+      "exp_combine_multiple_answers",
+      "exp_custom",
+      "exp_multiple_answers_to_longer",
+      "exp_pivot",
+      "exp_ts_cluster",
+      "expand",
+      "fill",
+      "filter",
+      "get_dupes",
+      "glance",
+      "group_by",
+      "hoist",
+      "inconsistent_labels",
+      "intersect",
+      "join",
+      "missing",
+      "model_anova",
+      "model_coef",
+      "model_stats",
+      "mutate",
+      "mutate_group",
+      "mutate_multiple",
+      "nest",
+      "one_hot",
+      "other",
+      "outliers",
+      "pair_count",
+      "pivot_longer",
+      "pivot_wider",
+      "predict",
+      "prediction",
+      "prediction_binary",
+      "prediction_coxph",
+      "prediction_survfit",
+      "recode",
+      "remove_empty",
+      "rename",
+      "rename_with",
+      "reorder_cols",
+      "row_as_header",
+      "sample_frac",
+      "sample_rows",
+      "select",
+      "separate",
+      "separate_japanese_address",
+      "separate_rows",
+      "set_factor_levels",
+      "set_operation",
+      "setdiff",
+      "slice",
+      "summarize",
+      "summarize_group",
+      "text_wrangling",
+      "tidy",
+      "top_n",
+      "type_convert",
+      "type_mismatch",
+      "ungroup",
+      "union",
+      "unite",
+      "unnest",
+      "unnest_longer",
+      "unnest_wider"
+     ]
+    },
+    "ai_wrangle": {
+     "args": [
+      "answer",
+      "dataFrameId",
+      "dataFrames",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "prompt",
+      "run",
+      "sampleSize",
+      "script"
+     ],
+     "required": [
+      "project_id",
+      "prompt"
+     ],
+     "enums": []
+    },
+    "list_created_artifacts": {
+     "args": [
+      "kind",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "analytics",
+      "branch",
+      "chart",
+      "wrangling_step"
+     ]
+    },
+    "list_notes": {
+     "args": [
+      "folder",
+      "limit",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_note": {
+     "args": [
+      "matchCase",
+      "note_id",
+      "project_id",
+      "search"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "select_data_frame": {
+     "args": [
+      "dataFrame",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dataFrame",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "open_chart": {
+     "args": [
+      "chartId",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "open_note": {
+     "args": [
+      "action",
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id",
+      "reimport",
+      "title"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": [
+      "browser",
+      "close",
+      "duplicate",
+      "open",
+      "refresh"
+     ]
+    },
+    "create_note": {
+     "args": [
+      "execution_id",
+      "folder",
+      "idempotency_key",
+      "markdown",
+      "project_id",
+      "settings",
+      "title"
+     ],
+     "required": [
+      "markdown",
+      "project_id",
+      "title"
+     ],
+     "enums": []
+    },
+    "update_note": {
+     "args": [
+      "base_rev",
+      "edits",
+      "execution_id",
+      "expected_revision",
+      "find",
+      "idempotency_key",
+      "markdown",
+      "matchCase",
+      "mode",
+      "new",
+      "note_id",
+      "old",
+      "project_id",
+      "replace",
+      "settings",
+      "title",
+      "with"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": [
+      "append",
+      "replace"
+     ]
+    },
+    "list_chart_maps": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "install_chart_map": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_chart_settings": {
+     "args": [
+      "marker",
+      "project_id",
+      "search",
+      "section",
+      "setting"
+     ],
+     "required": [
+      "marker",
+      "project_id"
+     ],
+     "enums": [
+      "area",
+      "bar",
+      "boxplot",
+      "bubble",
+      "contour",
+      "densityplot",
+      "easymap",
+      "errbar",
+      "errbar-agg",
+      "geojson",
+      "heatmap",
+      "hist",
+      "line",
+      "map",
+      "maphmap",
+      "pie",
+      "pivot",
+      "r-custom",
+      "r-wordcloud",
+      "radar",
+      "sankey",
+      "scatter",
+      "singlevalue",
+      "summarytable",
+      "table",
+      "treemap",
+      "violin"
+     ]
+    },
+    "get_chart_summary_prompt": {
+     "args": [
+      "chartId",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_chart_ai_summary": {
+     "args": [
+      "chartId",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "summary"
+     ],
+     "required": [
+      "chartId",
+      "project_id",
+      "summary"
+     ],
+     "enums": []
+    },
+    "delete_chart": {
+     "args": [
+      "chartId",
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_analytics_templates": {
+     "args": [
+      "all",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_analytics_template": {
+     "args": [
+      "analysisType",
+      "id",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_analytics_summary_prompt": {
+     "args": [
+      "analyticsId",
+      "project_id"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_analytics_ai_summary": {
+     "args": [
+      "analyticsId",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "summary"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id",
+      "summary"
+     ],
+     "enums": []
+    },
+    "update_analytics": {
+     "args": [
+      "analysisType",
+      "analyticsId",
+      "colorBy",
+      "column",
+      "comment",
+      "dataFrame",
+      "dataFrameId",
+      "execution_id",
+      "expected_revision",
+      "filters",
+      "func",
+      "idempotency_key",
+      "outputSettings",
+      "project_id",
+      "repeatBy",
+      "settings",
+      "slots",
+      "step",
+      "title"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_analytics": {
+     "args": [
+      "analyticsId",
+      "confirmed_by_user",
+      "dataFrame",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_wrangling_command": {
+     "args": [
+      "columnType",
+      "command",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_data_source_params": {
+     "args": [
+      "project_id",
+      "type"
+     ],
+     "required": [
+      "project_id",
+      "type"
+     ],
+     "enums": [
+      "access",
+      "athena",
+      "aurora",
+      "dbiodbc",
+      "dremio",
+      "fredr",
+      "github",
+      "intercom",
+      "mailchimp",
+      "mongodb",
+      "mssqlserver",
+      "mysql",
+      "neo4j",
+      "odbc",
+      "oracle",
+      "oracle_oci",
+      "postgres",
+      "presto",
+      "redshift",
+      "rodbc",
+      "salesforce_sql",
+      "sftp",
+      "snowflake",
+      "sqlserver",
+      "stripe",
+      "teradata",
+      "tidyquant",
+      "treasuredata",
+      "vertica"
+     ]
+    },
+    "list_sftp_files": {
+     "args": [
+      "connection_id",
+      "folder",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_summary_view": {
+     "args": [
+      "columnKeyword",
+      "columnKeywordMatch",
+      "columnTypes",
+      "highlight",
+      "mode",
+      "project_id",
+      "rowFilter",
+      "sortBy",
+      "sortOrder",
+      "targetColumn"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "asc",
+      "auc",
+      "character",
+      "contains",
+      "cor",
+      "correlation",
+      "date",
+      "desc",
+      "endsWith",
+      "factor",
+      "highlight",
+      "logical",
+      "name",
+      "numeric",
+      "others",
+      "position",
+      "posix",
+      "pvalue",
+      "r2",
+      "startsWith",
+      "summary"
+     ]
+    },
+    "create_branch": {
+     "args": [
+      "dataFrame",
+      "description",
+      "execution_id",
+      "fromStep",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "move_branch": {
+     "args": [
+      "branch",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "toStep"
+     ],
+     "required": [
+      "branch",
+      "project_id",
+      "toStep"
+     ],
+     "enums": []
+    },
+    "delete_branch": {
+     "args": [
+      "branch",
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "branch",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_data_frame": {
+     "args": [
+      "acknowledged_ids",
+      "confirmed_by_user",
+      "dataFrameId",
+      "delete_contents",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameId",
+      "delete_contents",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "set_step_disabled": {
+     "args": [
+      "dataFrame",
+      "disabled",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "stepName"
+     ],
+     "required": [
+      "disabled",
+      "project_id",
+      "stepName"
+     ],
+     "enums": []
+    },
+    "set_step_cache": {
+     "args": [
+      "action",
+      "dataFrame",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "stepName"
+     ],
+     "required": [
+      "action",
+      "project_id",
+      "stepName"
+     ],
+     "enums": [
+      "cache",
+      "refresh",
+      "remove"
+     ]
+    },
+    "delete_wrangling_step": {
+     "args": [
+      "confirmed_by_user",
+      "count",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "mode",
+      "project_id",
+      "publish_marker_target_step_id",
+      "stepName"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "from_here",
+      "single"
+     ]
+    },
+    "execute_r_script": {
+     "args": [
+      "dataFrameId",
+      "execution_id",
+      "idempotency_key",
+      "limit",
+      "metric_name",
+      "offset",
+      "project_id",
+      "r_script",
+      "retrieve_result"
+     ],
+     "required": [
+      "project_id",
+      "r_script"
+     ],
+     "enums": []
+    },
+    "lookup_reference": {
+     "args": [
+      "intent",
+      "language",
+      "project_id",
+      "query"
+     ],
+     "required": [
+      "project_id",
+      "query"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "identify_data_source": {
+     "args": [
+      "data_source",
+      "intent",
+      "project_id"
+     ],
+     "required": [
+      "data_source",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "request_connection_creation": {
+     "args": [
+      "connName",
+      "connType",
+      "connectionId",
+      "dbType",
+      "default",
+      "encrypt",
+      "fields",
+      "forceNew",
+      "help",
+      "intent",
+      "key",
+      "label",
+      "migrateFromConnectionId",
+      "options",
+      "placeholder",
+      "project_id",
+      "required",
+      "secret",
+      "type",
+      "value"
+     ],
+     "required": [
+      "connType",
+      "dbType",
+      "fields",
+      "project_id"
+     ],
+     "enums": [
+      "boolean",
+      "password",
+      "select",
+      "text",
+      "url"
+     ]
+    },
+    "list_pdf_tables": {
+     "args": [
+      "install_docling",
+      "intent",
+      "pdf_path",
+      "project_id"
+     ],
+     "required": [
+      "pdf_path",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "extract_pdf_tables": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "install_docling",
+      "intent",
+      "pdf_path",
+      "project_id",
+      "table_index"
+     ],
+     "required": [
+      "pdf_path",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "lookup_connection": {
+     "args": [
+      "intent",
+      "project_id",
+      "query"
+     ],
+     "required": [
+      "project_id",
+      "query"
+     ],
+     "enums": []
+    },
+    "read_file_header": {
+     "args": [
+      "encoding",
+      "file_path",
+      "head_bytes",
+      "intent",
+      "project_id"
+     ],
+     "required": [
+      "file_path",
+      "project_id"
+     ],
+     "enums": [
+      "auto",
+      "shift_jis",
+      "utf-8"
+     ]
+    },
+    "search_schema": {
+     "args": [
+      "collection_id",
+      "collection_name",
+      "connection_id",
+      "intent",
+      "path",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "sample_collections": {
+     "args": [
+      "collection_names",
+      "connection_id",
+      "force",
+      "intent",
+      "project_id",
+      "sample_size"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_schema_info": {
+     "args": [
+      "account",
+      "aiDescription",
+      "collections",
+      "columns",
+      "connection_id",
+      "description",
+      "execution_id",
+      "grain",
+      "group",
+      "id",
+      "idempotency_key",
+      "intent",
+      "location",
+      "name",
+      "namespaces",
+      "path",
+      "project_id",
+      "purpose",
+      "replace_collections",
+      "server_version"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_schema_nodes": {
+     "args": [
+      "connection_id",
+      "intent",
+      "path",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_data_source": {
+     "args": [
+      "col_types",
+      "connection_id",
+      "connection_ids",
+      "dataFrameName",
+      "description",
+      "execution_id",
+      "file",
+      "folder",
+      "idempotency_key",
+      "params",
+      "project_id",
+      "r_script",
+      "sheet",
+      "source",
+      "title",
+      "type"
+     ],
+     "required": [
+      "dataFrameName",
+      "project_id"
+     ],
+     "enums": [
+      "access",
+      "athena",
+      "aurora",
+      "azure",
+      "complexjson",
+      "dbiodbc",
+      "dremio",
+      "fredr",
+      "free_text",
+      "github",
+      "googlecloudstorage",
+      "googledrive",
+      "googlesheet",
+      "intercom",
+      "local_catalog",
+      "mailchimp",
+      "mongodb",
+      "mssqlserver",
+      "mysql",
+      "neo4j",
+      "odbc",
+      "oracle",
+      "oracle_oci",
+      "postgres",
+      "presto",
+      "raw_lines",
+      "redshift",
+      "remotejson",
+      "rodbc",
+      "s3",
+      "salesforce_sql",
+      "server_catalog",
+      "sftp",
+      "snowflake",
+      "sqlserver",
+      "stripe",
+      "teradata",
+      "tidyquant",
+      "treasuredata",
+      "vertica",
+      "webscrape"
+     ]
+    },
+    "replace_data_source": {
+     "args": [
+      "connection_id",
+      "connection_ids",
+      "dataFrameId",
+      "execution_id",
+      "file",
+      "idempotency_key",
+      "params",
+      "project_id",
+      "r_script",
+      "sheet",
+      "source",
+      "type"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": [
+      "access",
+      "athena",
+      "aurora",
+      "dbiodbc",
+      "dremio",
+      "fredr",
+      "github",
+      "intercom",
+      "mailchimp",
+      "mongodb",
+      "mssqlserver",
+      "mysql",
+      "neo4j",
+      "odbc",
+      "oracle",
+      "oracle_oci",
+      "postgres",
+      "presto",
+      "redshift",
+      "rodbc",
+      "salesforce_sql",
+      "sftp",
+      "snowflake",
+      "sqlserver",
+      "stripe",
+      "teradata",
+      "tidyquant",
+      "treasuredata",
+      "vertica"
+     ]
+    },
+    "ask_note_ai": {
+     "args": [
+      "action",
+      "audience",
+      "execution_id",
+      "idempotency_key",
+      "language",
+      "length",
+      "markdown",
+      "note_id",
+      "project_id",
+      "prompt",
+      "readingLevel",
+      "tone"
+     ],
+     "required": [
+      "action",
+      "project_id"
+     ],
+     "enums": [
+      "analysis_report",
+      "change_tone",
+      "custom",
+      "fix_spelling_and_grammar",
+      "improve_writing",
+      "make_it_shorter",
+      "simplify",
+      "summarize",
+      "translate"
+     ]
+    },
+    "delete_note": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "publish_note": {
+     "args": [
+      "changeDescription",
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id",
+      "tags",
+      "team"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_dashboards": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_dashboard": {
+     "args": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_dashboard_image": {
+     "args": [
+      "dashboard_id",
+      "page",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_note_image": {
+     "args": [
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "validate_dashboard": {
+     "args": [
+      "analytics",
+      "chart",
+      "columns",
+      "description",
+      "height",
+      "mode",
+      "name",
+      "outputType",
+      "pages",
+      "panels",
+      "project_id",
+      "rows",
+      "settings",
+      "text",
+      "title",
+      "titleColor",
+      "titleFontFamily",
+      "titleFontSize",
+      "variables",
+      "width"
+     ],
+     "required": [
+      "pages",
+      "project_id",
+      "title"
+     ],
+     "enums": [
+      "fit",
+      "monospace",
+      "sans-serif",
+      "scroll",
+      "serif"
+     ]
+    },
+    "create_dashboard": {
+     "args": [
+      "analytics",
+      "chart",
+      "columns",
+      "description",
+      "execution_id",
+      "height",
+      "idempotency_key",
+      "mode",
+      "name",
+      "outputType",
+      "pages",
+      "panels",
+      "project_id",
+      "rows",
+      "settings",
+      "text",
+      "title",
+      "titleColor",
+      "titleFontFamily",
+      "titleFontSize",
+      "variables",
+      "width"
+     ],
+     "required": [
+      "pages",
+      "project_id",
+      "title"
+     ],
+     "enums": [
+      "fit",
+      "monospace",
+      "sans-serif",
+      "scroll",
+      "serif"
+     ]
+    },
+    "update_dashboard": {
+     "args": [
+      "analytics",
+      "base_rev",
+      "chart",
+      "columns",
+      "content",
+      "dashboard_id",
+      "description",
+      "edit_panel",
+      "edits",
+      "execution_id",
+      "field",
+      "height",
+      "idempotency_key",
+      "mode",
+      "name",
+      "new",
+      "old",
+      "outputType",
+      "page",
+      "pages",
+      "panel",
+      "panel_id",
+      "panels",
+      "project_id",
+      "row",
+      "rows",
+      "section",
+      "settings",
+      "text",
+      "title",
+      "titleColor",
+      "titleFontFamily",
+      "titleFontSize",
+      "variables",
+      "width"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": [
+      "columns",
+      "fit",
+      "headers",
+      "monospace",
+      "rows",
+      "sans-serif",
+      "scroll",
+      "serif",
+      "text",
+      "title"
+     ]
+    },
+    "select_dashboard_parameter": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id",
+      "value"
+     ],
+     "required": [
+      "dashboard_id",
+      "name",
+      "project_id",
+      "value"
+     ],
+     "enums": []
+    },
+    "delete_dashboard": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "publish_dashboard": {
+     "args": [
+      "changeDescription",
+      "confirmed_by_user",
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "tags",
+      "team"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "publish_data_frame": {
+     "args": [
+      "as_new",
+      "changeDescription",
+      "confirmed_by_user",
+      "dataFrameId",
+      "execution_id",
+      "idempotency_key",
+      "move_from_step",
+      "project_id",
+      "stepName",
+      "tags",
+      "team"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_parameters": {
+     "args": [
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_session_parameters": {
+     "args": [
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_parameter": {
+     "args": [
+      "allValuesType",
+      "displayName",
+      "emptyValueType",
+      "execution_id",
+      "folder",
+      "idempotency_key",
+      "input",
+      "lovWidgetType",
+      "max",
+      "min",
+      "multivalued",
+      "name",
+      "options",
+      "optionsDataFrameName",
+      "optionsDateNValue",
+      "optionsDateValueType",
+      "optionsDisplayNameColumnName",
+      "optionsDynamic",
+      "optionsTransformName",
+      "optionsType",
+      "optionsValueColumnName",
+      "project_id",
+      "step",
+      "supportIgnore",
+      "type",
+      "useAllValuesAsDefaultValues",
+      "useDisplayName",
+      "useEmptyAsDefaultValue",
+      "useSpecificLabelColumn",
+      "value",
+      "valueScope"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": [
+      "Date",
+      "NA",
+      "NULL",
+      "POSIXct",
+      "all",
+      "character",
+      "checkbox",
+      "dataframe",
+      "dropdown",
+      "empty",
+      "field",
+      "first_day_of_month",
+      "first_day_of_n_months_ago",
+      "global",
+      "last_day_of_month",
+      "last_day_of_n_months_ago",
+      "list",
+      "logical",
+      "lov",
+      "manual",
+      "max_date",
+      "min_date",
+      "next_day",
+      "next_month",
+      "next_n_days",
+      "next_n_months",
+      "next_n_weeks",
+      "next_week",
+      "numeric",
+      "predefined",
+      "previous_day",
+      "previous_month",
+      "previous_n_days",
+      "previous_n_months",
+      "previous_n_weeks",
+      "previous_week",
+      "radio",
+      "range",
+      "slider",
+      "specific_date",
+      "today"
+     ]
+    },
+    "rename_parameter": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "new_name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "new_name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_parameter": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_connections": {
+     "args": [
+      "connection_id",
+      "detail",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "validate_connection": {
+     "args": [
+      "id",
+      "project_id"
+     ],
+     "required": [
+      "id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_connection": {
+     "args": [
+      "connType",
+      "connection_id",
+      "execution_id",
+      "fields",
+      "help",
+      "idempotency_key",
+      "key",
+      "label",
+      "name",
+      "placeholder",
+      "project_id",
+      "required",
+      "secret",
+      "type"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "boolean",
+      "password",
+      "select",
+      "text",
+      "url"
+     ]
+    },
+    "delete_connection": {
+     "args": [
+      "connection_id",
+      "execution_id",
+      "force",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_published": {
+     "args": [
+      "project_id",
+      "verify"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_teams": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "unpublish": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "read_catalog": {
+     "args": [
+      "include",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "analytics",
+      "charts",
+      "dashboards",
+      "dataFrames",
+      "notes",
+      "parameters"
+     ]
+    },
+    "get_project_history": {
+     "args": [
+      "limit",
+      "project_id",
+      "query"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "diagnose_project_history": {
+     "args": [
+      "max_commits",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_system_settings": {
+     "args": [
+      "keys",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "update_system_settings": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "round_mode",
+      "settings"
+     ],
+     "required": [
+      "project_id",
+      "settings"
+     ],
+     "enums": [
+      "half_down",
+      "half_even",
+      "half_up"
+     ]
+    },
+    "get_dictionaries": {
+     "args": [
+      "dictionary_id",
+      "project_id",
+      "type"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "compound",
+      "stopword"
+     ]
+    },
+    "save_dictionary": {
+     "args": [
+      "dictionary_id",
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "mode",
+      "project_id",
+      "type",
+      "words"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "append",
+      "compound",
+      "replace",
+      "stopword"
+     ]
+    },
+    "get_palettes": {
+     "args": [
+      "palette_id",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_palette": {
+     "args": [
+      "colors",
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "palette_id",
+      "project_id",
+      "textColors"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_palette": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "palette_id",
+      "project_id"
+     ],
+     "required": [
+      "palette_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_ai_function_presets": {
+     "args": [
+      "id",
+      "project_id",
+      "title"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_ai_function_templates": {
+     "args": [
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_ai_function_template": {
+     "args": [
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "prompt",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_ai_function_template": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id",
+      "template_id"
+     ],
+     "enums": []
+    },
+    "get_note_prompt_templates": {
+     "args": [
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_note_prompt_template": {
+     "args": [
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "prompt",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_note_prompt_template": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id",
+      "template_id"
+     ],
+     "enums": []
+    },
+    "search_catalog": {
+     "args": [
+      "limit",
+      "offset",
+      "query"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "fetch_catalog_item": {
+     "args": [
+      "id",
+      "language"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "get_catalog_schema": {
+     "args": [
+      "column_query",
+      "columns",
+      "detail",
+      "id",
+      "language",
+      "project_id",
+      "url"
+     ],
+     "required": [],
+     "enums": [
+      "compact",
+      "en",
+      "full",
+      "ja",
+      "light"
+     ]
+    },
+    "preview_catalog_data": {
+     "args": [
+      "id",
+      "limit",
+      "offset",
+      "project_id",
+      "url"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "query_catalog_data": {
+     "args": [
+      "alias",
+      "allow_many_to_many",
+      "column",
+      "columns",
+      "dataset_id",
+      "datasets",
+      "dimensions",
+      "filters",
+      "id",
+      "include_answer_context",
+      "joins",
+      "language",
+      "left_alias",
+      "left_column",
+      "limit",
+      "metrics",
+      "mode",
+      "on",
+      "right_alias",
+      "right_column",
+      "root_alias",
+      "sort",
+      "source_filters",
+      "type"
+     ],
+     "required": [
+      "mode"
+     ],
+     "enums": [
+      "aggregate",
+      "en",
+      "ja",
+      "rows"
+     ]
+    },
+    "update_catalog_item": {
+     "args": [
+      "column_descriptions",
+      "confirmed_by_user",
+      "description",
+      "execution_id",
+      "id",
+      "idempotency_key",
+      "name"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "delete_catalog_item": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "id",
+      "idempotency_key"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "get_catalog_schedule": {
+     "args": [
+      "id"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "set_catalog_schedule": {
+     "args": [
+      "confirmed_by_user",
+      "day_of_month",
+      "day_of_week",
+      "days",
+      "end_date",
+      "every",
+      "execution_id",
+      "hour",
+      "hours",
+      "id",
+      "idempotency_key",
+      "minute",
+      "notify",
+      "on_error",
+      "on_success",
+      "schedule",
+      "skip_if_no_rows",
+      "time_zone",
+      "type"
+     ],
+     "required": [
+      "id",
+      "schedule"
+     ],
+     "enums": [
+      "L",
+      "daily",
+      "everyday",
+      "hourly",
+      "minutely",
+      "monthly",
+      "none",
+      "weekdays",
+      "weekly"
+     ]
+    },
+    "publish_file_to_catalog": {
+     "args": [
+      "confirmed_by_user",
+      "delimiter",
+      "description",
+      "encoding",
+      "execution_id",
+      "file_path",
+      "has_header",
+      "idempotency_key",
+      "sheet",
+      "skip_rows",
+      "tags",
+      "title"
+     ],
+     "required": [
+      "file_path"
+     ],
+     "enums": []
+    }
+   },
+   "gone": [],
+   "goneFlags": [],
+   "goneCommands": []
+  },
+  "desktop-cli": {
+   "tools": {
+    "get_environment": {
+     "args": [],
+     "required": [],
+     "enums": []
+    },
+    "list_projects": {
+     "args": [
+      "limit_projects"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "ask_project": {
+     "args": [
+      "hint"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "get_project": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "search_projects": {
+     "args": [
+      "limit_matches_per_project",
+      "limit_projects",
+      "query"
+     ],
+     "required": [
+      "query"
+     ],
+     "enums": []
+    },
+    "search_server_projects": {
+     "args": [
+      "offset",
+      "query",
+      "scope",
+      "team"
+     ],
+     "required": [],
+     "enums": [
+      "all",
+      "mine",
+      "my_teams",
+      "shared"
+     ]
+    },
+    "locate_published_source": {
+     "args": [
+      "item"
+     ],
+     "required": [
+      "item"
+     ],
+     "enums": []
+    },
+    "import_project": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "url"
+     ],
+     "required": [
+      "url"
+     ],
+     "enums": []
+    },
+    "open_project": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "safe_mode"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_project": {
+     "args": [
+      "copy",
+      "description",
+      "execution_id",
+      "idempotency_key",
+      "import_path",
+      "name",
+      "project_id"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "close_project": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "reopen"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_r_packages": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "add_r_package": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "file_path",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_r_package": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "restore_project_history": {
+     "args": [
+      "commit",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "commit",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "edit_wrangling_steps": {
+     "args": [
+      "action",
+      "before_step",
+      "comment",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "step",
+      "steps",
+      "title"
+     ],
+     "required": [
+      "action",
+      "dataframe_id",
+      "project_id"
+     ],
+     "enums": [
+      "annotate",
+      "cache",
+      "clear_cache",
+      "disable",
+      "enable",
+      "group",
+      "move",
+      "refresh_cache",
+      "ungroup"
+     ]
+    },
+    "preview_wrangling_steps": {
+     "args": [
+      "changes",
+      "check_downstream",
+      "command",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "thresholds"
+     ],
+     "required": [
+      "changes",
+      "dataframe_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "apply_wrangling_preview": {
+     "args": [
+      "changes",
+      "execution_id",
+      "idempotency_key",
+      "placement_rationales",
+      "preview_token",
+      "project_id",
+      "proposal",
+      "reasons"
+     ],
+     "required": [
+      "preview_token",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_ai_proposals": {
+     "args": [
+      "dataframe_id",
+      "include_evidence",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "update_ai_proposal": {
+     "args": [
+      "after_count",
+      "before_count",
+      "checked_at",
+      "data_version",
+      "execution_id",
+      "idempotency_key",
+      "issueId",
+      "note",
+      "project_id",
+      "proposal_id",
+      "result",
+      "verification"
+     ],
+     "required": [
+      "project_id",
+      "proposal_id",
+      "verification"
+     ],
+     "enums": [
+      "not_resolved",
+      "partially_resolved",
+      "resolved"
+     ]
+    },
+    "copy_wrangling_steps": {
+     "args": [
+      "before_step",
+      "confirmed_by_user",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "steps",
+      "to_dataframe_id",
+      "to_project_id"
+     ],
+     "required": [
+      "dataframe_id",
+      "project_id",
+      "steps"
+     ],
+     "enums": []
+    },
+    "manage_data_frame": {
+     "args": [
+      "action",
+      "code",
+      "comment",
+      "confirmed_by_user",
+      "dataframe_id",
+      "execution_id",
+      "file_name",
+      "folder",
+      "idempotency_key",
+      "include_referenced",
+      "item_id",
+      "name",
+      "path",
+      "project_id",
+      "script",
+      "sort",
+      "step",
+      "to_project_id",
+      "type",
+      "with_steps"
+     ],
+     "required": [
+      "action",
+      "project_id"
+     ],
+     "enums": [
+      "copy",
+      "create_folder",
+      "create_script",
+      "dataframe",
+      "date_asc",
+      "date_desc",
+      "export",
+      "import",
+      "move",
+      "name_asc",
+      "name_desc",
+      "r_script",
+      "reimport",
+      "rename",
+      "rename_folder",
+      "rename_script",
+      "save_step_as",
+      "script",
+      "sort"
+     ]
+    },
+    "get_step_diagram": {
+     "args": [
+      "action",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "step"
+     ],
+     "required": [
+      "action",
+      "dataframe_id",
+      "project_id"
+     ],
+     "enums": [
+      "get",
+      "open",
+      "summary_prompt"
+     ]
+    },
+    "publish_project": {
+     "args": [
+      "action",
+      "change_description",
+      "confirmed_by_user",
+      "convert_to_git",
+      "description",
+      "execution_id",
+      "idempotency_key",
+      "limit",
+      "notify_team",
+      "offset",
+      "overwrite",
+      "project_id",
+      "tags",
+      "team",
+      "title"
+     ],
+     "required": [
+      "action",
+      "project_id"
+     ],
+     "enums": [
+      "changes",
+      "history",
+      "publish",
+      "unpublish"
+     ]
+    },
+    "get_execution": {
+     "args": [
+      "execution_id",
+      "operation_id",
+      "wait_ms"
+     ],
+     "required": [
+      "execution_id"
+     ],
+     "enums": []
+    },
+    "cancel_execution": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "operation_id",
+      "project_id"
+     ],
+     "required": [
+      "execution_id",
+      "operation_id"
+     ],
+     "enums": []
+    },
+    "rerun_artifact": {
+     "args": [
+      "artifact_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "reimport_sources",
+      "type"
+     ],
+     "required": [
+      "artifact_id",
+      "project_id",
+      "type"
+     ],
+     "enums": [
+      "analytics",
+      "chart",
+      "dashboard"
+     ]
+    },
+    "get_project_status": {
+     "args": [
+      "project_id",
+      "wait_ms"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_data_frames": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_data_frame": {
+     "args": [
+      "dataFrameId",
+      "project_id",
+      "rows"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "profile_data_frame": {
+     "args": [
+      "columns",
+      "dataFrameId",
+      "project_id",
+      "step"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_chart": {
+     "args": [
+      "chartId",
+      "project_id",
+      "showInView"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_analytics": {
+     "args": [
+      "analyticsId",
+      "outputType",
+      "outputTypes",
+      "project_id"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_guide": {
+     "args": [
+      "project_id",
+      "tool",
+      "topic"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "preview_data_frame": {
+     "args": [
+      "dataFrameId",
+      "limit",
+      "project_id",
+      "step"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "search_artifacts": {
+     "args": [
+      "limit",
+      "project_id",
+      "query",
+      "types"
+     ],
+     "required": [
+      "project_id",
+      "query"
+     ],
+     "enums": [
+      "analytics",
+      "chart",
+      "dataframe",
+      "folder",
+      "note",
+      "script",
+      "step",
+      "variable"
+     ]
+    },
+    "get_lineage": {
+     "args": [
+      "id",
+      "project_id",
+      "type"
+     ],
+     "required": [
+      "id",
+      "project_id",
+      "type"
+     ],
+     "enums": [
+      "analytics",
+      "chart",
+      "dataframe",
+      "note"
+     ]
+    },
+    "get_chart_data": {
+     "args": [
+      "chartId",
+      "limit",
+      "project_id",
+      "selection"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_chart_image": {
+     "args": [
+      "aspectRatio",
+      "chartId",
+      "height",
+      "perRepeat",
+      "project_id",
+      "scale",
+      "width"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": [
+      "16:9",
+      "1:1",
+      "3:2",
+      "4:3"
+     ]
+    },
+    "export_chart_data": {
+     "args": [
+      "chartId",
+      "delimiter",
+      "execution_id",
+      "file_name",
+      "format",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": [
+      "\t",
+      " ",
+      ",",
+      "-",
+      ";",
+      "csv",
+      "json",
+      "parquet",
+      "rdata",
+      "rds",
+      "xlsx"
+     ]
+    },
+    "export_note_html": {
+     "args": [
+      "execution_id",
+      "file_name",
+      "format",
+      "idempotency_key",
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": [
+      "edf",
+      "html",
+      "word"
+     ]
+    },
+    "export_dashboard_html": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "export_note_pdf": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "export_dashboard_pdf": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_result_as_dataframe": {
+     "args": [
+      "analyticsId",
+      "chartId",
+      "dataFrameName",
+      "execution_id",
+      "folder",
+      "idempotency_key",
+      "outputId",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameName",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_chart": {
+     "args": [
+      "axes",
+      "dataFrame",
+      "dataFrameId",
+      "description",
+      "execution_id",
+      "filters",
+      "idempotency_key",
+      "marker",
+      "project_id",
+      "settings",
+      "step",
+      "title"
+     ],
+     "required": [
+      "axes",
+      "marker",
+      "project_id"
+     ],
+     "enums": [
+      "area",
+      "bar",
+      "boxplot",
+      "bubble",
+      "contour",
+      "densityplot",
+      "easymap",
+      "errbar",
+      "errbar-agg",
+      "geojson",
+      "heatmap",
+      "hist",
+      "line",
+      "map",
+      "maphmap",
+      "pie",
+      "pivot",
+      "r-custom",
+      "r-wordcloud",
+      "radar",
+      "sankey",
+      "scatter",
+      "singlevalue",
+      "summarytable",
+      "table",
+      "treemap",
+      "violin"
+     ]
+    },
+    "update_chart": {
+     "args": [
+      "axes",
+      "chartId",
+      "column",
+      "comment",
+      "exclude",
+      "execution_id",
+      "expected_revision",
+      "filters",
+      "idempotency_key",
+      "keepOnly",
+      "marker",
+      "operator",
+      "parameter",
+      "parameterFilters",
+      "project_id",
+      "run",
+      "settings",
+      "step",
+      "title"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": [
+      "area",
+      "bar",
+      "boxplot",
+      "bubble",
+      "contour",
+      "densityplot",
+      "easymap",
+      "errbar",
+      "errbar-agg",
+      "geojson",
+      "heatmap",
+      "hist",
+      "line",
+      "map",
+      "maphmap",
+      "pie",
+      "pivot",
+      "r-custom",
+      "r-wordcloud",
+      "radar",
+      "sankey",
+      "scatter",
+      "singlevalue",
+      "summarytable",
+      "table",
+      "treemap",
+      "violin"
+     ]
+    },
+    "copy_chart": {
+     "args": [
+      "chartId",
+      "dataFrameId",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "title"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_charts": {
+     "args": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_analytics": {
+     "args": [
+      "analysisType",
+      "colorBy",
+      "column",
+      "dataFrame",
+      "dataFrameId",
+      "execution_id",
+      "filters",
+      "func",
+      "idempotency_key",
+      "outputSettings",
+      "project_id",
+      "repeatBy",
+      "settings",
+      "slots",
+      "title"
+     ],
+     "required": [
+      "analysisType",
+      "project_id",
+      "slots"
+     ],
+     "enums": []
+    },
+    "list_analytics": {
+     "args": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_wrangling_step": {
+     "args": [
+      "column",
+      "command",
+      "createBranch",
+      "dataFrame",
+      "dataFrameId",
+      "description",
+      "execute",
+      "execution_id",
+      "fromStep",
+      "idempotency_key",
+      "insertPosition",
+      "issue",
+      "kind",
+      "label",
+      "name",
+      "params",
+      "project_id",
+      "reason",
+      "saveWithError",
+      "side",
+      "stepName",
+      "steps",
+      "summary"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "add_prediction",
+      "add_row",
+      "after",
+      "arrange",
+      "augment",
+      "augment_kmeans",
+      "before",
+      "bin",
+      "bind_cols",
+      "build_coxph",
+      "build_glm",
+      "build_kmeans",
+      "build_kmeans.kv",
+      "build_lm",
+      "build_lr",
+      "build_model",
+      "build_multinom",
+      "case_when",
+      "clean_names",
+      "complete",
+      "convert_to_NA",
+      "count",
+      "create_weight_column",
+      "date_format",
+      "distinct",
+      "do_anomaly_detection",
+      "do_apriori",
+      "do_bayes_ab",
+      "do_chisq.test",
+      "do_cmdscale",
+      "do_cor",
+      "do_cor.kv",
+      "do_cosine_sim.kv",
+      "do_dist",
+      "do_dist.kv",
+      "do_ngram",
+      "do_prophet",
+      "do_roc",
+      "do_survfit",
+      "do_svd",
+      "do_svd.kv",
+      "do_t.test",
+      "do_tfidf",
+      "do_tokenize",
+      "do_tokenize_icu",
+      "do_var.test",
+      "drop_na",
+      "duplicate_keys",
+      "evaluate_binary",
+      "evaluate_multi",
+      "evaluate_regression",
+      "exp_balance",
+      "exp_bayes_ab",
+      "exp_combine_multiple_answers",
+      "exp_custom",
+      "exp_multiple_answers_to_longer",
+      "exp_pivot",
+      "exp_ts_cluster",
+      "expand",
+      "fill",
+      "filter",
+      "get_dupes",
+      "glance",
+      "group_by",
+      "hoist",
+      "inconsistent_labels",
+      "intersect",
+      "join",
+      "missing",
+      "model_anova",
+      "model_coef",
+      "model_stats",
+      "mutate",
+      "mutate_group",
+      "mutate_multiple",
+      "nest",
+      "one_hot",
+      "other",
+      "outliers",
+      "pair_count",
+      "pivot_longer",
+      "pivot_wider",
+      "predict",
+      "prediction",
+      "prediction_binary",
+      "prediction_coxph",
+      "prediction_survfit",
+      "recode",
+      "remove_empty",
+      "rename",
+      "rename_with",
+      "reorder_cols",
+      "row_as_header",
+      "sample_frac",
+      "sample_rows",
+      "select",
+      "separate",
+      "separate_japanese_address",
+      "separate_rows",
+      "set_factor_levels",
+      "set_operation",
+      "setdiff",
+      "slice",
+      "summarize",
+      "summarize_group",
+      "text_wrangling",
+      "tidy",
+      "top_n",
+      "type_convert",
+      "type_mismatch",
+      "ungroup",
+      "union",
+      "unite",
+      "unnest",
+      "unnest_longer",
+      "unnest_wider"
+     ]
+    },
+    "ai_wrangle": {
+     "args": [
+      "answer",
+      "dataFrameId",
+      "dataFrames",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "prompt",
+      "run",
+      "sampleSize",
+      "script"
+     ],
+     "required": [
+      "project_id",
+      "prompt"
+     ],
+     "enums": []
+    },
+    "list_created_artifacts": {
+     "args": [
+      "kind",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "analytics",
+      "branch",
+      "chart",
+      "wrangling_step"
+     ]
+    },
+    "list_notes": {
+     "args": [
+      "folder",
+      "limit",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_note": {
+     "args": [
+      "matchCase",
+      "note_id",
+      "project_id",
+      "search"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "select_data_frame": {
+     "args": [
+      "dataFrame",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dataFrame",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "open_chart": {
+     "args": [
+      "chartId",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "open_note": {
+     "args": [
+      "action",
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id",
+      "reimport",
+      "title"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": [
+      "browser",
+      "close",
+      "duplicate",
+      "open",
+      "refresh"
+     ]
+    },
+    "create_note": {
+     "args": [
+      "execution_id",
+      "folder",
+      "idempotency_key",
+      "markdown",
+      "project_id",
+      "settings",
+      "title"
+     ],
+     "required": [
+      "markdown",
+      "project_id",
+      "title"
+     ],
+     "enums": []
+    },
+    "update_note": {
+     "args": [
+      "base_rev",
+      "edits",
+      "execution_id",
+      "expected_revision",
+      "find",
+      "idempotency_key",
+      "markdown",
+      "matchCase",
+      "mode",
+      "new",
+      "note_id",
+      "old",
+      "project_id",
+      "replace",
+      "settings",
+      "title",
+      "with"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": [
+      "append",
+      "replace"
+     ]
+    },
+    "list_chart_maps": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "install_chart_map": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_chart_settings": {
+     "args": [
+      "marker",
+      "project_id",
+      "search",
+      "section",
+      "setting"
+     ],
+     "required": [
+      "marker",
+      "project_id"
+     ],
+     "enums": [
+      "area",
+      "bar",
+      "boxplot",
+      "bubble",
+      "contour",
+      "densityplot",
+      "easymap",
+      "errbar",
+      "errbar-agg",
+      "geojson",
+      "heatmap",
+      "hist",
+      "line",
+      "map",
+      "maphmap",
+      "pie",
+      "pivot",
+      "r-custom",
+      "r-wordcloud",
+      "radar",
+      "sankey",
+      "scatter",
+      "singlevalue",
+      "summarytable",
+      "table",
+      "treemap",
+      "violin"
+     ]
+    },
+    "get_chart_summary_prompt": {
+     "args": [
+      "chartId",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_chart_ai_summary": {
+     "args": [
+      "chartId",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "summary"
+     ],
+     "required": [
+      "chartId",
+      "project_id",
+      "summary"
+     ],
+     "enums": []
+    },
+    "delete_chart": {
+     "args": [
+      "chartId",
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "chartId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_analytics_templates": {
+     "args": [
+      "all",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_analytics_template": {
+     "args": [
+      "analysisType",
+      "id",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_analytics_summary_prompt": {
+     "args": [
+      "analyticsId",
+      "project_id"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_analytics_ai_summary": {
+     "args": [
+      "analyticsId",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "summary"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id",
+      "summary"
+     ],
+     "enums": []
+    },
+    "update_analytics": {
+     "args": [
+      "analysisType",
+      "analyticsId",
+      "colorBy",
+      "column",
+      "comment",
+      "dataFrame",
+      "dataFrameId",
+      "execution_id",
+      "expected_revision",
+      "filters",
+      "func",
+      "idempotency_key",
+      "outputSettings",
+      "project_id",
+      "repeatBy",
+      "settings",
+      "slots",
+      "step",
+      "title"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_analytics": {
+     "args": [
+      "analyticsId",
+      "confirmed_by_user",
+      "dataFrame",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "analyticsId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_wrangling_command": {
+     "args": [
+      "columnType",
+      "command",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_data_source_params": {
+     "args": [
+      "project_id",
+      "type"
+     ],
+     "required": [
+      "project_id",
+      "type"
+     ],
+     "enums": [
+      "access",
+      "athena",
+      "aurora",
+      "dbiodbc",
+      "dremio",
+      "fredr",
+      "github",
+      "intercom",
+      "mailchimp",
+      "mongodb",
+      "mssqlserver",
+      "mysql",
+      "neo4j",
+      "odbc",
+      "oracle",
+      "oracle_oci",
+      "postgres",
+      "presto",
+      "redshift",
+      "rodbc",
+      "salesforce_sql",
+      "sftp",
+      "snowflake",
+      "sqlserver",
+      "stripe",
+      "teradata",
+      "tidyquant",
+      "treasuredata",
+      "vertica"
+     ]
+    },
+    "list_sftp_files": {
+     "args": [
+      "connection_id",
+      "folder",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_summary_view": {
+     "args": [
+      "columnKeyword",
+      "columnKeywordMatch",
+      "columnTypes",
+      "highlight",
+      "mode",
+      "project_id",
+      "rowFilter",
+      "sortBy",
+      "sortOrder",
+      "targetColumn"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "asc",
+      "auc",
+      "character",
+      "contains",
+      "cor",
+      "correlation",
+      "date",
+      "desc",
+      "endsWith",
+      "factor",
+      "highlight",
+      "logical",
+      "name",
+      "numeric",
+      "others",
+      "position",
+      "posix",
+      "pvalue",
+      "r2",
+      "startsWith",
+      "summary"
+     ]
+    },
+    "create_branch": {
+     "args": [
+      "dataFrame",
+      "description",
+      "execution_id",
+      "fromStep",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "move_branch": {
+     "args": [
+      "branch",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "toStep"
+     ],
+     "required": [
+      "branch",
+      "project_id",
+      "toStep"
+     ],
+     "enums": []
+    },
+    "delete_branch": {
+     "args": [
+      "branch",
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "branch",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_data_frame": {
+     "args": [
+      "acknowledged_ids",
+      "confirmed_by_user",
+      "dataFrameId",
+      "delete_contents",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dataFrameId",
+      "delete_contents",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "set_step_disabled": {
+     "args": [
+      "dataFrame",
+      "disabled",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "stepName"
+     ],
+     "required": [
+      "disabled",
+      "project_id",
+      "stepName"
+     ],
+     "enums": []
+    },
+    "set_step_cache": {
+     "args": [
+      "action",
+      "dataFrame",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "stepName"
+     ],
+     "required": [
+      "action",
+      "project_id",
+      "stepName"
+     ],
+     "enums": [
+      "cache",
+      "refresh",
+      "remove"
+     ]
+    },
+    "delete_wrangling_step": {
+     "args": [
+      "confirmed_by_user",
+      "count",
+      "dataframe_id",
+      "execution_id",
+      "idempotency_key",
+      "mode",
+      "project_id",
+      "publish_marker_target_step_id",
+      "stepName"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "from_here",
+      "single"
+     ]
+    },
+    "execute_r_script": {
+     "args": [
+      "dataFrameId",
+      "execution_id",
+      "idempotency_key",
+      "limit",
+      "metric_name",
+      "offset",
+      "project_id",
+      "r_script",
+      "retrieve_result"
+     ],
+     "required": [
+      "project_id",
+      "r_script"
+     ],
+     "enums": []
+    },
+    "lookup_reference": {
+     "args": [
+      "intent",
+      "language",
+      "project_id",
+      "query"
+     ],
+     "required": [
+      "project_id",
+      "query"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "identify_data_source": {
+     "args": [
+      "data_source",
+      "intent",
+      "project_id"
+     ],
+     "required": [
+      "data_source",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "request_connection_creation": {
+     "args": [
+      "connName",
+      "connType",
+      "connectionId",
+      "dbType",
+      "default",
+      "encrypt",
+      "fields",
+      "forceNew",
+      "help",
+      "intent",
+      "key",
+      "label",
+      "migrateFromConnectionId",
+      "options",
+      "placeholder",
+      "project_id",
+      "required",
+      "secret",
+      "type",
+      "value"
+     ],
+     "required": [
+      "connType",
+      "dbType",
+      "fields",
+      "project_id"
+     ],
+     "enums": [
+      "boolean",
+      "password",
+      "select",
+      "text",
+      "url"
+     ]
+    },
+    "list_pdf_tables": {
+     "args": [
+      "install_docling",
+      "intent",
+      "pdf_path",
+      "project_id"
+     ],
+     "required": [
+      "pdf_path",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "extract_pdf_tables": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "install_docling",
+      "intent",
+      "pdf_path",
+      "project_id",
+      "table_index"
+     ],
+     "required": [
+      "pdf_path",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "lookup_connection": {
+     "args": [
+      "intent",
+      "project_id",
+      "query"
+     ],
+     "required": [
+      "project_id",
+      "query"
+     ],
+     "enums": []
+    },
+    "read_file_header": {
+     "args": [
+      "encoding",
+      "file_path",
+      "head_bytes",
+      "intent",
+      "project_id"
+     ],
+     "required": [
+      "file_path",
+      "project_id"
+     ],
+     "enums": [
+      "auto",
+      "shift_jis",
+      "utf-8"
+     ]
+    },
+    "search_schema": {
+     "args": [
+      "collection_id",
+      "collection_name",
+      "connection_id",
+      "intent",
+      "path",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "sample_collections": {
+     "args": [
+      "collection_names",
+      "connection_id",
+      "force",
+      "intent",
+      "project_id",
+      "sample_size"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_schema_info": {
+     "args": [
+      "account",
+      "aiDescription",
+      "collections",
+      "columns",
+      "connection_id",
+      "description",
+      "execution_id",
+      "grain",
+      "group",
+      "id",
+      "idempotency_key",
+      "intent",
+      "location",
+      "name",
+      "namespaces",
+      "path",
+      "project_id",
+      "purpose",
+      "replace_collections",
+      "server_version"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_schema_nodes": {
+     "args": [
+      "connection_id",
+      "intent",
+      "path",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "create_data_source": {
+     "args": [
+      "col_types",
+      "connection_id",
+      "connection_ids",
+      "dataFrameName",
+      "description",
+      "execution_id",
+      "file",
+      "folder",
+      "idempotency_key",
+      "params",
+      "project_id",
+      "r_script",
+      "sheet",
+      "source",
+      "title",
+      "type"
+     ],
+     "required": [
+      "dataFrameName",
+      "project_id"
+     ],
+     "enums": [
+      "access",
+      "athena",
+      "aurora",
+      "azure",
+      "complexjson",
+      "dbiodbc",
+      "dremio",
+      "fredr",
+      "free_text",
+      "github",
+      "googlecloudstorage",
+      "googledrive",
+      "googlesheet",
+      "intercom",
+      "local_catalog",
+      "mailchimp",
+      "mongodb",
+      "mssqlserver",
+      "mysql",
+      "neo4j",
+      "odbc",
+      "oracle",
+      "oracle_oci",
+      "postgres",
+      "presto",
+      "raw_lines",
+      "redshift",
+      "remotejson",
+      "rodbc",
+      "s3",
+      "salesforce_sql",
+      "server_catalog",
+      "sftp",
+      "snowflake",
+      "sqlserver",
+      "stripe",
+      "teradata",
+      "tidyquant",
+      "treasuredata",
+      "vertica",
+      "webscrape"
+     ]
+    },
+    "replace_data_source": {
+     "args": [
+      "connection_id",
+      "connection_ids",
+      "dataFrameId",
+      "execution_id",
+      "file",
+      "idempotency_key",
+      "params",
+      "project_id",
+      "r_script",
+      "sheet",
+      "source",
+      "type"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": [
+      "access",
+      "athena",
+      "aurora",
+      "dbiodbc",
+      "dremio",
+      "fredr",
+      "github",
+      "intercom",
+      "mailchimp",
+      "mongodb",
+      "mssqlserver",
+      "mysql",
+      "neo4j",
+      "odbc",
+      "oracle",
+      "oracle_oci",
+      "postgres",
+      "presto",
+      "redshift",
+      "rodbc",
+      "salesforce_sql",
+      "sftp",
+      "snowflake",
+      "sqlserver",
+      "stripe",
+      "teradata",
+      "tidyquant",
+      "treasuredata",
+      "vertica"
+     ]
+    },
+    "ask_note_ai": {
+     "args": [
+      "action",
+      "audience",
+      "execution_id",
+      "idempotency_key",
+      "language",
+      "length",
+      "markdown",
+      "note_id",
+      "project_id",
+      "prompt",
+      "readingLevel",
+      "tone"
+     ],
+     "required": [
+      "action",
+      "project_id"
+     ],
+     "enums": [
+      "analysis_report",
+      "change_tone",
+      "custom",
+      "fix_spelling_and_grammar",
+      "improve_writing",
+      "make_it_shorter",
+      "simplify",
+      "summarize",
+      "translate"
+     ]
+    },
+    "delete_note": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "publish_note": {
+     "args": [
+      "changeDescription",
+      "confirmed_by_user",
+      "execution_id",
+      "idempotency_key",
+      "note_id",
+      "project_id",
+      "tags",
+      "team"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_dashboards": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_dashboard": {
+     "args": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_dashboard_image": {
+     "args": [
+      "dashboard_id",
+      "page",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_note_image": {
+     "args": [
+      "note_id",
+      "project_id"
+     ],
+     "required": [
+      "note_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "validate_dashboard": {
+     "args": [
+      "analytics",
+      "chart",
+      "columns",
+      "description",
+      "height",
+      "mode",
+      "name",
+      "outputType",
+      "pages",
+      "panels",
+      "project_id",
+      "rows",
+      "settings",
+      "text",
+      "title",
+      "titleColor",
+      "titleFontFamily",
+      "titleFontSize",
+      "variables",
+      "width"
+     ],
+     "required": [
+      "pages",
+      "project_id",
+      "title"
+     ],
+     "enums": [
+      "fit",
+      "monospace",
+      "sans-serif",
+      "scroll",
+      "serif"
+     ]
+    },
+    "create_dashboard": {
+     "args": [
+      "analytics",
+      "chart",
+      "columns",
+      "description",
+      "execution_id",
+      "height",
+      "idempotency_key",
+      "mode",
+      "name",
+      "outputType",
+      "pages",
+      "panels",
+      "project_id",
+      "rows",
+      "settings",
+      "text",
+      "title",
+      "titleColor",
+      "titleFontFamily",
+      "titleFontSize",
+      "variables",
+      "width"
+     ],
+     "required": [
+      "pages",
+      "project_id",
+      "title"
+     ],
+     "enums": [
+      "fit",
+      "monospace",
+      "sans-serif",
+      "scroll",
+      "serif"
+     ]
+    },
+    "update_dashboard": {
+     "args": [
+      "analytics",
+      "base_rev",
+      "chart",
+      "columns",
+      "content",
+      "dashboard_id",
+      "description",
+      "edit_panel",
+      "edits",
+      "execution_id",
+      "field",
+      "height",
+      "idempotency_key",
+      "mode",
+      "name",
+      "new",
+      "old",
+      "outputType",
+      "page",
+      "pages",
+      "panel",
+      "panel_id",
+      "panels",
+      "project_id",
+      "row",
+      "rows",
+      "section",
+      "settings",
+      "text",
+      "title",
+      "titleColor",
+      "titleFontFamily",
+      "titleFontSize",
+      "variables",
+      "width"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": [
+      "columns",
+      "fit",
+      "headers",
+      "monospace",
+      "rows",
+      "sans-serif",
+      "scroll",
+      "serif",
+      "text",
+      "title"
+     ]
+    },
+    "select_dashboard_parameter": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id",
+      "value"
+     ],
+     "required": [
+      "dashboard_id",
+      "name",
+      "project_id",
+      "value"
+     ],
+     "enums": []
+    },
+    "delete_dashboard": {
+     "args": [
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "publish_dashboard": {
+     "args": [
+      "changeDescription",
+      "confirmed_by_user",
+      "dashboard_id",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "tags",
+      "team"
+     ],
+     "required": [
+      "dashboard_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "publish_data_frame": {
+     "args": [
+      "as_new",
+      "changeDescription",
+      "confirmed_by_user",
+      "dataFrameId",
+      "execution_id",
+      "idempotency_key",
+      "move_from_step",
+      "project_id",
+      "stepName",
+      "tags",
+      "team"
+     ],
+     "required": [
+      "dataFrameId",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_parameters": {
+     "args": [
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_session_parameters": {
+     "args": [
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_parameter": {
+     "args": [
+      "allValuesType",
+      "displayName",
+      "emptyValueType",
+      "execution_id",
+      "folder",
+      "idempotency_key",
+      "input",
+      "lovWidgetType",
+      "max",
+      "min",
+      "multivalued",
+      "name",
+      "options",
+      "optionsDataFrameName",
+      "optionsDateNValue",
+      "optionsDateValueType",
+      "optionsDisplayNameColumnName",
+      "optionsDynamic",
+      "optionsTransformName",
+      "optionsType",
+      "optionsValueColumnName",
+      "project_id",
+      "step",
+      "supportIgnore",
+      "type",
+      "useAllValuesAsDefaultValues",
+      "useDisplayName",
+      "useEmptyAsDefaultValue",
+      "useSpecificLabelColumn",
+      "value",
+      "valueScope"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": [
+      "Date",
+      "NA",
+      "NULL",
+      "POSIXct",
+      "all",
+      "character",
+      "checkbox",
+      "dataframe",
+      "dropdown",
+      "empty",
+      "field",
+      "first_day_of_month",
+      "first_day_of_n_months_ago",
+      "global",
+      "last_day_of_month",
+      "last_day_of_n_months_ago",
+      "list",
+      "logical",
+      "lov",
+      "manual",
+      "max_date",
+      "min_date",
+      "next_day",
+      "next_month",
+      "next_n_days",
+      "next_n_months",
+      "next_n_weeks",
+      "next_week",
+      "numeric",
+      "predefined",
+      "previous_day",
+      "previous_month",
+      "previous_n_days",
+      "previous_n_months",
+      "previous_n_weeks",
+      "previous_week",
+      "radio",
+      "range",
+      "slider",
+      "specific_date",
+      "today"
+     ]
+    },
+    "rename_parameter": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "new_name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "new_name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_parameter": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "name",
+      "project_id"
+     ],
+     "required": [
+      "name",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_connections": {
+     "args": [
+      "connection_id",
+      "detail",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "validate_connection": {
+     "args": [
+      "id",
+      "project_id"
+     ],
+     "required": [
+      "id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_connection": {
+     "args": [
+      "connType",
+      "connection_id",
+      "execution_id",
+      "fields",
+      "help",
+      "idempotency_key",
+      "key",
+      "label",
+      "name",
+      "placeholder",
+      "project_id",
+      "required",
+      "secret",
+      "type"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "boolean",
+      "password",
+      "select",
+      "text",
+      "url"
+     ]
+    },
+    "delete_connection": {
+     "args": [
+      "connection_id",
+      "execution_id",
+      "force",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "connection_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_published": {
+     "args": [
+      "project_id",
+      "verify"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "list_teams": {
+     "args": [
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "unpublish": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "id",
+      "idempotency_key",
+      "project_id"
+     ],
+     "required": [
+      "id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "read_catalog": {
+     "args": [
+      "include",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "analytics",
+      "charts",
+      "dashboards",
+      "dataFrames",
+      "notes",
+      "parameters"
+     ]
+    },
+    "get_project_history": {
+     "args": [
+      "limit",
+      "project_id",
+      "query"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "diagnose_project_history": {
+     "args": [
+      "max_commits",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_system_settings": {
+     "args": [
+      "keys",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "update_system_settings": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "round_mode",
+      "settings"
+     ],
+     "required": [
+      "project_id",
+      "settings"
+     ],
+     "enums": [
+      "half_down",
+      "half_even",
+      "half_up"
+     ]
+    },
+    "get_dictionaries": {
+     "args": [
+      "dictionary_id",
+      "project_id",
+      "type"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "compound",
+      "stopword"
+     ]
+    },
+    "save_dictionary": {
+     "args": [
+      "dictionary_id",
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "mode",
+      "project_id",
+      "type",
+      "words"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": [
+      "append",
+      "compound",
+      "replace",
+      "stopword"
+     ]
+    },
+    "get_palettes": {
+     "args": [
+      "palette_id",
+      "project_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_palette": {
+     "args": [
+      "colors",
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "palette_id",
+      "project_id",
+      "textColors"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_palette": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "palette_id",
+      "project_id"
+     ],
+     "required": [
+      "palette_id",
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_ai_function_presets": {
+     "args": [
+      "id",
+      "project_id",
+      "title"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "get_ai_function_templates": {
+     "args": [
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_ai_function_template": {
+     "args": [
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "prompt",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_ai_function_template": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id",
+      "template_id"
+     ],
+     "enums": []
+    },
+    "get_note_prompt_templates": {
+     "args": [
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "save_note_prompt_template": {
+     "args": [
+      "display_name",
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "prompt",
+      "template_id"
+     ],
+     "required": [
+      "project_id"
+     ],
+     "enums": []
+    },
+    "delete_note_prompt_template": {
+     "args": [
+      "execution_id",
+      "idempotency_key",
+      "project_id",
+      "template_id"
+     ],
+     "required": [
+      "project_id",
+      "template_id"
+     ],
+     "enums": []
+    },
+    "search_catalog": {
+     "args": [
+      "limit",
+      "offset",
+      "query"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "fetch_catalog_item": {
+     "args": [
+      "id",
+      "language"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "get_catalog_schema": {
+     "args": [
+      "column_query",
+      "columns",
+      "detail",
+      "id",
+      "language",
+      "project_id",
+      "url"
+     ],
+     "required": [],
+     "enums": [
+      "compact",
+      "en",
+      "full",
+      "ja",
+      "light"
+     ]
+    },
+    "preview_catalog_data": {
+     "args": [
+      "id",
+      "limit",
+      "offset",
+      "project_id",
+      "url"
+     ],
+     "required": [],
+     "enums": []
+    },
+    "query_catalog_data": {
+     "args": [
+      "alias",
+      "allow_many_to_many",
+      "column",
+      "columns",
+      "dataset_id",
+      "datasets",
+      "dimensions",
+      "filters",
+      "id",
+      "include_answer_context",
+      "joins",
+      "language",
+      "left_alias",
+      "left_column",
+      "limit",
+      "metrics",
+      "mode",
+      "on",
+      "right_alias",
+      "right_column",
+      "root_alias",
+      "sort",
+      "source_filters",
+      "type"
+     ],
+     "required": [
+      "mode"
+     ],
+     "enums": [
+      "aggregate",
+      "en",
+      "ja",
+      "rows"
+     ]
+    },
+    "update_catalog_item": {
+     "args": [
+      "column_descriptions",
+      "confirmed_by_user",
+      "description",
+      "execution_id",
+      "id",
+      "idempotency_key",
+      "name"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "delete_catalog_item": {
+     "args": [
+      "confirmed_by_user",
+      "execution_id",
+      "id",
+      "idempotency_key"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "get_catalog_schedule": {
+     "args": [
+      "id"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "set_catalog_schedule": {
+     "args": [
+      "confirmed_by_user",
+      "day_of_month",
+      "day_of_week",
+      "days",
+      "end_date",
+      "every",
+      "execution_id",
+      "hour",
+      "hours",
+      "id",
+      "idempotency_key",
+      "minute",
+      "notify",
+      "on_error",
+      "on_success",
+      "schedule",
+      "skip_if_no_rows",
+      "time_zone",
+      "type"
+     ],
+     "required": [
+      "id",
+      "schedule"
+     ],
+     "enums": [
+      "L",
+      "daily",
+      "everyday",
+      "hourly",
+      "minutely",
+      "monthly",
+      "none",
+      "weekdays",
+      "weekly"
+     ]
+    },
+    "publish_file_to_catalog": {
+     "args": [
+      "confirmed_by_user",
+      "delimiter",
+      "description",
+      "encoding",
+      "execution_id",
+      "file_path",
+      "has_header",
+      "idempotency_key",
+      "sheet",
+      "skip_rows",
+      "tags",
+      "title"
+     ],
+     "required": [
+      "file_path"
+     ],
+     "enums": []
+    }
+   },
+   "commands": {
+    "environment get": {
+     "tool": "get_environment",
+     "flags": []
+    },
+    "project list": {
+     "tool": "list_projects",
+     "flags": [
+      "limit-projects"
+     ]
+    },
+    "project ask": {
+     "tool": "ask_project",
+     "flags": [
+      "hint"
+     ]
+    },
+    "project get": {
+     "tool": "get_project",
+     "flags": []
+    },
+    "project search": {
+     "tool": "search_projects",
+     "flags": [
+      "limit-matches-per-project",
+      "limit-projects",
+      "query"
+     ]
+    },
+    "project search-server": {
+     "tool": "search_server_projects",
+     "flags": [
+      "offset",
+      "query",
+      "scope",
+      "team"
+     ]
+    },
+    "project locate-published-source": {
+     "tool": "locate_published_source",
+     "flags": [
+      "item"
+     ]
+    },
+    "project import": {
+     "tool": "import_project",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "name",
+      "url"
+     ]
+    },
+    "project open": {
+     "tool": "open_project",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "safe-mode"
+     ]
+    },
+    "project save": {
+     "tool": "save_project",
+     "flags": [
+      "copy",
+      "description",
+      "execution-id",
+      "idempotency-key",
+      "import-path",
+      "name"
+     ]
+    },
+    "project close": {
+     "tool": "close_project",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "reopen"
+     ]
+    },
+    "rpackage get": {
+     "tool": "get_r_packages",
+     "flags": []
+    },
+    "rpackage add": {
+     "tool": "add_r_package",
+     "flags": [
+      "execution-id",
+      "file-path",
+      "idempotency-key",
+      "name"
+     ]
+    },
+    "rpackage delete": {
+     "tool": "delete_r_package",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "name"
+     ]
+    },
+    "project restore-history": {
+     "tool": "restore_project_history",
+     "flags": [
+      "commit",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "dataframe edit-steps": {
+     "tool": "edit_wrangling_steps",
+     "flags": [
+      "action",
+      "before-step",
+      "comment",
+      "dataframe-id",
+      "execution-id",
+      "idempotency-key",
+      "step",
+      "steps",
+      "title"
+     ]
+    },
+    "dataframe preview-steps": {
+     "tool": "preview_wrangling_steps",
+     "flags": [
+      "changes",
+      "check-downstream",
+      "dataframe-id",
+      "execution-id",
+      "idempotency-key",
+      "thresholds"
+     ]
+    },
+    "dataframe apply-preview": {
+     "tool": "apply_wrangling_preview",
+     "flags": [
+      "changes",
+      "execution-id",
+      "idempotency-key",
+      "placement-rationales",
+      "preview-token",
+      "proposal",
+      "reasons"
+     ]
+    },
+    "dataframe list-ai-proposals": {
+     "tool": "list_ai_proposals",
+     "flags": [
+      "dataframe-id",
+      "include-evidence"
+     ]
+    },
+    "dataframe update-ai-proposal": {
+     "tool": "update_ai_proposal",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "proposal-id",
+      "verification"
+     ]
+    },
+    "dataframe copy-steps": {
+     "tool": "copy_wrangling_steps",
+     "flags": [
+      "before-step",
+      "dataframe-id",
+      "execution-id",
+      "idempotency-key",
+      "steps",
+      "to-dataframe-id",
+      "to-project-id"
+     ]
+    },
+    "dataframe manage": {
+     "tool": "manage_data_frame",
+     "flags": [
+      "action",
+      "code",
+      "comment",
+      "dataframe-id",
+      "execution-id",
+      "file-name",
+      "folder",
+      "idempotency-key",
+      "include-referenced",
+      "item-id",
+      "name",
+      "path",
+      "script",
+      "sort",
+      "step",
+      "to-project-id",
+      "type",
+      "with-steps"
+     ]
+    },
+    "dataframe step-diagram": {
+     "tool": "get_step_diagram",
+     "flags": [
+      "action",
+      "dataframe-id",
+      "execution-id",
+      "idempotency-key",
+      "step"
+     ]
+    },
+    "project publish": {
+     "tool": "publish_project",
+     "flags": [
+      "action",
+      "change-description",
+      "convert-to-git",
+      "description",
+      "execution-id",
+      "idempotency-key",
+      "limit",
+      "notify-team",
+      "offset",
+      "overwrite",
+      "tags",
+      "team",
+      "title"
+     ]
+    },
+    "execution get": {
+     "tool": "get_execution",
+     "flags": [
+      "execution-id",
+      "operation-id",
+      "wait-ms"
+     ]
+    },
+    "execution cancel": {
+     "tool": "cancel_execution",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "operation-id"
+     ]
+    },
+    "artifact rerun": {
+     "tool": "rerun_artifact",
+     "flags": [
+      "artifact-id",
+      "execution-id",
+      "idempotency-key",
+      "reimport-sources",
+      "type"
+     ]
+    },
+    "project status": {
+     "tool": "get_project_status",
+     "flags": [
+      "wait-ms"
+     ]
+    },
+    "dataframe list": {
+     "tool": "list_data_frames",
+     "flags": []
+    },
+    "dataframe get-schema": {
+     "tool": "get_data_frame",
+     "flags": [
+      "data-frame-id",
+      "rows"
+     ]
+    },
+    "dataframe profile": {
+     "tool": "profile_data_frame",
+     "flags": [
+      "columns",
+      "data-frame-id",
+      "step"
+     ]
+    },
+    "chart get": {
+     "tool": "get_chart",
+     "flags": [
+      "chart-id",
+      "show-in-view"
+     ]
+    },
+    "analytics get": {
+     "tool": "get_analytics",
+     "flags": [
+      "analytics-id",
+      "output-type",
+      "output-types"
+     ]
+    },
+    "guide get": {
+     "tool": "get_guide",
+     "flags": [
+      "tool",
+      "topic"
+     ]
+    },
+    "dataframe preview": {
+     "tool": "preview_data_frame",
+     "flags": [
+      "data-frame-id",
+      "limit",
+      "step"
+     ]
+    },
+    "artifact search": {
+     "tool": "search_artifacts",
+     "flags": [
+      "limit",
+      "query",
+      "types"
+     ]
+    },
+    "artifact get-lineage": {
+     "tool": "get_lineage",
+     "flags": [
+      "id",
+      "type"
+     ]
+    },
+    "chart get-result": {
+     "tool": "get_chart_data",
+     "flags": [
+      "chart-id",
+      "limit",
+      "selection"
+     ]
+    },
+    "chart get-image": {
+     "tool": "get_chart_image",
+     "flags": [
+      "aspect-ratio",
+      "chart-id",
+      "height",
+      "per-repeat",
+      "scale",
+      "width"
+     ]
+    },
+    "chart export-data": {
+     "tool": "export_chart_data",
+     "flags": [
+      "chart-id",
+      "delimiter",
+      "execution-id",
+      "file-name",
+      "format",
+      "idempotency-key"
+     ]
+    },
+    "note export-html": {
+     "tool": "export_note_html",
+     "flags": [
+      "execution-id",
+      "file-name",
+      "format",
+      "idempotency-key",
+      "note-id"
+     ]
+    },
+    "dashboard export-html": {
+     "tool": "export_dashboard_html",
+     "flags": [
+      "dashboard-id",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "note export-pdf": {
+     "tool": "export_note_pdf",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "note-id"
+     ]
+    },
+    "dashboard export-pdf": {
+     "tool": "export_dashboard_pdf",
+     "flags": [
+      "dashboard-id",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "dataframe save-result": {
+     "tool": "save_result_as_dataframe",
+     "flags": [
+      "analytics-id",
+      "chart-id",
+      "data-frame-name",
+      "execution-id",
+      "folder",
+      "idempotency-key",
+      "output-id"
+     ]
+    },
+    "chart add": {
+     "tool": "create_chart",
+     "flags": [
+      "axes",
+      "data-frame",
+      "data-frame-id",
+      "description",
+      "execution-id",
+      "filters",
+      "idempotency-key",
+      "marker",
+      "settings",
+      "step",
+      "title"
+     ]
+    },
+    "chart edit": {
+     "tool": "update_chart",
+     "flags": [
+      "axes",
+      "chart-id",
+      "comment",
+      "exclude",
+      "execution-id",
+      "expected-revision",
+      "filters",
+      "idempotency-key",
+      "keep-only",
+      "marker",
+      "parameter-filters",
+      "run",
+      "settings",
+      "step",
+      "title"
+     ]
+    },
+    "chart copy": {
+     "tool": "copy_chart",
+     "flags": [
+      "chart-id",
+      "data-frame-id",
+      "execution-id",
+      "idempotency-key",
+      "title"
+     ]
+    },
+    "chart list": {
+     "tool": "list_charts",
+     "flags": [
+      "data-frame-id"
+     ]
+    },
+    "analytics add": {
+     "tool": "create_analytics",
+     "flags": [
+      "analysis-type",
+      "color-by",
+      "data-frame",
+      "data-frame-id",
+      "execution-id",
+      "filters",
+      "idempotency-key",
+      "output-settings",
+      "repeat-by",
+      "settings",
+      "slots",
+      "title"
+     ]
+    },
+    "analytics list": {
+     "tool": "list_analytics",
+     "flags": [
+      "data-frame-id"
+     ]
+    },
+    "dataframe apply-step": {
+     "tool": "create_wrangling_step",
+     "flags": [
+      "command",
+      "create-branch",
+      "data-frame",
+      "data-frame-id",
+      "execute",
+      "execution-id",
+      "idempotency-key",
+      "insert-position",
+      "issue",
+      "params",
+      "reason",
+      "save-with-error",
+      "step-name",
+      "steps"
+     ]
+    },
+    "dataframe ai-wrangle": {
+     "tool": "ai_wrangle",
+     "flags": [
+      "answer",
+      "data-frame-id",
+      "data-frames",
+      "execution-id",
+      "idempotency-key",
+      "prompt",
+      "run",
+      "sample-size",
+      "script"
+     ]
+    },
+    "artifact list-created": {
+     "tool": "list_created_artifacts",
+     "flags": [
+      "kind"
+     ]
+    },
+    "note list": {
+     "tool": "list_notes",
+     "flags": [
+      "folder",
+      "limit"
+     ]
+    },
+    "note get": {
+     "tool": "get_note",
+     "flags": [
+      "match-case",
+      "note-id",
+      "search"
+     ]
+    },
+    "dataframe open": {
+     "tool": "select_data_frame",
+     "flags": [
+      "data-frame",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "chart open": {
+     "tool": "open_chart",
+     "flags": [
+      "chart-id",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "note open": {
+     "tool": "open_note",
+     "flags": [
+      "action",
+      "execution-id",
+      "idempotency-key",
+      "note-id",
+      "reimport",
+      "title"
+     ]
+    },
+    "note add": {
+     "tool": "create_note",
+     "flags": [
+      "execution-id",
+      "folder",
+      "idempotency-key",
+      "markdown",
+      "settings",
+      "title"
+     ]
+    },
+    "note edit": {
+     "tool": "update_note",
+     "flags": [
+      "base-rev",
+      "edits",
+      "execution-id",
+      "expected-revision",
+      "idempotency-key",
+      "markdown",
+      "mode",
+      "note-id",
+      "replace",
+      "settings",
+      "title"
+     ]
+    },
+    "chart list-maps": {
+     "tool": "list_chart_maps",
+     "flags": []
+    },
+    "chart install-map": {
+     "tool": "install_chart_map",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "name"
+     ]
+    },
+    "chart list-settings": {
+     "tool": "list_chart_settings",
+     "flags": [
+      "marker",
+      "search",
+      "section",
+      "setting"
+     ]
+    },
+    "chart get-summary-prompt": {
+     "tool": "get_chart_summary_prompt",
+     "flags": [
+      "chart-id"
+     ]
+    },
+    "chart save-ai-summary": {
+     "tool": "save_chart_ai_summary",
+     "flags": [
+      "chart-id",
+      "execution-id",
+      "idempotency-key",
+      "summary"
+     ]
+    },
+    "chart delete": {
+     "tool": "delete_chart",
+     "flags": [
+      "chart-id",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "analytics list-templates": {
+     "tool": "list_analytics_templates",
+     "flags": [
+      "all"
+     ]
+    },
+    "analytics get-template": {
+     "tool": "get_analytics_template",
+     "flags": [
+      "analysis-type",
+      "id"
+     ]
+    },
+    "analytics get-summary-prompt": {
+     "tool": "get_analytics_summary_prompt",
+     "flags": [
+      "analytics-id"
+     ]
+    },
+    "analytics save-ai-summary": {
+     "tool": "save_analytics_ai_summary",
+     "flags": [
+      "analytics-id",
+      "execution-id",
+      "idempotency-key",
+      "summary"
+     ]
+    },
+    "analytics edit": {
+     "tool": "update_analytics",
+     "flags": [
+      "analysis-type",
+      "analytics-id",
+      "color-by",
+      "comment",
+      "data-frame",
+      "data-frame-id",
+      "execution-id",
+      "expected-revision",
+      "filters",
+      "idempotency-key",
+      "output-settings",
+      "repeat-by",
+      "settings",
+      "slots",
+      "step",
+      "title"
+     ]
+    },
+    "analytics delete": {
+     "tool": "delete_analytics",
+     "flags": [
+      "analytics-id",
+      "data-frame",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "dataframe get-command": {
+     "tool": "get_wrangling_command",
+     "flags": [
+      "column-type",
+      "command"
+     ]
+    },
+    "dataframe get-source-params": {
+     "tool": "get_data_source_params",
+     "flags": [
+      "type"
+     ]
+    },
+    "dataframe list-sftp-files": {
+     "tool": "list_sftp_files",
+     "flags": [
+      "connection-id",
+      "folder"
+     ]
+    },
+    "dataframe get-summary-view": {
+     "tool": "get_summary_view",
+     "flags": [
+      "column-keyword",
+      "column-keyword-match",
+      "column-types",
+      "highlight",
+      "mode",
+      "row-filter",
+      "sort-by",
+      "sort-order",
+      "target-column"
+     ]
+    },
+    "dataframe create-branch": {
+     "tool": "create_branch",
+     "flags": [
+      "data-frame",
+      "description",
+      "execution-id",
+      "from-step",
+      "idempotency-key",
+      "name"
+     ]
+    },
+    "dataframe move-branch": {
+     "tool": "move_branch",
+     "flags": [
+      "branch",
+      "execution-id",
+      "idempotency-key",
+      "to-step"
+     ]
+    },
+    "dataframe delete-branch": {
+     "tool": "delete_branch",
+     "flags": [
+      "branch",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "dataframe delete": {
+     "tool": "delete_data_frame",
+     "flags": [
+      "acknowledged-ids",
+      "data-frame-id",
+      "delete-contents",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "dataframe set-step-disabled": {
+     "tool": "set_step_disabled",
+     "flags": [
+      "data-frame",
+      "disabled",
+      "execution-id",
+      "idempotency-key",
+      "step-name"
+     ]
+    },
+    "dataframe set-step-cache": {
+     "tool": "set_step_cache",
+     "flags": [
+      "action",
+      "data-frame",
+      "execution-id",
+      "idempotency-key",
+      "step-name"
+     ]
+    },
+    "dataframe delete-step": {
+     "tool": "delete_wrangling_step",
+     "flags": [
+      "count",
+      "dataframe-id",
+      "execution-id",
+      "idempotency-key",
+      "mode",
+      "publish-marker-target-step-id",
+      "step-name"
+     ]
+    },
+    "dataframe run-r": {
+     "tool": "execute_r_script",
+     "flags": [
+      "data-frame-id",
+      "execution-id",
+      "idempotency-key",
+      "limit",
+      "metric-name",
+      "offset",
+      "r-script",
+      "retrieve-result"
+     ]
+    },
+    "dataframe lookup-reference": {
+     "tool": "lookup_reference",
+     "flags": [
+      "intent",
+      "language",
+      "query"
+     ]
+    },
+    "dataframe identify-source": {
+     "tool": "identify_data_source",
+     "flags": [
+      "data-source",
+      "intent"
+     ]
+    },
+    "connection request-creation": {
+     "tool": "request_connection_creation",
+     "flags": [
+      "conn-name",
+      "conn-type",
+      "connection-id",
+      "db-type",
+      "fields",
+      "force-new",
+      "intent",
+      "migrate-from-connection-id"
+     ]
+    },
+    "dataframe list-pdf-tables": {
+     "tool": "list_pdf_tables",
+     "flags": [
+      "install-docling",
+      "intent",
+      "pdf-path"
+     ]
+    },
+    "dataframe extract-pdf-tables": {
+     "tool": "extract_pdf_tables",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "install-docling",
+      "intent",
+      "pdf-path",
+      "table-index"
+     ]
+    },
+    "connection lookup": {
+     "tool": "lookup_connection",
+     "flags": [
+      "intent",
+      "query"
+     ]
+    },
+    "dataframe read-file-header": {
+     "tool": "read_file_header",
+     "flags": [
+      "encoding",
+      "file-path",
+      "head-bytes",
+      "intent"
+     ]
+    },
+    "connection search-schema": {
+     "tool": "search_schema",
+     "flags": [
+      "collection-id",
+      "collection-name",
+      "connection-id",
+      "intent",
+      "path"
+     ]
+    },
+    "connection sample-collections": {
+     "tool": "sample_collections",
+     "flags": [
+      "collection-names",
+      "connection-id",
+      "force",
+      "intent",
+      "sample-size"
+     ]
+    },
+    "connection save-schema-info": {
+     "tool": "save_schema_info",
+     "flags": [
+      "collections",
+      "connection-id",
+      "execution-id",
+      "idempotency-key",
+      "intent",
+      "namespaces",
+      "replace-collections",
+      "server-version"
+     ]
+    },
+    "connection list-schema-nodes": {
+     "tool": "list_schema_nodes",
+     "flags": [
+      "connection-id",
+      "intent",
+      "path"
+     ]
+    },
+    "dataframe create-source": {
+     "tool": "create_data_source",
+     "flags": [
+      "col-types",
+      "connection-ids",
+      "data-frame-name",
+      "description",
+      "execution-id",
+      "file",
+      "folder",
+      "idempotency-key",
+      "r-script",
+      "sheet",
+      "source",
+      "title"
+     ]
+    },
+    "dataframe replace-source": {
+     "tool": "replace_data_source",
+     "flags": [
+      "connection-ids",
+      "data-frame-id",
+      "execution-id",
+      "file",
+      "idempotency-key",
+      "r-script",
+      "sheet",
+      "source"
+     ]
+    },
+    "note ask-ai": {
+     "tool": "ask_note_ai",
+     "flags": [
+      "action",
+      "audience",
+      "execution-id",
+      "idempotency-key",
+      "language",
+      "length",
+      "markdown",
+      "note-id",
+      "prompt",
+      "reading-level",
+      "tone"
+     ]
+    },
+    "note delete": {
+     "tool": "delete_note",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "note-id"
+     ]
+    },
+    "note publish": {
+     "tool": "publish_note",
+     "flags": [
+      "change-description",
+      "execution-id",
+      "idempotency-key",
+      "note-id",
+      "tags",
+      "team"
+     ]
+    },
+    "dashboard list": {
+     "tool": "list_dashboards",
+     "flags": []
+    },
+    "dashboard get": {
+     "tool": "get_dashboard",
+     "flags": [
+      "dashboard-id"
+     ]
+    },
+    "dashboard get-image": {
+     "tool": "get_dashboard_image",
+     "flags": [
+      "dashboard-id",
+      "page"
+     ]
+    },
+    "note get-image": {
+     "tool": "get_note_image",
+     "flags": [
+      "note-id"
+     ]
+    },
+    "dashboard validate": {
+     "tool": "validate_dashboard",
+     "flags": [
+      "mode",
+      "pages",
+      "settings",
+      "title",
+      "variables"
+     ]
+    },
+    "dashboard create": {
+     "tool": "create_dashboard",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "mode",
+      "pages",
+      "settings",
+      "title",
+      "variables"
+     ]
+    },
+    "dashboard edit": {
+     "tool": "update_dashboard",
+     "flags": [
+      "base-rev",
+      "dashboard-id",
+      "edit-panel",
+      "edits",
+      "execution-id",
+      "idempotency-key",
+      "mode",
+      "pages",
+      "settings",
+      "title",
+      "variables"
+     ]
+    },
+    "dashboard set-parameter-value": {
+     "tool": "select_dashboard_parameter",
+     "flags": [
+      "dashboard-id",
+      "execution-id",
+      "idempotency-key",
+      "name",
+      "value"
+     ]
+    },
+    "dashboard delete": {
+     "tool": "delete_dashboard",
+     "flags": [
+      "dashboard-id",
+      "execution-id",
+      "idempotency-key"
+     ]
+    },
+    "dashboard publish": {
+     "tool": "publish_dashboard",
+     "flags": [
+      "change-description",
+      "dashboard-id",
+      "execution-id",
+      "idempotency-key",
+      "tags",
+      "team"
+     ]
+    },
+    "dataframe publish": {
+     "tool": "publish_data_frame",
+     "flags": [
+      "as-new",
+      "change-description",
+      "data-frame-id",
+      "execution-id",
+      "idempotency-key",
+      "move-from-step",
+      "step-name",
+      "tags",
+      "team"
+     ]
+    },
+    "parameter get": {
+     "tool": "get_parameters",
+     "flags": [
+      "name"
+     ]
+    },
+    "parameter get-session": {
+     "tool": "get_session_parameters",
+     "flags": [
+      "name"
+     ]
+    },
+    "parameter save": {
+     "tool": "save_parameter",
+     "flags": [
+      "all-values-type",
+      "display-name",
+      "empty-value-type",
+      "execution-id",
+      "folder",
+      "idempotency-key",
+      "lov-widget-type",
+      "max",
+      "min",
+      "multivalued",
+      "name",
+      "options",
+      "options-data-frame-name",
+      "options-date-n-value",
+      "options-date-value-type",
+      "options-display-name-column-name",
+      "options-dynamic",
+      "options-transform-name",
+      "options-type",
+      "options-value-column-name",
+      "step",
+      "support-ignore",
+      "type",
+      "use-all-values-as-default-values",
+      "use-display-name",
+      "use-empty-as-default-value",
+      "use-specific-label-column",
+      "value",
+      "value-scope"
+     ]
+    },
+    "parameter rename": {
+     "tool": "rename_parameter",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "name",
+      "new-name"
+     ]
+    },
+    "parameter delete": {
+     "tool": "delete_parameter",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "name"
+     ]
+    },
+    "connection get": {
+     "tool": "get_connections",
+     "flags": [
+      "connection-id",
+      "detail"
+     ]
+    },
+    "connection validate": {
+     "tool": "validate_connection",
+     "flags": [
+      "id"
+     ]
+    },
+    "connection save": {
+     "tool": "save_connection",
+     "flags": [
+      "conn-type",
+      "connection-id",
+      "execution-id",
+      "fields",
+      "idempotency-key",
+      "name",
+      "type"
+     ]
+    },
+    "connection delete": {
+     "tool": "delete_connection",
+     "flags": [
+      "connection-id",
+      "execution-id",
+      "force",
+      "idempotency-key"
+     ]
+    },
+    "published list": {
+     "tool": "list_published",
+     "flags": [
+      "verify"
+     ]
+    },
+    "team list": {
+     "tool": "list_teams",
+     "flags": []
+    },
+    "published unpublish": {
+     "tool": "unpublish",
+     "flags": [
+      "execution-id",
+      "id",
+      "idempotency-key"
+     ]
+    },
+    "project read-catalog": {
+     "tool": "read_catalog",
+     "flags": [
+      "include"
+     ]
+    },
+    "project get-history": {
+     "tool": "get_project_history",
+     "flags": [
+      "limit",
+      "query"
+     ]
+    },
+    "project diagnose-history": {
+     "tool": "diagnose_project_history",
+     "flags": [
+      "max-commits"
+     ]
+    },
+    "settings get": {
+     "tool": "get_system_settings",
+     "flags": [
+      "keys"
+     ]
+    },
+    "settings edit": {
+     "tool": "update_system_settings",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "settings"
+     ]
+    },
+    "dictionary get": {
+     "tool": "get_dictionaries",
+     "flags": [
+      "dictionary-id",
+      "type"
+     ]
+    },
+    "dictionary save": {
+     "tool": "save_dictionary",
+     "flags": [
+      "dictionary-id",
+      "display-name",
+      "execution-id",
+      "idempotency-key",
+      "mode",
+      "type",
+      "words"
+     ]
+    },
+    "palette get": {
+     "tool": "get_palettes",
+     "flags": [
+      "palette-id"
+     ]
+    },
+    "palette save": {
+     "tool": "save_palette",
+     "flags": [
+      "colors",
+      "display-name",
+      "execution-id",
+      "idempotency-key",
+      "palette-id",
+      "text-colors"
+     ]
+    },
+    "palette delete": {
+     "tool": "delete_palette",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "palette-id"
+     ]
+    },
+    "aifunction get-presets": {
+     "tool": "get_ai_function_presets",
+     "flags": [
+      "id",
+      "title"
+     ]
+    },
+    "aifunction get-templates": {
+     "tool": "get_ai_function_templates",
+     "flags": [
+      "template-id"
+     ]
+    },
+    "aifunction save-template": {
+     "tool": "save_ai_function_template",
+     "flags": [
+      "display-name",
+      "execution-id",
+      "idempotency-key",
+      "prompt",
+      "template-id"
+     ]
+    },
+    "aifunction delete-template": {
+     "tool": "delete_ai_function_template",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "template-id"
+     ]
+    },
+    "noteprompt get-templates": {
+     "tool": "get_note_prompt_templates",
+     "flags": [
+      "template-id"
+     ]
+    },
+    "noteprompt save-template": {
+     "tool": "save_note_prompt_template",
+     "flags": [
+      "display-name",
+      "execution-id",
+      "idempotency-key",
+      "prompt",
+      "template-id"
+     ]
+    },
+    "noteprompt delete-template": {
+     "tool": "delete_note_prompt_template",
+     "flags": [
+      "execution-id",
+      "idempotency-key",
+      "template-id"
+     ]
+    },
+    "catalog search": {
+     "tool": "search_catalog",
+     "flags": [
+      "limit",
+      "offset",
+      "query"
+     ]
+    },
+    "catalog fetch": {
+     "tool": "fetch_catalog_item",
+     "flags": [
+      "id",
+      "language"
+     ]
+    },
+    "catalog get-schema": {
+     "tool": "get_catalog_schema",
+     "flags": [
+      "column-query",
+      "columns",
+      "detail",
+      "id",
+      "language",
+      "url"
+     ]
+    },
+    "catalog preview": {
+     "tool": "preview_catalog_data",
+     "flags": [
+      "id",
+      "limit",
+      "offset",
+      "url"
+     ]
+    },
+    "catalog query": {
+     "tool": "query_catalog_data",
+     "flags": [
+      "allow-many-to-many",
+      "columns",
+      "dataset-id",
+      "datasets",
+      "dimensions",
+      "filters",
+      "include-answer-context",
+      "joins",
+      "language",
+      "limit",
+      "metrics",
+      "mode",
+      "root-alias",
+      "sort",
+      "source-filters"
+     ]
+    },
+    "catalog update": {
+     "tool": "update_catalog_item",
+     "flags": [
+      "column-descriptions",
+      "description",
+      "execution-id",
+      "id",
+      "idempotency-key"
+     ]
+    },
+    "catalog delete": {
+     "tool": "delete_catalog_item",
+     "flags": [
+      "execution-id",
+      "id",
+      "idempotency-key"
+     ]
+    },
+    "catalog get-schedule": {
+     "tool": "get_catalog_schedule",
+     "flags": [
+      "id"
+     ]
+    },
+    "catalog set-schedule": {
+     "tool": "set_catalog_schedule",
+     "flags": [
+      "end-date",
+      "execution-id",
+      "id",
+      "idempotency-key",
+      "notify",
+      "schedule"
+     ]
+    },
+    "catalog publish-file": {
+     "tool": "publish_file_to_catalog",
+     "flags": [
+      "delimiter",
+      "description",
+      "encoding",
+      "execution-id",
+      "file-path",
+      "has-header",
+      "idempotency-key",
+      "sheet",
+      "skip-rows",
+      "tags",
+      "title"
+     ]
+    }
+   },
+   "flags": [
+    "acknowledged-ids",
+    "action",
+    "all",
+    "all-values-type",
+    "allow-many-to-many",
+    "analysis-type",
+    "analytics-id",
+    "answer",
+    "artifact-id",
+    "as-new",
+    "aspect-ratio",
+    "audience",
+    "axes",
+    "base-rev",
+    "before-step",
+    "branch",
+    "change-description",
+    "changes",
+    "chart-id",
+    "check-downstream",
+    "code",
+    "col-types",
+    "collection-id",
+    "collection-name",
+    "collection-names",
+    "collections",
+    "color-by",
+    "colors",
+    "column-descriptions",
+    "column-keyword",
+    "column-keyword-match",
+    "column-query",
+    "column-type",
+    "column-types",
+    "columns",
+    "command",
+    "comment",
+    "commit",
+    "conn-name",
+    "conn-type",
+    "connection-id",
+    "connection-ids",
+    "convert-to-git",
+    "copy",
+    "count",
+    "create-branch",
+    "dashboard-id",
+    "data-frame",
+    "data-frame-id",
+    "data-frame-name",
+    "data-frames",
+    "data-source",
+    "dataframe-id",
+    "dataset-id",
+    "datasets",
+    "db-type",
+    "delete-contents",
+    "delimiter",
+    "description",
+    "detail",
+    "dictionary-id",
+    "dimensions",
+    "disabled",
+    "display-name",
+    "edit-panel",
+    "edits",
+    "empty-value-type",
+    "encoding",
+    "end-date",
+    "exclude",
+    "execute",
+    "execution-id",
+    "expected-revision",
+    "fields",
+    "file",
+    "file-name",
+    "file-path",
+    "filters",
+    "folder",
+    "force",
+    "force-new",
+    "format",
+    "from-step",
+    "has-header",
+    "head-bytes",
+    "height",
+    "help",
+    "highlight",
+    "hint",
+    "id",
+    "idempotency-key",
+    "import-path",
+    "include",
+    "include-answer-context",
+    "include-evidence",
+    "include-referenced",
+    "input",
+    "insert-position",
+    "install-docling",
+    "intent",
+    "issue",
+    "item",
+    "item-id",
+    "joins",
+    "json",
+    "keep-only",
+    "keys",
+    "kind",
+    "language",
+    "length",
+    "limit",
+    "limit-matches-per-project",
+    "limit-projects",
+    "lov-widget-type",
+    "markdown",
+    "marker",
+    "match-case",
+    "max",
+    "max-commits",
+    "metric-name",
+    "metrics",
+    "migrate-from-connection-id",
+    "min",
+    "mode",
+    "move-from-step",
+    "multivalued",
+    "name",
+    "namespaces",
+    "new-name",
+    "no-wait",
+    "note-id",
+    "notify",
+    "notify-team",
+    "offset",
+    "operation-id",
+    "options",
+    "options-data-frame-name",
+    "options-date-n-value",
+    "options-date-value-type",
+    "options-display-name-column-name",
+    "options-dynamic",
+    "options-transform-name",
+    "options-type",
+    "options-value-column-name",
+    "output",
+    "output-id",
+    "output-settings",
+    "output-type",
+    "output-types",
+    "overwrite",
+    "page",
+    "pages",
+    "palette-id",
+    "parameter-filters",
+    "params",
+    "path",
+    "pdf-path",
+    "per-repeat",
+    "placement-rationales",
+    "preview-token",
+    "project",
+    "prompt",
+    "proposal",
+    "proposal-id",
+    "publish-marker-target-step-id",
+    "query",
+    "quiet",
+    "r-script",
+    "reading-level",
+    "reason",
+    "reasons",
+    "reimport",
+    "reimport-sources",
+    "reopen",
+    "repeat-by",
+    "replace",
+    "replace-collections",
+    "retrieve-result",
+    "root-alias",
+    "row-filter",
+    "rows",
+    "run",
+    "safe-mode",
+    "sample-size",
+    "save-with-error",
+    "scale",
+    "schedule",
+    "scope",
+    "script",
+    "search",
+    "section",
+    "selection",
+    "server-version",
+    "setting",
+    "settings",
+    "sheet",
+    "show-in-view",
+    "skip-rows",
+    "slots",
+    "sort",
+    "sort-by",
+    "sort-order",
+    "source",
+    "source-filters",
+    "step",
+    "step-name",
+    "steps",
+    "summary",
+    "support-ignore",
+    "table-index",
+    "tags",
+    "target-column",
+    "team",
+    "template-id",
+    "text-colors",
+    "thresholds",
+    "timeout",
+    "title",
+    "to-dataframe-id",
+    "to-project-id",
+    "to-step",
+    "tone",
+    "tool",
+    "topic",
+    "type",
+    "types",
+    "url",
+    "use-all-values-as-default-values",
+    "use-display-name",
+    "use-empty-as-default-value",
+    "use-specific-label-column",
+    "value",
+    "value-scope",
+    "variables",
+    "verbose",
+    "verification",
+    "verify",
+    "version",
+    "wait-ms",
+    "width",
+    "with-steps",
+    "words",
+    "yes"
+   ],
+   "gone": [],
+   "goneFlags": [],
+   "goneCommands": [],
+   "globalFlags": [
+    "help",
+    "input",
+    "json",
+    "no-wait",
+    "project",
+    "quiet",
+    "timeout",
+    "verbose",
+    "version",
+    "yes"
+   ]
+  },
+  "server-mcp": {
+   "tools": {
+    "search": {
+     "args": [
+      "detail",
+      "limit",
+      "offset",
+      "query",
+      "scope",
+      "semantic",
+      "team",
+      "type"
+     ],
+     "required": [],
+     "enums": [
+      "all",
+      "analytics",
+      "chart",
+      "dashboard",
+      "data",
+      "full",
+      "light",
+      "mine",
+      "note",
+      "page",
+      "shared",
+      "slide",
+      "team"
+     ]
+    },
+    "fetch": {
+     "args": [
+      "cursor",
+      "id",
+      "include_toc",
+      "language",
+      "query",
+      "section"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "dataframe_get_schema": {
+     "args": [
+      "detail",
+      "id",
+      "include_unapproved",
+      "language"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "full",
+      "ja",
+      "light"
+     ]
+    },
+    "dataframe_preview": {
+     "args": [
+      "id",
+      "limit",
+      "offset"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "chart_get_data": {
+     "args": [
+      "chart",
+      "id",
+      "limit",
+      "offset"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "chart_get_image": {
+     "args": [
+      "chart",
+      "id"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "analytics_get_result": {
+     "args": [
+      "analytics",
+      "id",
+      "limit",
+      "tables"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "query_dataset": {
+     "args": [
+      "alias",
+      "allow_many_to_many",
+      "and",
+      "column",
+      "columns",
+      "dataset_id",
+      "datasets",
+      "dimensions",
+      "direction",
+      "field",
+      "filters",
+      "function",
+      "granularity",
+      "id",
+      "joins",
+      "left_alias",
+      "left_column",
+      "limit",
+      "metrics",
+      "mode",
+      "on",
+      "operator",
+      "or",
+      "queries",
+      "right_alias",
+      "right_column",
+      "root_alias",
+      "sort",
+      "source_filters",
+      "sql",
+      "type",
+      "value",
+      "values"
+     ],
+     "required": [],
+     "enums": [
+      "aggregate",
+      "asc",
+      "avg",
+      "between",
+      "contains",
+      "count",
+      "count_distinct",
+      "count_rows",
+      "day",
+      "desc",
+      "ends_with",
+      "eq",
+      "full",
+      "gt",
+      "gte",
+      "hour",
+      "in",
+      "inner",
+      "is_not_null",
+      "is_null",
+      "left",
+      "lt",
+      "lte",
+      "max",
+      "min",
+      "minute",
+      "month",
+      "ne",
+      "not_in",
+      "quarter",
+      "right",
+      "rows",
+      "second",
+      "starts_with",
+      "sum",
+      "week",
+      "year"
+     ]
+    },
+    "chart_query": {
+     "args": [
+      "alias",
+      "and",
+      "chart",
+      "column",
+      "columns",
+      "denominator",
+      "dimensions",
+      "direction",
+      "field",
+      "filters",
+      "function",
+      "granularity",
+      "id",
+      "limit",
+      "metrics",
+      "mode",
+      "numerator",
+      "of",
+      "offset",
+      "operator",
+      "or",
+      "order_by",
+      "queries",
+      "sort",
+      "unit",
+      "unpivot",
+      "value",
+      "values",
+      "within"
+     ],
+     "required": [],
+     "enums": [
+      "aggregate",
+      "asc",
+      "avg",
+      "between",
+      "contains",
+      "count",
+      "count_distinct",
+      "count_rows",
+      "day",
+      "desc",
+      "ends_with",
+      "eq",
+      "gt",
+      "gte",
+      "hour",
+      "in",
+      "is_not_null",
+      "is_null",
+      "lag",
+      "lt",
+      "lte",
+      "max",
+      "min",
+      "minute",
+      "month",
+      "ne",
+      "not_in",
+      "pct_change",
+      "pct_of_total",
+      "quarter",
+      "ratio",
+      "rows",
+      "second",
+      "starts_with",
+      "sum",
+      "week",
+      "year"
+     ]
+    },
+    "dataframe_export": {
+     "args": [
+      "alias",
+      "and",
+      "column",
+      "columns",
+      "dataset_id",
+      "dimensions",
+      "direction",
+      "field",
+      "filters",
+      "format",
+      "function",
+      "granularity",
+      "limit",
+      "metrics",
+      "mode",
+      "operator",
+      "or",
+      "sort",
+      "value",
+      "values"
+     ],
+     "required": [
+      "dataset_id",
+      "mode"
+     ],
+     "enums": [
+      "aggregate",
+      "asc",
+      "avg",
+      "between",
+      "contains",
+      "count",
+      "count_distinct",
+      "count_rows",
+      "csv",
+      "day",
+      "desc",
+      "ends_with",
+      "eq",
+      "gt",
+      "gte",
+      "hour",
+      "in",
+      "is_not_null",
+      "is_null",
+      "lt",
+      "lte",
+      "max",
+      "min",
+      "minute",
+      "month",
+      "ne",
+      "not_in",
+      "parquet",
+      "quarter",
+      "rows",
+      "second",
+      "starts_with",
+      "sum",
+      "week",
+      "year"
+     ]
+    },
+    "dataframe_get_wrangling": {
+     "args": [
+      "column",
+      "cursor",
+      "id",
+      "include_scripts",
+      "language",
+      "steps"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "desktop_mcp_setup_guide": {
+     "args": [
+      "client"
+     ],
+     "required": [],
+     "enums": [
+      "antigravity",
+      "claude_code",
+      "codex",
+      "cursor"
+     ]
+    },
+    "get_page_guide": {
+     "args": [
+      "client"
+     ],
+     "required": [],
+     "enums": [
+      "antigravity",
+      "chatgpt",
+      "claude",
+      "claude_code",
+      "copilot",
+      "other"
+     ]
+    },
+    "page_publish": {
+     "args": [
+      "datasets",
+      "description",
+      "html",
+      "html_source",
+      "team",
+      "thumbnail",
+      "title",
+      "version_comment"
+     ],
+     "required": [
+      "title"
+     ],
+     "enums": [
+      "inline",
+      "upload_url"
+     ]
+    },
+    "page_update": {
+     "args": [
+      "base_version",
+      "datasets",
+      "description",
+      "edits",
+      "html",
+      "html_source",
+      "new_string",
+      "old_string",
+      "page_id",
+      "replace_all",
+      "thumbnail",
+      "thumbnail_source",
+      "title",
+      "version_comment"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": [
+      "inline",
+      "upload_url"
+     ]
+    },
+    "page_list": {
+     "args": [
+      "dataset_id",
+      "limit",
+      "scope"
+     ],
+     "required": [],
+     "enums": [
+      "mine",
+      "shared"
+     ]
+    },
+    "page_get": {
+     "args": [
+      "lines",
+      "page_id",
+      "search",
+      "version"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": []
+    },
+    "page_check": {
+     "args": [
+      "page_id",
+      "version"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": []
+    },
+    "page_delete": {
+     "args": [
+      "page_id"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": []
+    },
+    "get_account_plan": {
+     "args": [],
+     "required": [],
+     "enums": []
+    },
+    "get_account_usage": {
+     "args": [
+      "resource"
+     ],
+     "required": [],
+     "enums": [
+      "active_schedules",
+      "ai_credits",
+      "catalog_datasets",
+      "private_sharees",
+      "published_pages",
+      "rows_per_dataset",
+      "storage_bytes"
+     ]
+    },
+    "dataframe_import_upload": {
+     "args": [
+      "file_name",
+      "file_size_bytes"
+     ],
+     "required": [
+      "file_name"
+     ],
+     "enums": []
+    },
+    "dataframe_import": {
+     "args": [
+      "all_text",
+      "column_types",
+      "comment",
+      "decimal_mark",
+      "delimiter",
+      "description",
+      "drive_id",
+      "dry_run",
+      "encoding",
+      "exclude_columns",
+      "grouping_mark",
+      "header_row",
+      "import_id",
+      "na_values",
+      "options",
+      "owner",
+      "preview_rows",
+      "quote",
+      "sheets",
+      "skip_rows",
+      "source",
+      "spreadsheet",
+      "team",
+      "time_zone",
+      "title",
+      "trim_whitespace",
+      "type",
+      "visibility",
+      "wait_seconds",
+      "worksheet"
+     ],
+     "required": [
+      "source"
+     ],
+     "enums": [
+      "\"",
+      "'",
+      ",",
+      ".",
+      "auto",
+      "character",
+      "csv",
+      "date",
+      "datetime",
+      "excel",
+      "google_sheets",
+      "integer",
+      "logical",
+      "none",
+      "numeric",
+      "private",
+      "public",
+      "team",
+      "time",
+      "url",
+      "user"
+     ]
+    },
+    "dataframe_import_status": {
+     "args": [
+      "import_id"
+     ],
+     "required": [
+      "import_id"
+     ],
+     "enums": []
+    },
+    "dataframe_import_google_list": {
+     "args": [
+      "cursor",
+      "drive_id",
+      "query",
+      "spreadsheet_id"
+     ],
+     "required": [],
+     "enums": []
+    }
+   },
+   "gone": [],
+   "goneFlags": []
+  },
+  "server-cli": {
+   "tools": {
+    "search": {
+     "args": [
+      "detail",
+      "limit",
+      "offset",
+      "query",
+      "scope",
+      "semantic",
+      "team",
+      "type"
+     ],
+     "required": [],
+     "enums": [
+      "all",
+      "analytics",
+      "chart",
+      "dashboard",
+      "data",
+      "full",
+      "light",
+      "mine",
+      "note",
+      "page",
+      "shared",
+      "slide",
+      "team"
+     ]
+    },
+    "fetch": {
+     "args": [
+      "cursor",
+      "id",
+      "include_toc",
+      "language",
+      "query",
+      "section"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "dataframe_get_schema": {
+     "args": [
+      "detail",
+      "id",
+      "include_unapproved",
+      "language"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "full",
+      "ja",
+      "light"
+     ]
+    },
+    "dataframe_preview": {
+     "args": [
+      "id",
+      "limit",
+      "offset"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "chart_get_data": {
+     "args": [
+      "chart",
+      "id",
+      "limit",
+      "offset"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "chart_get_image": {
+     "args": [
+      "chart",
+      "id"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "analytics_get_result": {
+     "args": [
+      "analytics",
+      "id",
+      "limit",
+      "tables"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": []
+    },
+    "query_dataset": {
+     "args": [
+      "alias",
+      "allow_many_to_many",
+      "and",
+      "column",
+      "columns",
+      "dataset_id",
+      "datasets",
+      "dimensions",
+      "direction",
+      "field",
+      "filters",
+      "function",
+      "granularity",
+      "id",
+      "joins",
+      "left_alias",
+      "left_column",
+      "limit",
+      "metrics",
+      "mode",
+      "on",
+      "operator",
+      "or",
+      "queries",
+      "right_alias",
+      "right_column",
+      "root_alias",
+      "sort",
+      "source_filters",
+      "sql",
+      "type",
+      "value",
+      "values"
+     ],
+     "required": [],
+     "enums": [
+      "aggregate",
+      "asc",
+      "avg",
+      "between",
+      "contains",
+      "count",
+      "count_distinct",
+      "count_rows",
+      "day",
+      "desc",
+      "ends_with",
+      "eq",
+      "full",
+      "gt",
+      "gte",
+      "hour",
+      "in",
+      "inner",
+      "is_not_null",
+      "is_null",
+      "left",
+      "lt",
+      "lte",
+      "max",
+      "min",
+      "minute",
+      "month",
+      "ne",
+      "not_in",
+      "quarter",
+      "right",
+      "rows",
+      "second",
+      "starts_with",
+      "sum",
+      "week",
+      "year"
+     ]
+    },
+    "chart_query": {
+     "args": [
+      "alias",
+      "and",
+      "chart",
+      "column",
+      "columns",
+      "denominator",
+      "dimensions",
+      "direction",
+      "field",
+      "filters",
+      "function",
+      "granularity",
+      "id",
+      "limit",
+      "metrics",
+      "mode",
+      "numerator",
+      "of",
+      "offset",
+      "operator",
+      "or",
+      "order_by",
+      "queries",
+      "sort",
+      "unit",
+      "unpivot",
+      "value",
+      "values",
+      "within"
+     ],
+     "required": [],
+     "enums": [
+      "aggregate",
+      "asc",
+      "avg",
+      "between",
+      "contains",
+      "count",
+      "count_distinct",
+      "count_rows",
+      "day",
+      "desc",
+      "ends_with",
+      "eq",
+      "gt",
+      "gte",
+      "hour",
+      "in",
+      "is_not_null",
+      "is_null",
+      "lag",
+      "lt",
+      "lte",
+      "max",
+      "min",
+      "minute",
+      "month",
+      "ne",
+      "not_in",
+      "pct_change",
+      "pct_of_total",
+      "quarter",
+      "ratio",
+      "rows",
+      "second",
+      "starts_with",
+      "sum",
+      "week",
+      "year"
+     ]
+    },
+    "dataframe_export": {
+     "args": [
+      "alias",
+      "and",
+      "column",
+      "columns",
+      "dataset_id",
+      "dimensions",
+      "direction",
+      "field",
+      "filters",
+      "format",
+      "function",
+      "granularity",
+      "limit",
+      "metrics",
+      "mode",
+      "operator",
+      "or",
+      "sort",
+      "value",
+      "values"
+     ],
+     "required": [
+      "dataset_id",
+      "mode"
+     ],
+     "enums": [
+      "aggregate",
+      "asc",
+      "avg",
+      "between",
+      "contains",
+      "count",
+      "count_distinct",
+      "count_rows",
+      "csv",
+      "day",
+      "desc",
+      "ends_with",
+      "eq",
+      "gt",
+      "gte",
+      "hour",
+      "in",
+      "is_not_null",
+      "is_null",
+      "lt",
+      "lte",
+      "max",
+      "min",
+      "minute",
+      "month",
+      "ne",
+      "not_in",
+      "parquet",
+      "quarter",
+      "rows",
+      "second",
+      "starts_with",
+      "sum",
+      "week",
+      "year"
+     ]
+    },
+    "dataframe_get_wrangling": {
+     "args": [
+      "column",
+      "cursor",
+      "id",
+      "include_scripts",
+      "language",
+      "steps"
+     ],
+     "required": [
+      "id"
+     ],
+     "enums": [
+      "en",
+      "ja"
+     ]
+    },
+    "desktop_mcp_setup_guide": {
+     "args": [
+      "client"
+     ],
+     "required": [],
+     "enums": [
+      "antigravity",
+      "claude_code",
+      "codex",
+      "cursor"
+     ]
+    },
+    "get_page_guide": {
+     "args": [
+      "client"
+     ],
+     "required": [],
+     "enums": [
+      "antigravity",
+      "chatgpt",
+      "claude",
+      "claude_code",
+      "copilot",
+      "other"
+     ]
+    },
+    "page_publish": {
+     "args": [
+      "datasets",
+      "description",
+      "html",
+      "html_source",
+      "team",
+      "thumbnail",
+      "title",
+      "version_comment"
+     ],
+     "required": [
+      "title"
+     ],
+     "enums": [
+      "inline",
+      "upload_url"
+     ]
+    },
+    "page_update": {
+     "args": [
+      "base_version",
+      "datasets",
+      "description",
+      "edits",
+      "html",
+      "html_source",
+      "new_string",
+      "old_string",
+      "page_id",
+      "replace_all",
+      "thumbnail",
+      "thumbnail_source",
+      "title",
+      "version_comment"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": [
+      "inline",
+      "upload_url"
+     ]
+    },
+    "page_list": {
+     "args": [
+      "dataset_id",
+      "limit",
+      "scope"
+     ],
+     "required": [],
+     "enums": [
+      "mine",
+      "shared"
+     ]
+    },
+    "page_get": {
+     "args": [
+      "lines",
+      "page_id",
+      "search",
+      "version"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": []
+    },
+    "page_check": {
+     "args": [
+      "page_id",
+      "version"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": []
+    },
+    "page_delete": {
+     "args": [
+      "page_id"
+     ],
+     "required": [
+      "page_id"
+     ],
+     "enums": []
+    },
+    "get_account_plan": {
+     "args": [],
+     "required": [],
+     "enums": []
+    },
+    "get_account_usage": {
+     "args": [
+      "resource"
+     ],
+     "required": [],
+     "enums": [
+      "active_schedules",
+      "ai_credits",
+      "catalog_datasets",
+      "private_sharees",
+      "published_pages",
+      "rows_per_dataset",
+      "storage_bytes"
+     ]
+    },
+    "dataframe_import_upload": {
+     "args": [
+      "file_name",
+      "file_size_bytes"
+     ],
+     "required": [
+      "file_name"
+     ],
+     "enums": []
+    },
+    "dataframe_import": {
+     "args": [
+      "all_text",
+      "column_types",
+      "comment",
+      "decimal_mark",
+      "delimiter",
+      "description",
+      "drive_id",
+      "dry_run",
+      "encoding",
+      "exclude_columns",
+      "grouping_mark",
+      "header_row",
+      "import_id",
+      "na_values",
+      "options",
+      "owner",
+      "preview_rows",
+      "quote",
+      "sheets",
+      "skip_rows",
+      "source",
+      "spreadsheet",
+      "team",
+      "time_zone",
+      "title",
+      "trim_whitespace",
+      "type",
+      "visibility",
+      "wait_seconds",
+      "worksheet"
+     ],
+     "required": [
+      "source"
+     ],
+     "enums": [
+      "\"",
+      "'",
+      ",",
+      ".",
+      "auto",
+      "character",
+      "csv",
+      "date",
+      "datetime",
+      "excel",
+      "google_sheets",
+      "integer",
+      "logical",
+      "none",
+      "numeric",
+      "private",
+      "public",
+      "team",
+      "time",
+      "url",
+      "user"
+     ]
+    },
+    "dataframe_import_status": {
+     "args": [
+      "import_id"
+     ],
+     "required": [
+      "import_id"
+     ],
+     "enums": []
+    },
+    "dataframe_import_google_list": {
+     "args": [
+      "cursor",
+      "drive_id",
+      "query",
+      "spreadsheet_id"
+     ],
+     "required": [],
+     "enums": []
+    }
+   },
+   "commands": {
+    "server login": {
+     "tool": null,
+     "flags": [
+      "no-browser",
+      "url",
+      "with-token"
+     ]
+    },
+    "server logout": {
+     "tool": null,
+     "flags": []
+    },
+    "server status": {
+     "tool": null,
+     "flags": []
+    },
+    "server token": {
+     "tool": null,
+     "flags": [
+      "expires",
+      "name"
+     ]
+    },
+    "server tools": {
+     "tool": null,
+     "flags": []
+    },
+    "server call": {
+     "tool": null,
+     "flags": []
+    },
+    "server skill": {
+     "tool": null,
+     "flags": []
+    },
+    "server search": {
+     "tool": "search",
+     "flags": [
+      "detail",
+      "limit",
+      "offset",
+      "query",
+      "scope",
+      "semantic",
+      "team",
+      "type"
+     ]
+    },
+    "server fetch": {
+     "tool": "fetch",
+     "flags": [
+      "cursor",
+      "id",
+      "include-toc",
+      "language",
+      "query",
+      "section"
+     ]
+    },
+    "server dataframe get-schema": {
+     "tool": "dataframe_get_schema",
+     "flags": [
+      "detail",
+      "id",
+      "include-unapproved",
+      "language"
+     ]
+    },
+    "server dataframe preview": {
+     "tool": "dataframe_preview",
+     "flags": [
+      "id",
+      "limit",
+      "offset"
+     ]
+    },
+    "server chart get-data": {
+     "tool": "chart_get_data",
+     "flags": [
+      "chart",
+      "id",
+      "limit",
+      "offset"
+     ]
+    },
+    "server chart get-image": {
+     "tool": "chart_get_image",
+     "flags": [
+      "chart",
+      "id"
+     ]
+    },
+    "server analytics get-result": {
+     "tool": "analytics_get_result",
+     "flags": [
+      "analytics",
+      "id",
+      "limit",
+      "tables"
+     ]
+    },
+    "server dataset query": {
+     "tool": "query_dataset",
+     "flags": [
+      "allow-many-to-many",
+      "columns",
+      "dataset-id",
+      "datasets",
+      "dimensions",
+      "filters",
+      "joins",
+      "limit",
+      "metrics",
+      "mode",
+      "queries",
+      "root-alias",
+      "sort",
+      "source-filters",
+      "sql"
+     ]
+    },
+    "server chart query": {
+     "tool": "chart_query",
+     "flags": [
+      "chart",
+      "columns",
+      "dimensions",
+      "filters",
+      "id",
+      "limit",
+      "metrics",
+      "mode",
+      "queries",
+      "sort",
+      "unpivot"
+     ]
+    },
+    "server dataframe export": {
+     "tool": "dataframe_export",
+     "flags": [
+      "columns",
+      "dataset-id",
+      "dimensions",
+      "filters",
+      "format",
+      "limit",
+      "metrics",
+      "mode",
+      "sort"
+     ]
+    },
+    "server dataframe get-wrangling": {
+     "tool": "dataframe_get_wrangling",
+     "flags": [
+      "column",
+      "cursor",
+      "id",
+      "include-scripts",
+      "language",
+      "steps"
+     ]
+    },
+    "server desktop mcp-setup-guide": {
+     "tool": "desktop_mcp_setup_guide",
+     "flags": [
+      "client"
+     ]
+    },
+    "server page guide": {
+     "tool": "get_page_guide",
+     "flags": [
+      "client"
+     ]
+    },
+    "server page publish": {
+     "tool": "page_publish",
+     "flags": [
+      "datasets",
+      "description",
+      "html",
+      "html-source",
+      "team",
+      "thumbnail",
+      "title",
+      "version-comment"
+     ]
+    },
+    "server page update": {
+     "tool": "page_update",
+     "flags": [
+      "base-version",
+      "datasets",
+      "description",
+      "edits",
+      "html",
+      "html-source",
+      "page-id",
+      "thumbnail",
+      "thumbnail-source",
+      "title",
+      "version-comment"
+     ]
+    },
+    "server page list": {
+     "tool": "page_list",
+     "flags": [
+      "dataset-id",
+      "limit",
+      "scope"
+     ]
+    },
+    "server page get": {
+     "tool": "page_get",
+     "flags": [
+      "lines",
+      "page-id",
+      "search"
+     ]
+    },
+    "server page check": {
+     "tool": "page_check",
+     "flags": [
+      "page-id"
+     ]
+    },
+    "server page delete": {
+     "tool": "page_delete",
+     "flags": [
+      "page-id"
+     ]
+    },
+    "server account plan": {
+     "tool": "get_account_plan",
+     "flags": []
+    },
+    "server account usage": {
+     "tool": "get_account_usage",
+     "flags": [
+      "resource"
+     ]
+    },
+    "server dataframe import-upload": {
+     "tool": "dataframe_import_upload",
+     "flags": [
+      "file-name",
+      "file-size-bytes"
+     ]
+    },
+    "server dataframe import": {
+     "tool": "dataframe_import",
+     "flags": [
+      "description",
+      "drive-id",
+      "dry-run",
+      "import-id",
+      "options",
+      "owner",
+      "preview-rows",
+      "sheets",
+      "source",
+      "spreadsheet",
+      "title",
+      "visibility",
+      "wait-seconds",
+      "worksheet"
+     ]
+    },
+    "server dataframe import-status": {
+     "tool": "dataframe_import_status",
+     "flags": [
+      "import-id"
+     ]
+    },
+    "server dataframe import-google-list": {
+     "tool": "dataframe_import_google_list",
+     "flags": [
+      "cursor",
+      "drive-id",
+      "query",
+      "spreadsheet-id"
+     ]
+    }
+   },
+   "flags": [
+    "allow-many-to-many",
+    "analytics",
+    "base-version",
+    "chart",
+    "client",
+    "column",
+    "columns",
+    "cursor",
+    "dataset-id",
+    "datasets",
+    "description",
+    "detail",
+    "dimensions",
+    "drive-id",
+    "dry-run",
+    "edits",
+    "expires",
+    "file-name",
+    "file-size-bytes",
+    "filters",
+    "format",
+    "help",
+    "html",
+    "html-source",
+    "id",
+    "import-id",
+    "include-scripts",
+    "include-toc",
+    "include-unapproved",
+    "input",
+    "joins",
+    "json",
+    "language",
+    "limit",
+    "lines",
+    "metrics",
+    "mode",
+    "name",
+    "no-browser",
+    "no-wait",
+    "offset",
+    "options",
+    "output",
+    "owner",
+    "page-id",
+    "preview-rows",
+    "queries",
+    "query",
+    "quiet",
+    "resource",
+    "root-alias",
+    "scope",
+    "search",
+    "section",
+    "semantic",
+    "sheets",
+    "sort",
+    "source",
+    "source-filters",
+    "spreadsheet",
+    "spreadsheet-id",
+    "sql",
+    "steps",
+    "tables",
+    "team",
+    "thumbnail",
+    "thumbnail-source",
+    "timeout",
+    "title",
+    "type",
+    "unpivot",
+    "url",
+    "verbose",
+    "version",
+    "version-comment",
+    "visibility",
+    "wait-seconds",
+    "with-token",
+    "worksheet",
+    "yes"
+   ],
+   "gone": [],
+   "goneFlags": [
+    "token"
+   ],
+   "globalFlags": [
+    "help",
+    "input",
+    "json",
+    "no-wait",
+    "output",
+    "quiet",
+    "timeout",
+    "url",
+    "verbose",
+    "version",
+    "yes"
+   ]
+  }
+ }
+}
