@@ -3,7 +3,7 @@ title: "AI Assistant"
 description: "Ask AI in plain words to import data, wrangle it, build charts, run analyses, and write reports inside Exploratory Desktop."
 ---
 
-AI Assistant is a chat window inside Exploratory Desktop. When you ask for something like "Make a bar chart of sales by prefecture", the AI reads the data in your project and creates the chart or note there. What it creates is an ordinary chart or note, so you can edit it yourself afterward.
+AI Assistant is a chat window inside Exploratory Desktop. When you ask for something like "Make a bar chart of sales by prefecture", the AI reads your data and creates the chart in your project. What it creates is an ordinary chart or note, so you can edit it yourself afterward.
 
 ![A project screen with the AI Assistant window opened from the bottom right](ai-assistant/images/overview-01.png)
 

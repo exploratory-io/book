@@ -10,9 +10,9 @@ description: "What to do when the round button is missing, a reply does not arri
 
 Check these in order.
 
-1. In **System Settings**, choose **AI** and see whether **Enable AI Features** is checked.
+1. In [**System Settings**](/en/ai/ai-assistant/settings#ai-off), choose **AI** and see whether **Enable AI Features** is checked.
 2. See whether you are logged in to the server.
-3. Ask your team administrator whether your plan includes AI features.
+3. Check whether your plan includes AI features. If you use Exploratory in a team, ask your team administrator.
 
 <a id="read-only"></a>
 
@@ -28,13 +28,13 @@ If the input box says "Answer the question above", answer the confirmation card 
 
 ## The reply stopped partway
 
+- First, see whether the chart or note was already created. If it is complete, you do not need to ask again.
 - If you see "The reply to this request has not arrived yet.", click **Continue**.
 - If you see "Could not reach the Exploratory server.", check your internet connection and send the request again.
-- Before you ask again, see whether the chart or note was already created. That way you do not end up with two of the same thing.
 
 ## The result is not what you wanted
 
-- **It uses the wrong column**: Put the column name in quotation marks, such as: the total of "sales".
+- **It uses the wrong column**: Put the column name in quotation marks. For example, write: Show the total of "sales".
 - **It uses the wrong data**: Add the name of the data frame to your request.
 - **The AI keeps misunderstanding you**: Start a new session and describe what you want from the beginning. In a long conversation, earlier messages can affect the answer.
 
@@ -48,7 +48,7 @@ You may see the note "The reply says it is done, but the change may not have bee
 
 The reason appears near the button.
 
-- **"You edited the document after this change, so it cannot be undone here."**: You edited the document after the AI did. Ask the AI "Undo only your last change".
+- **"You edited the document after this change, so it cannot be undone here."**: You edited the document after the AI did. Tell the AI what to undo and what to keep, such as "Put the key points back to the earlier text, but keep the heading I edited". Then check the result on the screen.
 - **"This document was changed again later. Undo the later change first."**: Undo the changes one by one, starting with the newest reply.
 
 ## "This session was updated in another window" appears
@@ -57,4 +57,4 @@ The project screen and the note or dashboard editor are using the same conversat
 
 ## If nothing helps
 
-Write to us from [Contact Us](/en/ai/ai-assistant/settings#contact). Include your request and the message on the screen so that we can look into it faster.
+Write to us from [Contact Us](/en/ai/ai-assistant/settings#contact). If your plan does not show this button, send an email to support@exploratory.io. Include your request and the message on the screen so that we can look into it faster.

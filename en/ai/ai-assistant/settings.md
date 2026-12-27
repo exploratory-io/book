@@ -21,37 +21,39 @@ If you do not see **Settings**, click the button at the top left of the window t
 | Use AI Summary format | Explanations of charts and analyses use a short summary and bullet points |
 | Statistical quality reviewer | The AI checks its answer for mistakes in reading the statistics before it replies. Replies take longer |
 
-All of the switches are off at first. The same settings apply to all your projects.
+All of the switches are off at first. The picture shows the menu after only the first one was turned on. The same settings apply to all your projects.
 
 <a id="allow"></a>
 
 ## Allow create, edit and delete
 
-When this is off, the AI only reads your data and charts and answers questions. If you ask it to create something, it asks "Allow create, edit and delete?" Clicking **Allow and Continue** turns this switch on.
+When this is off, the AI only reads your data and charts and answers questions. The exception is [a fix for an error](/en/ai/ai-assistant/fix-errors#step): it runs when you click it, even when this is off. If you ask it to create something, it asks "Allow create, edit and delete?" Clicking **Allow and Continue** turns this switch on.
 
-To let the AI only read again, turn this switch off in **Settings**.
+To go back to reading only, turn this switch off in **Settings**.
 
-### Change how often the AI asks
+<a id="approval"></a>
 
-Even after you allow this, a [confirmation card](/en/ai/ai-assistant/review#confirm) appears before the AI deletes something, publishes, or runs R code. To stop being asked every time, do the following.
+### Choose which operations ask you first
 
-1. Click your name at the bottom left of Exploratory Desktop and choose **System Settings**.
+Even after you allow this, a [confirmation card](/en/ai/ai-assistant/review#confirm) appears before the AI deletes something, publishes, or changes settings. By default, the AI runs R code without asking. To change which operations ask you, do the following.
+
+1. At the top left of the project screen, click the **≡** menu to the right of the project name and choose **System Settings**.
 
 2. Choose **AI** in the menu on the left.
 
-3. Under **Approval for AI Assistant operations** (❶), check the operations that should run without asking.
+3. Under **Approval for AI Assistant operations** (❶), check the operations that may run without asking. Uncheck the ones you want the AI to ask about. Even when they are checked, the AI asks before it deletes a data frame if that would also delete or break charts or other items. **Run code and AI processing without asking** is checked from the start. While it is checked, the AI runs code and AI processing without asking.
 
-   ![Approval for AI Assistant operations in System Settings](images/settings-03.png)
+4. Click **OK** (❷) at the bottom of the dialog.
 
-4. Click **Save** at the bottom of the screen.
+   !["Approval for AI Assistant operations" and "OK" in System Settings](images/settings-03.png)
 
-We suggest leaving these unchecked until you are used to AI Assistant.
+We suggest leaving **Run changes, deletions and publishing without asking** unchecked until you are used to AI Assistant.
 
 <a id="credits"></a>
 
 ## Check your AI credits
 
-Each request you send to AI Assistant uses AI credits. The balance is shared with other AI features such as AI Data and AI Summary. How much a request uses depends on how much data the AI reads and how long the work takes.
+Most requests to AI Assistant use AI credits. For the exceptions, see [how credits are counted when you fix errors](/en/ai/ai-assistant/fix-errors#credits). The balance is shared with other AI features such as AI Data and AI Summary. How much a request uses depends on how much data the AI reads and how long the work takes.
 
 Two items appear at the bottom of the **Settings** menu.
 
@@ -62,7 +64,7 @@ When you run out, a dialog says "You've used all your AI credits for this month"
 
 ![The dialog that appears when you run out of AI credits](images/settings-04.png)
 
-Wait until the reset date, or use the links in the dialog to upgrade your plan or buy more AI credits. When you have credits again, click **Retry** to send the stopped request again.
+Wait until the reset date, or click **Upgrade Plan** or **Buy AI Credits**. When you have credits again, click **Retry** (❶) to send the stopped request again.
 
 To use fewer credits, start a new session when you change the topic. The longer a conversation gets, the more the AI has to read each time.
 
@@ -93,4 +95,10 @@ The AI Assistant window is hidden and a support window opens. Click the round pu
 
 ## If you do not want AI features
 
-In **System Settings**, choose **AI** and clear **Enable AI Features**. The round button disappears. Other AI features, such as AI Summary and AI Data, are turned off too.
+1. Click the **≡** menu to the right of the project name and choose **System Settings**. Choose **AI** in the menu on the left.
+
+2. Clear **Enable AI Features** (❶) and click **OK** (❷).
+
+   !["Enable AI Features" and "OK" in System Settings](images/settings-06.png)
+
+The round button disappears. Other AI features, such as AI Summary and AI Data, are turned off too. To use them again, check the box in the same place.

@@ -18,13 +18,13 @@ In this example, a **Create Calculation** step has the column name "quantity" mi
 
    The AI Assistant window opens, and the explanation starts in a new session.
 
-2. Read the explanation and click one of the fixes (❶) under **Choose a fix**.
+2. Read the explanation and click a fix (❶) under **Choose a fix**.
 
    ![The explanation of the cause, and the fixes under "Choose a fix"](images/fix-errors-02.png)
 
-   The fix runs as soon as you click it. The AI has already tried each fix on a copy of your data and shows only the ones that worked.
+   The fix runs as soon as you click it. The AI has already tried each fix on a copy of your data and shows only the ones that worked. Choose **Other** to write your own request instead.
 
-3. When you see "There is no error now.", the error is fixed.
+3. When you see "There is no error now.", the error is gone.
 
    ![The reply that says the fix was applied and the error is gone](images/fix-errors-03.png)
 
@@ -47,6 +47,8 @@ An analysis also shows an error when the data does not suit the method. For exam
    ![The explanation of an analysis error, and the "Let AI fix it" choice](images/fix-errors-04.png)
 
 This choice uses AI credits.
+
+<a id="credits"></a>
 
 ## How AI credits are counted
 

@@ -9,7 +9,7 @@ You will import a CSV file of orders and make a bar chart of sales by prefecture
 ## What you need
 
 - Exploratory Desktop on a plan that includes AI features. Log in to the server and connect to the internet.
-- The practice CSV file. [orders_en.csv](https://raw.githubusercontent.com/exploratory-io/book/master/en/ai/ai-assistant/data/orders_en.csv) has 50,000 order rows from a fictional retailer in Japan. Its columns include the order date, prefecture, channel, quantity, sales, and whether the item was returned.
+- The practice CSV file. [orders_en.csv](https://raw.githubusercontent.com/exploratory-io/book/master/en/ai/ai-assistant/data/orders_en.csv) has 50,000 order lines from a fictional retailer in Japan. Its columns include the order date, prefecture, channel, quantity, sales, and whether the item was returned.
 
 If you use your own data, replace the column names with yours.
 
@@ -35,31 +35,35 @@ If you cannot find the round button, see [The round button does not appear](/en/
 
    ![The "Import a file" choice](images/get-started-03.png)
 
-2. A choice appears above the input box. Click **Import orders_en.csv** (❶).
+2. The first time, a message above the input box says "To import a file, create, edit and delete must be allowed." Click **Allow and Continue** (❶).
 
-   ![The "Import orders_en.csv" choice that appears after you attach the file](images/get-started-04.png)
+   ![The permission message above the input box, with the "Allow and Continue" button](images/get-started-04.png)
 
-3. The first time the AI is about to create something in your project, it asks "Allow create, edit and delete?" Click **Allow and Continue** (❶).
+   After you allow this, the AI does not ask again, and the permission applies to all your projects. You can turn it off later in [Settings](/en/ai/ai-assistant/settings#allow). For some operations, such as deleting, a [confirmation card](/en/ai/ai-assistant/review#confirm) still appears.
 
-   ![The card that asks for permission to create, edit and delete, with the "Allow and Continue" button](images/get-started-05.png)
+3. A choice appears above the input box. Click **Import orders_en.csv** (❶).
 
-   You only allow this once. You can turn it off later in [Settings](/en/ai/ai-assistant/settings#allow).
+   ![The "Import orders_en.csv" choice](images/get-started-05.png)
 
 When the import finishes, the AI tells you the number of rows and columns. The new data also appears under **Data Frames** on the left.
 
 ![The reply after the import, and the new data in the data frame list on the left](images/get-started-06.png)
 
-Check that the reply says 50,000 rows.
+Check that the reply says 50,000 rows and 14 columns.
 
 ## 3. Ask for a chart
 
-1. Write this in the input box (❶).
+1. This is a new topic, so use a new session. If the session list is closed, click the button at the top left of the window (❶) to open it. Then click **New session** (❷).
 
-   ```text
+   ![The button that shows the session list, and "New session"](images/get-started-10.png)
+
+2. Write this in the input box (❶).
+
+   ```text wrap
    Make a bar chart of total sales by prefecture, sorted from highest to lowest
    ```
 
-2. Click the send button (❷). You can also press Command + Return on a Mac or Ctrl + Enter on Windows.
+3. Click the send button (❷). You can also press Command + Return on a Mac or Ctrl + Enter on Windows.
 
    ![The input box with a request, and the send button](images/get-started-07.png)
 
@@ -71,11 +75,11 @@ If the window covers the chart, drag the top of the window to move it, or click 
 
 ## 4. Ask for more
 
-**What you can do next** appears below the reply. Click a numbered choice to send it as your next request.
+**What you can do next** may appear below the reply. Each numbered choice (❶) is sent as your next request when you click it. If you plan to follow the examples on the next page with the same data, do not click one for now.
 
 ![The choices under "What you can do next" below the reply](images/get-started-09.png)
 
-For anything else, write in the input box. Within one session, the AI remembers what you said before, so a short request such as "Show only the top 10 in this chart" is enough.
+If no choices appear, or none of them fit, write in the input box. Within one session, the AI remembers what you said before, so a short request such as "Show only the top 10 in this chart" is enough.
 
 ## What to read next
 

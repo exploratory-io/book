@@ -22,41 +22,45 @@ If you select a data frame before you open the window, the AI takes your request
 
 ## Just ask a question
 
-```text
+```text wrap
 Which month had the highest sales? How far ahead of the second month was it?
 ```
 
-The AI summarizes the data and answers with text and a small table. If you want only the answer, add "Do not create a chart".
+The AI summarizes the data and answers in text. Sometimes it also puts the numbers in a small table. If you want only the answer, add "Do not create a chart".
 
-![A reply that gives the month with the highest sales in text and a table](images/use-01.png)
+![A reply that gives the month with the highest sales and its lead over the second month](images/use-01.png)
 
 <a id="wrangle"></a>
 
 ## Wrangle data
 
-```text
+```text wrap
 Create a year and month column from the order date
 ```
 
-A new step appears under **Steps** on the right. It is the same kind of step you add by hand, so you can open it, check it, and edit it.
+A new step appears under **Steps** on the right. A purple dot marks steps the AI added, and the heading above them changes to **Proposed**. It is the same kind of step you add by hand, so you can open it, check it, and edit it.
 
 ![The step the AI added and the new year and month column](images/use-02.png)
 
 You can also ask the AI to plan several steps at once.
 
-```text
+```text wrap
 Suggest wrangling that makes this data easier to analyze
 ```
 
-A **Wrangling proposal** card appears. Your data has not changed yet. Read the proposal and click **Run** (❶) to add the steps.
+A card with numbered suggestions appears. Your data has not changed yet. First, read which steps will be added.
 
-![The wrangling proposal card and the "Run" button](images/use-03.png)
+![The card with numbered wrangling suggestions](images/use-03.png)
+
+Scroll down in the conversation to read the rest of the card. To follow the remaining examples with the same data, go on without clicking anything. To add the suggested steps, click **Run** (❶) at the bottom of the card.
+
+![The "Run" button at the bottom of the wrangling proposal card](images/use-10.png)
 
 <a id="chart"></a>
 
 ## Make a chart
 
-```text
+```text wrap
 Make a line chart of total sales by month, colored by channel
 ```
 
@@ -64,7 +68,7 @@ Make a line chart of total sales by month, colored by channel
 
 You can also ask for a map.
 
-```text
+```text wrap
 Color a map of Japan by total sales in each prefecture
 ```
 
@@ -78,11 +82,11 @@ When you color a chart by a column with a very large number of values, the AI ke
 
 ## Run an analysis
 
-```text
+```text wrap
 Check whether average sales differ between returned and not returned orders
 ```
 
-The AI chooses a suitable method and creates the analysis under **Analytics**. The reply says what the result shows and what to be careful about when you read it.
+The AI chooses a suitable method and creates the analysis under **Analytics**. The reply says what the result shows and what to be careful about when you read it. This example compares sales for each row of the data, not for each order.
 
 ![The analysis the AI created and the reply that explains the result](images/use-06.png)
 
@@ -92,11 +96,11 @@ If you already know which method you want, name it, such as "Use a t-test".
 
 ## Create a note
 
-```text
+```text wrap
 Summarize the sales trends in a note, with charts by prefecture and by month
 ```
 
-The note opens as soon as it is ready.
+The note opens as soon as it is ready. If your project already has a chart that fits, the AI uses it. The note in the picture was made after the example in [Ask for a correction](/en/ai/ai-assistant/review#fix), so it has a green chart of the top 10. If you have not tried that example yet, the note may have the original blue chart of all 47 prefectures.
 
 ![A note the AI created, with headings, text, and charts](images/use-07.png)
 
@@ -106,8 +110,8 @@ Say who will read the note to change how detailed it is. For example, write "Kee
 
 ## Create a dashboard
 
-```text
-Create a dashboard with sales by prefecture, sales by month, and sales by channel
+```text wrap
+Create a dashboard with a bar chart of sales by prefecture, a line chart of sales by month, and a bar chart of sales by channel
 ```
 
 A dashboard also opens as soon as it is ready.
@@ -116,7 +120,9 @@ A dashboard also opens as soon as it is ready.
 
 ## Export to a file
 
-```text
+Open the session where you created the note and ask there.
+
+```text wrap
 Export this note as a PDF
 ```
 
@@ -126,7 +132,7 @@ PDF, HTML, and CSV files are saved in the `Exploratory` folder inside **Download
 
 ## Ask from a note or dashboard
 
-The editor for notes and dashboards also has the round button at the bottom right. Open the window there to ask about the note or dashboard you have open. For example, write "Shorten the first paragraph to three lines".
+The editor for notes and dashboards also has the round button at the bottom right. Open the window there to ask about the note or dashboard you have open. For example, write "Rewrite the key points in three lines". If you only write "Key points in three lines", the AI may answer in the conversation without changing the note.
 
 ## Ask from the project list
 
