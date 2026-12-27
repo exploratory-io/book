@@ -1,0 +1,113 @@
+---
+title: "Check and Correct AI Assistant Results"
+sidebarTitle: "Check and correct results"
+description: "How to read a reply, ask for more, correct a result, undo a change, and stop the AI partway."
+---
+
+The AI can be wrong. Before you use a number in a meeting or a document, check it as described on this page.
+
+## Check the reply
+
+The answer comes first, with its text and table. **What you can do next** appears after it.
+
+![A reply with the answer and table, followed by "What you can do next"](images/review-01.png)
+
+Check these three things.
+
+- **The columns and the summary**: Look at the axis names in the chart to confirm, for example, that you got a total and not an average.
+- **The rows**: See whether the reply says that it filtered rows or left out empty values.
+- **What was created**: Click the button in the reply that opens the chart. Its settings are in the same place as for a chart you make yourself.
+
+If something is unclear, ask "How did you calculate this number?"
+
+Move the pointer over a reply to show the copy button. You can paste a copied table straight into Excel or Google Sheets.
+
+<a id="next"></a>
+
+## Choose from "What you can do next"
+
+Click a choice to send it right away. The **Recommended** mark shows the choice the AI suggests most. If none of them fit, ignore them and write in the input box.
+
+The AI also uses this kind of card when it cannot decide something, such as which column to use. Click the one that fits, and the work continues.
+
+<a id="confirm"></a>
+
+## Answer a confirmation card
+
+The AI shows a confirmation card before it does things such as deleting or publishing. This is the card you see when you ask it to delete a chart.
+
+![The deletion card, with the name of the chart and the "Cancel" and "Delete" buttons](images/review-02.png)
+
+1. Read what the card lists. If a note or dashboard uses the item, the card shows that too.
+2. Click **Delete** (❶) to go ahead or **Cancel** (❷) to stop.
+
+While the card is open, the input box says "Answer the question above". The work continues after you answer.
+
+If you check **Don't ask again during this response** and go ahead, the AI does not ask about similar operations until that reply ends.
+
+<a id="fix"></a>
+
+## Ask for a correction
+
+Say what is wrong in the same session.
+
+```text
+Make the bars green and show only the top 10
+```
+
+The AI changes the same chart. To keep the original, write "Keep the current chart and make another one".
+
+![The chart after its color and number of bars were changed, and the reply](images/review-03.png)
+
+You can also edit something yourself and then ask for more. The AI reads what you changed on the screen before it answers.
+
+<a id="undo"></a>
+
+## Undo a change
+
+### Undo a change to a note or dashboard
+
+When the AI rewrites a note or dashboard, **Undo** appears below that reply.
+
+1. Click **Undo** (❶) below the reply that made the change.
+
+   ![The "Undo" button below a reply that rewrote a note](images/review-04.png)
+
+2. When "Undone." replaces the button, the content is back to what it was before the change.
+
+   ![A reply that shows "Undone."](images/review-05.png)
+
+Charts changed in the same reply go back too. If something could not be undone, its name appears with "is still changed".
+
+**Undo** does not appear on a reply that only created something new. If you do not need it, ask "Delete the note you just created".
+
+If you edit the note yourself after the change, you can no longer click the button. This keeps your own edits from being lost.
+
+### Undo a change to a chart, analysis, or wrangling step
+
+The **Undo** button does not appear on a reply that changed only a chart, an analysis, or wrangling steps. Write this in the input box.
+
+```text
+Undo that
+```
+
+<a id="stop"></a>
+
+## Stop, then continue
+
+1. While the AI works, the send button becomes **Stop** (❶). Click it to stop the work.
+
+   ![The "Stop" button in place of the send button while the AI works](images/review-06.png)
+
+2. To go on, click **Continue** (❶) below the stopped reply.
+
+   ![The "Continue" button below "Stopped."](images/review-07.png)
+
+Anything created before you stopped stays in the project. If you do not need it, ask the AI to delete it.
+
+The work goes on if you hide the window or open another session. When it finishes, a green dot appears on the round button. If the AI is waiting for your confirmation, the button shows "!". Open the window and answer.
+
+## What to read next
+
+- [Fix errors](/en/ai/ai-assistant/fix-errors)
+- [Settings and AI credits](/en/ai/ai-assistant/settings)

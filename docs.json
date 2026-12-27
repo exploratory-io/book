@@ -240,6 +240,19 @@
               {
                 "group": "AI",
                 "pages": [
+                  {
+                    "group": "AI Assistant",
+                    "pages": [
+                      "en/ai/ai-assistant/get-started",
+                      "en/ai/ai-assistant/use",
+                      "en/ai/ai-assistant/review",
+                      "en/ai/ai-assistant/import",
+                      "en/ai/ai-assistant/fix-errors",
+                      "en/ai/ai-assistant/settings",
+                      "en/ai/ai-assistant/troubleshooting"
+                    ],
+                    "root": "en/ai/ai-assistant"
+                  },
                   "en/ai/ai-prompt-function",
                   "en/ai/ai-data-wrangling",
                   "en/ai/ai-data",
@@ -846,6 +859,19 @@
               {
                 "group": "AI",
                 "pages": [
+                  {
+                    "group": "AI アシスタント",
+                    "pages": [
+                      "ja/ai/ai-assistant/get-started",
+                      "ja/ai/ai-assistant/use",
+                      "ja/ai/ai-assistant/review",
+                      "ja/ai/ai-assistant/import",
+                      "ja/ai/ai-assistant/fix-errors",
+                      "ja/ai/ai-assistant/settings",
+                      "ja/ai/ai-assistant/troubleshooting"
+                    ],
+                    "root": "ja/ai/ai-assistant"
+                  },
                   "ja/ai/ai-prompt-function",
                   "ja/ai/ai-data-wrangling",
                   "ja/ai/ai-data",
