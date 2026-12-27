@@ -10,7 +10,7 @@ description: "What to do when the round button is missing, a reply does not arri
 
 Check these in order.
 
-1. In [**System Settings**](/en/ai/ai-assistant/settings#ai-off), choose **AI** and see whether **Enable AI Features** is checked.
+1. Click the **≡** menu to the right of the project name and choose **System Settings**. Choose **AI** on the left, check **Enable AI Features**, and click **OK**.
 2. See whether you are logged in to the server.
 3. Check whether your plan includes AI features. If you use Exploratory in a team, ask your team administrator.
 

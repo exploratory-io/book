@@ -64,4 +64,4 @@ To see your usage, go to [Settings and AI credits](/en/ai/ai-assistant/settings#
 - **"No fix that can be run automatically was found."**: Read the explanation and fix it yourself, or ask "Is there another way to fix this?" in the same session.
 - **"This was not run because the step or the chart has changed since the fix was tried."**: The fixes are out of date. Click **Ask AI** on the error again.
 
-If that does not help, write to us from [Contact Us](/en/ai/ai-assistant/settings#contact).
+If that does not help, write to us from [Contact Us](/en/ai/ai-assistant/settings#contact). If your plan does not show this button, send an email to support@exploratory.io.

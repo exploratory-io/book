@@ -9,7 +9,7 @@ You will import a CSV file of orders and make a bar chart of sales by prefecture
 ## What you need
 
 - Exploratory Desktop on a plan that includes AI features. Log in to the server and connect to the internet.
-- The practice CSV file. [orders_en.csv](https://raw.githubusercontent.com/exploratory-io/book/master/en/ai/ai-assistant/data/orders_en.csv) has 50,000 order lines from a fictional retailer in Japan. Its columns include the order date, prefecture, channel, quantity, sales, and whether the item was returned.
+- The practice CSV file. Save [orders_en.csv](https://raw.githubusercontent.com/exploratory-io/book/master/en/ai/ai-assistant/data/orders_en.csv) to your computer. If your browser shows the contents instead, right-click the link and choose **Save Link As**. The file has 50,000 order lines from a fictional retailer in Japan. Its columns include the order date, prefecture, channel, quantity, sales, and whether the item was returned.
 
 If you use your own data, replace the column names with yours.
 
@@ -49,7 +49,7 @@ When the import finishes, the AI tells you the number of rows and columns. The n
 
 ![The reply after the import, and the new data in the data frame list on the left](images/get-started-06.png)
 
-Check that the reply says 50,000 rows and 14 columns.
+For the practice file, the reply says 50,000 rows and 14 columns. If you used your own file, check that the row count matches it.
 
 ## 3. Ask for a chart
 
@@ -67,7 +67,7 @@ Check that the reply says 50,000 rows and 14 columns.
 
    ![The input box with a request, and the send button](images/get-started-07.png)
 
-While the AI works, the conversation shows what it is doing. When the chart is ready, it opens on the screen behind the window, and the window explains the result. In this data, Tokyo has the highest sales.
+While the AI works, the conversation shows what it is doing. When the chart is ready, it opens on the screen behind the window, and the window explains the result. In the practice data, Tokyo has the highest sales.
 
 ![The bar chart of sales by prefecture and the reply that explains it](images/get-started-08.png)
 

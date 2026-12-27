@@ -35,7 +35,7 @@ To go back to reading only, turn this switch off in **Settings**.
 
 ### Choose which operations ask you first
 
-Even after you allow this, a [confirmation card](/en/ai/ai-assistant/review#confirm) appears before the AI deletes something, publishes, or changes settings. By default, the AI runs R code without asking. To change which operations ask you, do the following.
+By default, even after you allow this, a [confirmation card](/en/ai/ai-assistant/review#confirm) appears before the AI deletes something, publishes, or changes settings. The AI runs R code without asking. To change which operations ask you, do the following.
 
 1. At the top left of the project screen, click the **≡** menu to the right of the project name and choose **System Settings**.
 

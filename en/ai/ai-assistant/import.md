@@ -104,7 +104,7 @@ Before you use the data, check in the reply which table was imported and what ye
    Import daily sales for the last 30 days from the orders table
    ```
 
-Each request can use either files or a connection, not both.
+You cannot use files and a connection in the same request. You can attach several files at once.
 
 ## What to read next
 
