@@ -8,9 +8,9 @@ The AI can be wrong. Before you use a number in a meeting or a document, check i
 
 ## Check the reply
 
-The answer comes first. If the reply has **What you can do next**, it appears after the answer.
+The answer comes first. If the reply has **What You Can Do Next**, it appears after the answer.
 
-![A reply with the answer first, followed by "What you can do next"](images/review-01.png)
+![A reply with the answer first, followed by "What You Can Do Next"](images/review-01.png)
 
 Check these three things.
 
@@ -24,7 +24,7 @@ Move the pointer over a reply to show the copy button. You can paste a copied ta
 
 <a id="next"></a>
 
-## Choose from "What you can do next"
+## Choose from "What You Can Do Next"
 
 Click a choice to send it right away. The **Recommended** mark shows the choice the AI suggests most. If none of them fit, ignore them and write in the input box.
 
@@ -36,12 +36,12 @@ The AI also uses this kind of card when it cannot decide something, such as whic
 
 By default, the AI shows a confirmation card before it does things such as deleting or publishing. You can [change which operations ask you](/en/ai/ai-assistant/settings#approval). This is the card you see when you ask it to delete a chart.
 
-![The deletion card, with the name of the chart and the "Cancel" and "Delete" buttons](images/review-02.png)
+![The deletion card, with the name of the chart and the "Delete" and "Cancel" buttons](images/review-02.png)
 
 1. Read what the card lists. If a note or dashboard uses the item, the card shows that too.
 2. If you are only trying this out, click **Cancel** (❶). Click **Delete** only when you really want to delete the item.
 
-While the card is open, the input box says "Answer the question above". The work continues after you answer.
+While the card is open, the input box says "Answer the confirmation above". You can write your next request, but you can send it only after you answer. The work continues after you answer.
 
 If you check **Don't ask again during this response** and go ahead, the AI does not ask about similar operations until that reply ends.
 

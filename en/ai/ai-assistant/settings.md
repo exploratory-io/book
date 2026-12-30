@@ -17,9 +17,9 @@ If you do not see **Settings**, click the button at the top left of the window t
 | Switch | When it is on |
 | --- | --- |
 | Allow create, edit and delete | The AI can create, edit, and delete items in your project |
-| Save explanations to comments | The explanation of a chart or analysis is also saved in its comment |
-| Use AI Summary format | Explanations of charts and analyses use a short summary and bullet points |
-| Statistical quality reviewer | The AI checks its answer for mistakes in reading the statistics before it replies. Replies take longer |
+| Save Explanations to Comments | The explanation of a chart or analysis that the AI created or changed is also saved in its comment. It may not be saved when you only ask for an explanation |
+| Use AI Summary Format | Explanations of charts and analyses use a short summary and bullet points |
+| Statistical Quality Reviewer | The AI checks its answer for mistakes in reading the statistics before it replies. Replies take longer |
 
 All of the switches are off at first. The picture shows the menu after only the first one was turned on. The same settings apply to all your projects.
 
@@ -41,7 +41,7 @@ By default, even after you allow this, a [confirmation card](/en/ai/ai-assistant
 
 2. Choose **AI** in the menu on the left.
 
-3. Under **Approval for AI Assistant operations** (❶), check the operations that may run without asking. Uncheck the ones you want the AI to ask about. Even when they are checked, the AI asks before it deletes a data frame if that would also delete or break charts or other items. **Run code and AI processing without asking** is checked from the start. While it is checked, the AI runs code and AI processing without asking.
+3. Under **Approval for AI Assistant operations** (❶), check the operations that may run without asking. Uncheck the ones you want the AI to ask about. Even when they are checked, the AI asks before it deletes a data frame if that would also delete or break charts or other items. **Run code and AI processing without asking** is checked from the start. While it is checked, the AI runs code and AI processing without asking. It always asks before it adds or deletes an R package.
 
 4. Click **OK** (❷) at the bottom of the dialog.
 
@@ -58,7 +58,7 @@ Most requests to AI Assistant use AI credits. For the exceptions, see [how credi
 Two items appear at the bottom of the **Settings** menu.
 
 - **Plan budget used**: The share you have used this month.
-- **Next renewal**: The date when the share goes back to 0.
+- **Reset Date**: The date when the share goes back to 0.
 
 When you run out, a dialog says "You've used all your AI credits for this month".
 
@@ -74,9 +74,9 @@ To use fewer credits, start a new session when you change the topic. The longer 
 
 Conversations are saved automatically in each project.
 
-- **Start a new one**: Click **New session** above the list. On a Mac, you can also press Command + K.
+- **Start a new one**: Click **New Session** above the list. On a Mac, you can also press Command + K.
 - **Open an earlier one**: Choose it in the list. Words you type in **Search** are also looked up inside the conversations.
-- **Rename**: Click the title above the conversation and type a new one.
+- **Rename**: Click the name above the conversation and type a new one. You can also move the pointer over a session in the list and click the pencil button.
 - **Delete**: Move the pointer over a session in the list and click the trash button. You cannot restore a deleted session. The charts and notes the AI created stay in the project.
 
 <a id="contact"></a>
@@ -88,6 +88,8 @@ To ask Exploratory support about how to use something or about a problem, click 
 ![The "Contact Us" button to the right of "Settings"](images/settings-05.png)
 
 The AI Assistant window is hidden and a support window opens. Click the round purple button to go back to AI Assistant.
+
+On the project list, **Contact Us** is also in the menu on the left, below **Release Notes**.
 
 **Contact Us** does not appear on the Academic plan. It also does not appear in the editor for notes and dashboards, so open it from the project screen.
 

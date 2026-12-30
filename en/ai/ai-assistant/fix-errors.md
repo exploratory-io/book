@@ -18,11 +18,11 @@ In this example, a **Create Calculation** step has the column name "quantity" mi
 
    The AI Assistant window opens, and the explanation starts in a new session.
 
-2. Read the explanation and click a fix (❶) under **Choose a fix**.
+2. Read the explanation and click a fix (❶) under **Choose a Fix**.
 
-   ![The explanation of the cause, and the fixes under "Choose a fix"](images/fix-errors-02.png)
+   ![The explanation of the cause, and the fixes under "Choose a Fix"](images/fix-errors-02.png)
 
-   The fix runs as soon as you click it. The AI has already tried each fix on a copy of your data and shows only the ones that worked. Choose **Other** to write your own request instead.
+   The fix runs as soon as you click it. The AI has already tried each fix on a copy of your data and shows only the ones that worked. You can still choose one after you look at other data or charts and come back. Choose **Other** to write your own request instead.
 
 3. When you see "There is no error now.", the error is gone.
 
@@ -32,7 +32,7 @@ Then check that the column values or the chart are what you wanted. A step can r
 
 You can run these fixes even when **Allow create, edit and delete** is off, because clicking a fix gives permission for it.
 
-The AI does not try fixes for steps that write to a file or a database, because that could write data outside Exploratory. Read the explanation and fix those steps yourself.
+The AI does not try fixes for steps that write to a file or a database, because that could write data outside Exploratory. You see only the explanation and **Let AI Fix It**. If the data in the file or database must not change, read the explanation and fix those steps yourself.
 
 <a id="analytics"></a>
 
@@ -42,9 +42,9 @@ An analysis also shows an error when the data does not suit the method. For exam
 
 1. Click **Ask AI** on the error and read the explanation.
 
-2. To have the AI fix it, click **Let AI fix it** (❶). The AI changes the settings of the analysis or an earlier step.
+2. To have the AI fix it, click **Let AI Fix It** (❶). The AI changes the settings of the analysis or an earlier step.
 
-   ![The explanation of an analysis error, and the "Let AI fix it" choice](images/fix-errors-04.png)
+   ![The explanation of an analysis error, and the "Let AI Fix It" choice](images/fix-errors-04.png)
 
 This choice uses AI credits.
 
@@ -61,7 +61,7 @@ To see your usage, go to [Settings and AI credits](/en/ai/ai-assistant/settings#
 ## If the error is not fixed
 
 - **"The fix was applied, but there is still an error."**: Click **Ask AI** on the new error.
-- **"No fix that can be run automatically was found."**: Read the explanation and fix it yourself, or ask "Is there another way to fix this?" in the same session.
+- **Let AI Fix It is the only choice**: None of the fixes the AI tried on the copy worked. Click it to have the AI look through your project and fix the error. From here on, it uses AI credits.
 - **"This was not run because the step or the chart has changed since the fix was tried."**: The fixes are out of date. Click **Ask AI** on the error again.
 
 If that does not help, write to us from [Contact Us](/en/ai/ai-assistant/settings#contact). If your plan does not show this button, send an email to support@exploratory.io.

@@ -24,12 +24,13 @@ Turn on **Allow create, edit and delete** in **Settings** and ask again. The ste
 
 While the AI is still answering, you can write your next request, but you can send it only after the answer ends. The same is true while another session is answering.
 
-If the input box says "Answer the question above", answer the confirmation card in the conversation. If a session in the list shows "!", open it and answer there.
+If the input box says "Answer the confirmation above", answer the confirmation card in the conversation. If a session in the list shows "!", open it and answer there.
 
 ## The reply stopped partway
 
 - First, see whether the chart or note was already created. If it is complete, you do not need to ask again.
 - If you see "The reply to this request has not arrived yet.", click **Continue**.
+- If you see "Connection to the Exploratory server was lost.", check your internet connection and click **Continue** below the message.
 - If you see "Could not reach the Exploratory server.", check your internet connection and send the request again.
 
 ## The result is not what you wanted
@@ -51,9 +52,17 @@ The reason appears near the button.
 - **"You edited the document after this change, so it cannot be undone here."**: You edited the document after the AI did. Tell the AI what to undo and what to keep, such as "Put the key points back to the earlier text, but keep the heading I edited". Then check the result on the screen.
 - **"This document was changed again later. Undo the later change first."**: Undo the changes one by one, starting with the newest reply.
 
-## "This session was updated in another window" appears
+## "The other window is answering" appears
 
-The project screen and the note or dashboard editor are using the same conversation. Click **Show the saved version** to see the newer one.
+You can open the same conversation on the project screen and in the editor for a note or dashboard. While the AI answers in one of them, you cannot send from the other. When the answer ends, the same reply appears in both.
+
+If you see "The other window waits for your confirmation", answer the confirmation card in that window.
+
+If you see "This session was updated in another window.", the conversation went on in the other window. Click **Show the Saved Version** to see the newer one. Anything that is only in this window is lost, so copy what you need first.
+
+## "This session could not be saved." appears
+
+Conversations are saved in the project folder when you send a request and when the reply ends. This message appears when they could not be written, for example because the disk is full. Free some space, then click **Save Again**. Close the project only after the session is saved.
 
 ## If nothing helps
 

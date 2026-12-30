@@ -10,9 +10,9 @@ AI Assistant can import data from files, web pages, databases, and more. To impo
 
 ## Import a file
 
-1. Drag the file onto the AI Assistant window and drop it. You can also click **+** (❶) at the bottom left of the input box and choose **Add files** (❷).
+1. Drag the file onto the AI Assistant window and drop it. You can also click **+** (❶) at the bottom left of the input box and choose **Add Files** (❷).
 
-   ![The "+" button at the bottom left of the input box, and "Add files" in its menu](images/import-01.png)
+   ![The "+" button at the bottom left of the input box, and "Add Files" in its menu](images/import-01.png)
 
 2. Choices that match your file appear above the input box. Click the one you want (❶).
 
@@ -35,6 +35,8 @@ To decide how the import works yourself, do not click a choice. Write a request 
 ```text wrap
 Import only the sales sheet. Skip the first row because it is a title
 ```
+
+You can also ask what is in a file first, such as "What data is in this file?", and import it later. A file you send leaves the input box, but its name stays next to your request. In the same session, you can then ask "Import the file from before". If you moved or deleted the file after you sent it, attach it again.
 
 If a file has title rows above the table, the AI looks for the header row and imports from there. The reply says which rows it skipped, so check that together with the row count.
 

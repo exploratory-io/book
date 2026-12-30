@@ -23,7 +23,7 @@ If you use your own data, replace the column names with yours.
 
    The AI Assistant window opens. In a project with no data yet, it shows four ways to import data.
 
-   ![The window in a project with no data, showing choices such as "Import a file"](images/get-started-02.png)
+   ![The window in a project with no data, showing choices such as "Import a File"](images/get-started-02.png)
 
 If you cannot find the round button, see [The round button does not appear](/en/ai/ai-assistant/troubleshooting#no-button).
 
@@ -31,9 +31,9 @@ If you cannot find the round button, see [The round button does not appear](/en/
 
 ## 2. Import the CSV file
 
-1. Click **Import a file** (❶) and choose `orders_en.csv` in the dialog that opens.
+1. Click **Import a File** (❶).
 
-   ![The "Import a file" choice](images/get-started-03.png)
+   ![The "Import a File" choice](images/get-started-03.png)
 
 2. The first time, a message above the input box says "To import a file, create, edit and delete must be allowed." Click **Allow and Continue** (❶).
 
@@ -41,7 +41,9 @@ If you cannot find the round button, see [The round button does not appear](/en/
 
    After you allow this, the AI does not ask again, and the permission applies to all your projects. You can turn it off later in [Settings](/en/ai/ai-assistant/settings#allow). For some operations, such as deleting, a [confirmation card](/en/ai/ai-assistant/review#confirm) still appears.
 
-3. A choice appears above the input box. Click **Import orders_en.csv** (❶).
+3. Choose `orders_en.csv` in the dialog that opens.
+
+4. A choice appears above the input box. Click **Import orders_en.csv** (❶).
 
    ![The "Import orders_en.csv" choice](images/get-started-05.png)
 
@@ -53,9 +55,9 @@ For the practice file, the reply says 50,000 rows and 14 columns. If you used yo
 
 ## 3. Ask for a chart
 
-1. This is a new topic, so use a new session. If the session list is closed, click the button at the top left of the window (❶) to open it. Then click **New session** (❷).
+1. This is a new topic, so use a new session. If the session list is closed, click the button at the top left of the window (❶) to open it. Then click **New Session** (❷).
 
-   ![The button that shows the session list, and "New session"](images/get-started-10.png)
+   ![The button that shows the session list, and "New Session"](images/get-started-10.png)
 
 2. Write this in the input box (❶).
 
@@ -75,9 +77,9 @@ If the window covers the chart, drag the top of the window to move it, or click 
 
 ## 4. Ask for more
 
-**What you can do next** may appear below the reply. Each numbered choice (❶) is sent as your next request when you click it. If you plan to follow the examples on the next page with the same data, do not click one for now.
+**What You Can Do Next** may appear below the reply. Each numbered choice (❶) is sent as your next request when you click it. If you plan to follow the examples on the next page with the same data, do not click one for now.
 
-![The choices under "What you can do next" below the reply](images/get-started-09.png)
+![The choices under "What You Can Do Next" below the reply](images/get-started-09.png)
 
 If no choices appear, or none of them fit, write in the input box. Within one session, the AI remembers what you said before, so a short request such as "Show only the top 10 in this chart" is enough.
 
