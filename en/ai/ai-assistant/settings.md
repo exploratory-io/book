@@ -75,7 +75,7 @@ To use fewer credits, start a new session when you change the topic. The longer 
 Conversations are saved automatically in each project.
 
 - **Start a new one**: Click **New Session** above the list. On a Mac, you can also press Command + K.
-- **Open an earlier one**: Choose it in the list. Words you type in **Search** are also looked up inside the conversations.
+- **Open an earlier one**: Choose it in the list. **Search** looks for your words in the session names and near the start of the first request of each session. It does not look in later requests or in the AI's replies.
 - **Rename**: Click the name above the conversation and type a new one. You can also move the pointer over a session in the list and click the pencil button.
 - **Delete**: Move the pointer over a session in the list and click the trash button. You cannot restore a deleted session. The charts and notes the AI created stay in the project.
 

@@ -12,7 +12,7 @@ Include these three things to get the result you expect.
 
 - **The columns to use**: Write the column names in your data, such as "sales" and "prefecture".
 - **How to summarize**: Say whether you want the total, the average, or the count. If you only write "sales by prefecture", the AI decides.
-- **What to create**: Say whether you want a bar chart, a table, or a note.
+- **What to create**: Say whether you want a bar chart, a table, or a note. For a chart, the surest way is to use a name from the **Type** list on the chart screen, such as Bar or Line.
 
 If you do not know what to ask for, ask "What analyses can I do with this data?" The AI looks at the columns and suggests some.
 
