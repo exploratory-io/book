@@ -86,6 +86,8 @@ Find the population of each prefecture in Japan on the web and import it
 
 ![Population data by prefecture imported from the web, and the reply that describes the imported table](images/import-05.png)
 
+If your project already has the same data, the AI may describe that data instead of importing it again.
+
 If the page has several tables, the AI may ask which one to import. Choose one of the numbered options.
 
 Before you use the data, check in the reply which table was imported and what year the data is from.
