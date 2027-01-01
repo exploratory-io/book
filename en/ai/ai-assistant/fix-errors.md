@@ -61,7 +61,7 @@ To see your usage, go to [Settings and AI credits](/en/ai/ai-assistant/settings#
 ## If the error is not fixed
 
 - **"The fix was applied, but there is still an error."**: Click **Ask AI** on the new error.
-- **Let AI Fix It is the only choice**: None of the fixes the AI tried on the copy worked. Click it to have the AI look through your project and fix the error. From here on, it uses AI credits.
+- **Let AI Fix It is the only choice**: There is no fix that is ready to run. Click it to have the AI look through your project and fix the error. From here on, it uses AI credits.
 - **"This was not run because the step or the chart has changed since the fix was tried."**: The fixes are out of date. Click **Ask AI** on the error again.
 
 If that does not help, write to us from [Contact Us](/en/ai/ai-assistant/settings#contact). If your plan does not show this button, send an email to support@exploratory.io.
